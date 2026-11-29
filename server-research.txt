@@ -144,3 +144,8 @@ research-2026-11-27-lighter.json
 research-2026-11-27-sosovalue.json
 research-2026-11-28-chainlink.json
 research-2026-11-28-streamflow.json
+research-2026-11-29-hyperlend.json
+research-2026-11-29-liquity.json
+research-2026-11-29-nest-2.json
+research-2026-11-29-trust-wallet-token.json
+research-2026-11-29-yearn-finance.json
