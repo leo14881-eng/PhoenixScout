@@ -1,0 +1,205 @@
+{
+  "coin_id": "hyperlend",
+  "researched_at": "2026-11-29T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId hyperlend、名称 HyperLend（HPL）；搜索结果出现 Phantom 代币页链接含 HyperEVM 地址 0xbd6dab50f03a305a80037294fa8d1a9dc0cac91b（据搜索结果摘要，未打开，未能确认是否为官方合约）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://phantom.com/tokens/hyperevm/0xbd6dab50f03a305a80037294fa8d1a9dc0cac91b",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.005497、市值 $2,265,521、FDV $5,496,576、流通率 41.22%（推得流通约 412.2M、总量约 1000M）；未来 12 个月供应变化没有可核实的释放表（搜索结果有 MEXC tokenomics 页标题，未打开）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.mexc.com/price/hyperlend/tokenomics",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：年化收入 近30天×12 $797,973、近90天×4 $1,306,981、近12个月实际 $1,159,191，采用 $797,973；季度收入 q2 $249,101 → q1 $314,980 → q0 $329,780（最近季度 +4.7%）；持币人收入年化 $0；搜索结果标题显示 DefiLlama TVL 约 $2.4 亿，Hyperion DeFi 宣布由 HyperLend 搭建私有借贷池",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://defillama.com/protocol/hyperlend",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/639428/hyperion-defi-announces-private-lending-pool-built-by-hyperlend",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": false,
+      "claim": "候选文件：DefiLlama 持币人收入为 0；搜索结果有 Blockworks“HyperLend Token Holder Report Q1/Q2 2026”与 Cryptonomist“hyperlend token incentives”标题，但未见已执行回购、销毁或手续费分配的证据（据搜索结果摘要）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://blockworks.com/api/investor-report/Hyperlend-Token-Holder-Report-Q2-2026/pdf",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://en.cryptonomist.ch/2026/01/20/hyperlend-token-incentives",
+          "date": "2026-11-29"
+        }
+      ],
+      "mechanism": null
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交额 $36,736（< 50 万美元门槛），主流交易所无现货",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "spot_volume_30d_usd": 1102069
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：搜索“HyperLend exploit/hack”只出现同在 HyperEVM 的另一借贷协议 Purrlend 被盗约 $1.5M 及 HypurrFi 披露 Aave V3 舍入漏洞，未见 HyperLend 自身事故；搜索结果不足以完全排除",
+      "sources": [
+        {
+          "url": "https://cryptobriefing.com/defi-attack-impact-purrlend-drained/",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/hypurrfi-discloses-rounding-error-vulnerability-in-aave-v3-pauses-xaut0-and-ubtc-markets",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件：年化收入三种口径 近30天×12 $797,973 / 近90天×4 $1,306,981 / 近12个月 $1,159,191，近期收入回落；供应数据未能与第二来源比对",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件流通率 41.22%，低于 50%；无可核实释放表，无需求抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "supply_growth_12m_pct": null
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题）：Ackee Blockchain“HyperLend protocol audit summary”；候选文件质量分第三方审计 ✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://ackee.xyz/blog/hyperlend-protocol-audit-summary/",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：KuCoin 快讯“HyperLend Discloses HPL Token Allocation and Reveals $1.7M in Funding”、RootData 项目页；有融资披露，但实名团队与投资机构名单未能从标题核实",
+      "sources": [
+        {
+          "url": "https://www.kucoin.com/news/flash/hyperlend-reveals-hpl-token-allocation-and-discloses-1-7m-funding",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://crypto-economy.com/?p=290553",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/hyperlend?k=MTQ2OTg%3D",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "没有可核实的解锁时间表（搜索结果有代币分配与 MEXC tokenomics 页标题，未打开）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.mexc.com/price/hyperlend/tokenomics",
+          "date": "2026-11-29"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.0054966019150043365,
+    "circulating_supply": 412167560,
+    "total_supply": 999995285,
+    "supply_by_month": {},
+    "annual_revenue_usd": 797972.64,
+    "revenue_growth": {
+      "optimistic": 0.7526551102138532,
+      "conservative": 0.0,
+      "base": 0.3763275551069266
+    },
+    "peer_multiples": {
+      "p25": 4.739026133049438,
+      "median": 10.720444837431904,
+      "p75": 20.651531859747074
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近30天×12）；增速按候选文件 prelim；未流通部分无释放表；倍数为候选文件 prelim.peerMultiples（Lending 9 个“流通市值/年化收入”分位数），没有具体可比项目名单"
+  },
+  "risks": [
+    "持币人收入为 0，没有可验证价值捕获",
+    "流动性很低（日均约 $3.7 万），无主流交易所现货",
+    "流通率 41%，解锁数据缺失",
+    "币价 90 天 -57%"
+  ],
+  "unverified": [
+    "官方合约地址",
+    "解锁计划",
+    "实名团队与投资机构",
+    "是否有回购/分红计划落地",
+    "HyperLend 自身安全事故"
+  ],
+  "catalysts": [],
+  "summary_reason": "有真实借贷收入且有审计，但没有价值捕获、流动性严重不足、流通率不足 50%，B 级观察"
+}

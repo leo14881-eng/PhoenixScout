@@ -1,0 +1,179 @@
+{
+  "coin_id": "liquity",
+  "researched_at": "2026-11-29T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "按规定不打开网页，合约地址本次未能核实（候选文件无合约字段）；候选文件 coinId liquity、名称 Liquity（LQTY）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $0.1304、市值 $12,778,382、FDV $12,918,316、流通率 98.92%；未来 12 个月供应 100,064,212（unlock12mPct 1.16%）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：年化收入 近30天×12 $1,867,625、近90天×4 $1,354,724、近12个月实际 $736,830，采用 $736,830（spike=true，近期收入异常偏高）；季度收入 q2 $79,054 → q1 $147,994 → q0 $339,418（最近季度 +129.3%）；持币人收入年化 $378,522；业务真实但规模很小",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $378,522（已发生、链上统计）；LQTY 质押分得协议手续费（沿用 2026-11-22 研究，官方文档质押 FAQ，据搜索结果标题），属手续费分配、非增发",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://docs.liquity.org/faq/staking",
+          "date": "2026-11-22"
+        }
+      ],
+      "mechanism": "fee_share"
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $1,746,209（×30 ≈ $52,386,257），主流交易所现货有 Binance、Coinbase、OKX、Kraken；成交集中度未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "spot_volume_30d_usd": 52386257
+    },
+    "no_security_issue": {
+      "ok": true,
+      "claim": "事件 1（据搜索结果摘要，仅标题）：2025-02 Liquity V2 稳定池发现潜在问题，团队建议用户关闭仓位（The Block 标题），沿用 2026-11-22 研究：The Defiant 标题写“No Users Impacted”，随后 V2 重新部署；无损失、无需赔付。本次搜索未见 2026 年新事故",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/post/340467/liquity-stability-pool-urges-close-positions-after-team-reveals-potential-issue",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/liquity-protocol-investigates-issue-affecting-v2-stability-pools-advises-users-4e5948be",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件：近30天×12 是近12个月实际的约 2.5 倍（spike）；持币人收入与协议收入口径关系未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "claim": "候选文件：流通率 98.92%，未来 12 个月供应 100,064,212，增长约 1.16%（≤25%，流通 ≥50%）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "supply_growth_12m_pct": 1.16
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓；沿用 2026-11-22 研究（据搜索结果标题）官方博客“Auditing Liquity V2”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.liquity.org/blog/auditing-liquity-v2",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用 2026-11-22 研究（据搜索结果摘要，仅标题）：2021-03 完成 $6M A 轮，Pantera Capital 领投；联合创始人 Robert Lauko 实名",
+      "sources": [
+        {
+          "url": "https://www.liquity.org/blog/liquity-raises-6m-in-series-a-funding",
+          "date": "2026-11-22"
+        },
+        {
+          "url": "https://www.theblock.co/news/defi/2021-03-29-defi-lending-liquity-stablecoin-funding-99721",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "claim": "候选文件：流通率 98.92%，12/36 个月新增解锁 1.16%，没有大额一次性解锁",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "unlock_12m_pct": 1.16,
+      "unlock_36m_pct": 1.16,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.1304168489282848,
+    "circulating_supply": 97981067,
+    "total_supply": 99054042,
+    "supply_by_month": {
+      "12": 100064212,
+      "24": 100064212,
+      "36": 100064212
+    },
+    "annual_revenue_usd": 736829.8,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 3.0641351209493566,
+      "median": 7.861491939046328,
+      "p75": 20.419375471707973
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际）；持币人收入另列；增速按候选文件 prelim（季度 +129% 被上限截断）；倍数为候选文件 prelim.peerMultiples（全部协议 78 个“流通市值/年化收入”分位数），没有具体可比项目名单"
+  },
+  "risks": [
+    "流通市值/收入约 17.3 倍，高于全部协议中位数 7.9 倍，现价高于估值目标（候选文件目标价 $0.0579）",
+    "收入规模很小，近 30 天收入明显偏高",
+    "币价 90 天 -39.6%"
+  ],
+  "unverified": [
+    "合约地址",
+    "持币人收入与协议收入口径关系",
+    "成交集中度",
+    "同赛道具体可比项目倍数"
+  ],
+  "catalysts": [],
+  "summary_reason": "质押分手续费、几乎全流通、团队与审计可查，但收入太小、现价高于估值目标，B 级观察"
+}

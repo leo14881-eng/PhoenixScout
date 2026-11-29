@@ -1,0 +1,202 @@
+{
+  "coin_id": "yearn-finance",
+  "researched_at": "2026-11-29T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-11-13 研究：YFI 以太坊合约 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e，最大供应 36,666；本次未重新打开页面核实",
+      "sources": [
+        {
+          "url": "https://www.coingecko.com/en/coins/yearn-finance",
+          "date": "2026-11-13"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $1,549.42、市值 $55,215,198、FDV $56,439,908、流通率 97.83%（推得流通约 35,636、FDV 口径总量约 36,427）；最大供应 36,666 沿用 2026-11-13 研究，未来 12 个月新增至多约 1,030 枚",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：年化收入 近30天×12 $639,612、近90天×4 $557,776、近12个月实际 $567,740，采用 $557,776；季度收入 q2 $122,546 → q1 $124,359 → q0 $140,603（最近季度 +13.1%）；持币人收入年化 $506,656；收入规模很小",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $506,656（已发生，占采用收入约 91%）。据搜索结果摘要（仅标题）：YIP-88 stYFI 治理改革（收入分给质押者）；历史上有已执行回购（The Defiant 标题“buys back $1.47M of YFI”，属早年事件），2026 年回购是否仍在执行未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://blockworks.com/news/yearn-finance-launches-yfi-buyback-program-markets-wrap",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/yearn-finance-seizes-dip-and-buys-back-1-47m-of-yfi-token",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://docs.yearn.fi/contributing/governance/yips/yip-88",
+          "date": "2026-11-29"
+        }
+      ],
+      "mechanism": "fee_share"
+    },
+    "liquidity": {
+      "ok": null,
+      "claim": "候选文件：30 天日均成交额 $7,657,807（×30 ≈ $229,734,204），主流交易所现货有 Binance、OKX、Coinbase、Kraken、Bybit；2026-11-13 研究发现约 80% 成交在 GroveX、主流交易所现货很薄，本次未能重新核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "spot_volume_30d_usd": 229734204
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故 1（据搜索结果摘要，仅标题）：2025-11-30 前后 yETH（稳定兑换池）被攻击，攻击者铸造大量 yETH，损失约 $9M（The Block、DL News 标题），约 $3M ETH 转入 Tornado Cash；2025-12-01 The Block 标题称追回 $2.4M，2025-12-08 标题称公布事故详情、部分追回并给出补救方案。补救/赔付是否完成未核实；该事故不涉及 YFI 合约本身",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2025-12-08-yearn-finance-9-million-yeth-exploit-confirms-partial-recovery-outlines-remediation-381740",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2025-12-01-yearn-recovers-2-4-million-stolen-assets-unchecked-arithmetic-bug-380993",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.dlnews.com/articles/defi/yearn-finance-looted-for-9m-after-attacker-minted-trillions",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 FDV/价格推得总量约 36,427，与沿用的最大供应 36,666 不一致；持币人收入与协议收入口径关系、成交集中度未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "claim": "最大供应 36,666 封顶（沿用 2026-11-13 研究），流通约 35,636（97.8% 按候选文件），未来 12 个月供应增长上限约 2.9%（剩余全部进入流通时）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.coingecko.com/en/coins/yearn-finance",
+          "date": "2026-11-13"
+        }
+      ],
+      "supply_growth_12m_pct": 2.89
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓（DefiLlama 审计记录）；但 2025-11 yETH 仍被攻击",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：Blockworks“Token Transparency yearn.finance - H2 2026”披露文件、治理论坛“Yearn DAO Human Capital Sustainability Brief”、YIP-89 轮换多签签名人；核心贡献者多为化名，实名团队未能核实",
+      "sources": [
+        {
+          "url": "https://blockworks.com/token-transparency/filing/yearn-finance",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://gov.yearn.fi/t/yearn-dao-human-capital-sustainability-brief/14584",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://docs.yearn.fi/contributing/governance/yips/yip-89",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "最大供应封顶，已流通约 97.8%，剩余约 1,030 枚（占流通约 2.9%）的释放计划未核实；无已知大额解锁",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 1549.4176891084278,
+    "circulating_supply": 35636,
+    "total_supply": 36427,
+    "supply_by_month": {
+      "12": 36666,
+      "24": 36666,
+      "36": 36666
+    },
+    "annual_revenue_usd": 557776.0,
+    "revenue_growth": {
+      "optimistic": 0.31640915567139083,
+      "conservative": 0.0,
+      "base": 0.15820457783569541
+    },
+    "peer_multiples": {
+      "p25": 3.0641351209493566,
+      "median": 7.861491939046328,
+      "p75": 20.419375471707973
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近90天×4）；增速按候选文件 prelim；未来供应按最大供应 36,666（保守，沿用 2026-11-13 研究）；倍数为候选文件 prelim.peerMultiples（全部协议 78 个“流通市值/年化收入”分位数），没有具体可比项目名单"
+  },
+  "risks": [
+    "当前流通市值/收入约 99 倍，现价远高于估值目标（候选文件目标价 $120）",
+    "2025-11 yETH 被攻击约 $9M，补救完成情况未核实",
+    "成交集中在 GroveX，主流交易所现货薄",
+    "收入规模很小，币价 90 天 -30%"
+  ],
+  "unverified": [
+    "2026 年回购执行记录",
+    "yETH 事故补救/赔付完成情况",
+    "实名团队",
+    "剩余供应释放计划",
+    "真实现货成交占比",
+    "同赛道具体可比项目倍数"
+  ],
+  "catalysts": [],
+  "summary_reason": "几乎全流通、有持币人收入，但收入太小、估值远高于目标，且 2025 年 yETH 事故补救未核实，B 级观察"
+}

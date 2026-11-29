@@ -1,0 +1,188 @@
+{
+  "coin_id": "trust-wallet-token",
+  "researched_at": "2026-11-29T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "按规定不打开网页，合约地址本次未能核实（候选文件无合约字段）；候选文件只有 coinId、名称 Trust Wallet（TWT）、价格与市值",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.2925、市值 $120,607,345、FDV $289,469,275、流通率 41.66%（推得流通约 412.3M、总量约 989.6M）；未来 12 个月供应变化无官方释放表（unlock 标“解锁数据缺失”）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：年化收入 近30天×12 $40,989,144、近90天×4 $28,461,220、近12个月实际 $11,520,134，采用 $11,520,134（spike=true，近期收入异常偏高）；季度收入 q2 $984,149 → q1 $1,784,824 → q0 $7,167,373（最近季度 +301.6%）；持币人收入年化 $132,191",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $132,191（约为采用收入的 1.1%），机制不明。据搜索结果摘要（仅标题）：官方 litepaper、DEV Community“TWT inflation analysis June 2026: fixed supply”、官方“2025 year-end wrap up”，未能确认有已执行的回购或持续销毁",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://trustwallet.com/id/blog/company/trust-wallet-token-twt-litepaper",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://dev.to/mrnasdog/twt-inflation-analysis-june-2026-fixed-supply-flows-roughly-steady-33bk",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://trustwallet.com/id/blog/announcements/trust-wallet-in-2025-year-end-wrap-up",
+          "date": "2026-11-29"
+        }
+      ],
+      "mechanism": "other"
+    },
+    "liquidity": {
+      "ok": null,
+      "claim": "候选文件：30 天日均成交额 $13,822,641（×30 ≈ $414,679,242，CoinGecko 全部交易所口径），主流交易所现货有 Binance、Bybit；真实现货占比本次未能核实（早前研究提示成交多在低可信度交易所）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "spot_volume_30d_usd": 414679242
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故 1（沿用 2026-11-22 研究，据搜索结果摘要，仅标题）：2025-12-25 前后浏览器扩展 v2.68 因被盗 API key 被植入后门，用户损失约 $6M–$7M（The Block / Cointelegraph 标题），官方发布社区更新；赔付是否全部完成未核实。代币合约本身未见事件",
+      "sources": [
+        {
+          "url": "https://trustwallet.com/en/blog/company/trust-wallet-browser-extension-v268-incident-community-update",
+          "date": "2026-11-22"
+        },
+        {
+          "url": "https://www.theblock.co/post/383735/trust-wallet-extension-incident",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件：近30天×12 收入是近12个月实际的约 3.6 倍（spike）；持币人收入与协议收入口径差异大；成交量真实性未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件：流通率 41.66%，低于 50%；约 577M 枚未流通，没有公开释放计划；没有需求增长足以抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ],
+      "supply_growth_12m_pct": null
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分第三方审计“未知”（DefiLlama 无审计记录）；本次搜索未见 TWT 合约审计报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用 2026-11-22 研究（据搜索结果摘要，仅标题）：CEO Eowyn Chen 实名；Bloomberg 2023-12 标题称 Trust Wallet 为 CZ 持有的加密应用；RootData 有项目页",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2023-12-02/trust-wallet-ex-binance-ceo-cz-owned-crypto-app-eyeing-asia-uae-for-growth",
+          "date": "2026-11-22"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/Trust%20Wallet?k=NDQwOQ%3D%3D",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "没有可核实的官方解锁时间表；候选文件标“解锁数据缺失”；搜索结果只有标题，不足以判断",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-29.json",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://dev.to/mrnasdog/twt-inflation-analysis-june-2026-fixed-supply-flows-roughly-steady-33bk",
+          "date": "2026-11-29"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.29251601376572084,
+    "circulating_supply": 412310230,
+    "total_supply": 989584369,
+    "supply_by_month": {},
+    "annual_revenue_usd": 11520134.42,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 3.0641351209493566,
+      "median": 7.861491939046328,
+      "p75": 20.419375471707973
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际）；增速按候选文件 prelim（季度 +301.6% 已被基准 50%/乐观 100% 上限截断）；流通量 = 市值/价格；未流通部分无释放表，supply_by_month 缺失；倍数为候选文件 prelim.peerMultiples（全部协议 78 个“流通市值/年化收入”分位数），没有具体可比项目名单"
+  },
+  "risks": [
+    "流通率仅 41.7%，约 5.8 亿枚无公开释放表",
+    "现价已高于估值目标（候选文件目标价 $0.0906）",
+    "近期收入异常偏高（近30天×12 约为近12个月实际 3.6 倍），可持续性存疑",
+    "持币人收入仅占收入约 1.1%，价值捕获不明",
+    "2025-12 浏览器扩展被盗 $6–7M，赔付完成情况未核实"
+  ],
+  "unverified": [
+    "合约地址",
+    "已执行回购/销毁",
+    "未来解锁计划",
+    "第三方审计",
+    "真实现货成交占比",
+    "扩展被盗赔付完成情况",
+    "同赛道具体可比项目倍数"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入季度 +302% 但流通率不足 50%、解锁数据缺失、价值捕获不明且现价高于估值目标，B 级观察"
+}
