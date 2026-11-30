@@ -1,0 +1,187 @@
+{
+  "coin_id": "evaa-protocol",
+  "researched_at": "2026-11-30T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "EVAA：TON 链借贷协议代币（沿用 2026-11-23 研究）；据搜索结果链接（Phantom 代币页 URL）BNB Chain 上有合约 0xaa036928c9c0df07d525b55ea8ee690bb5a628c1，未打开核实是否官方合约；最大供应未取得（null）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://phantom.com/tokens/bnb/0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $7.8723、流通市值 $60,741,371、FDV $458,912,272、流通率 13.24%（推算流通约 7,715,816、总量约 58,294,414）；未来 12 个月供应变化未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": null,
+      "claim": "候选文件无 DefiLlama 收入（“无可核实收入，无法估值”）；据搜索结果摘要（CoinEdition 标题）“币价涨 3 倍但 TVL 下降 11%”；沿用 2026-11-23 研究：TVL 约 $6.7M，只有借贷存量没有收入数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://coinedition.com/id/prediksi-harga-evaa-protocol-2026-2030-tvl-unlock/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "mechanism": null,
+      "claim": "候选文件持币人收入为空、质量分“价值捕获”✗；搜索结果标题未出现已执行的回购/销毁/分红",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 1104663847,
+      "claim": "候选文件：30 天日均成交额 $36,822,128（×30 ≈ $1,104,663,847）；主流所现货只有 Kraken；是 30 天 +589.6%、90 天 +977.2% 暴涨期成交，持续性存疑",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（标题）：本次搜索未出现 EVAA 安全事故标题（沿用 2026-11-23 研究：只有 HackenProof 漏洞赏金、Trail of Bits 审计条目）；不足以证明无事故",
+      "sources": [
+        {
+          "url": "https://hackenproof.com/evaa/evaa-web",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "候选文件推算总量由 2026-11-23 的 50,273,001 变为 58,294,414（+16%）、流通由 6,654,106 变为 7,715,816（+16%），一周内供应口径变化未解释；币价 30 天 +590% 而 TVL 下降（据搜索结果标题 -11%），基本面与价格严重背离；市场数据只有候选文件一个来源",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-23.json",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://coinedition.com/id/prediksi-harga-evaa-protocol-2026-2030-tvl-unlock/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "supply_growth_12m_pct": null,
+      "claim": "流通/总量 13.24% < 50%，候选文件标“高稀释风险（流通率 <30%）”；一周内流通推算 +16%；无需求增长抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓；沿用 2026-11-23 研究：据搜索结果摘要 Trail of Bits 资料库有 evaa-finance 审计条目、HackenProof 有漏洞赏金。报告内容未打开",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://trailofbits.com/library/evaa-finance/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "沿用 2026-11-23 研究：据搜索结果标题 The Block 报道 2025-01 私募代币销售融资 $250 万，标题未给出投资机构或团队实名；本次搜索未取得新信息",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/amp/post/335492/ton-defi-lender-evaa-protocol-raises-2-5-million-in-private-token-sale",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "claim": "解锁表只出现在搜索结果（CoinLaunch vesting、OneBullex 代币经济文章），未打开，日期与数量未取得；候选文件标“解锁数据缺失”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-11-30.json",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://coinlaunch.space/projects/evaa-protocol/vesting/",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.onebullex.com/academy/the-economics-of-the-evaa-protocol-tokenomics-and-total-supply-explained",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 7.87231990013989,
+    "circulating_supply": 7715816,
+    "total_supply": 58294414,
+    "supply_by_month": null,
+    "annual_revenue_usd": null,
+    "revenue_growth": {
+      "conservative": null,
+      "base": null,
+      "optimistic": null
+    },
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "无可核实协议收入，无法估值"
+  },
+  "risks": [
+    "流通率仅 13%，FDV 约为流通市值 7.6 倍，解锁抛压大；一周内流通推算 +16%",
+    "30 天 +590%、90 天 +977% 暴涨，长期跌幅曾超 90%，回撤风险极高",
+    "TVL 下降与币价背离，无可核实收入与价值捕获",
+    "供应口径一周内变化未解释"
+  ],
+  "unverified": [
+    "合约地址（BNB 合约仅见于搜索链接）与最大供应",
+    "解锁计划",
+    "协议收入/手续费",
+    "价值捕获机制",
+    "安全事故",
+    "团队实名与投资机构",
+    "审计报告内容"
+  ],
+  "catalysts": [],
+  "summary_reason": "路径 A 超跌暴涨观察：价格较 11-23 再涨约 3.4 倍，但无收入、流通仅 13%、TVL 下降、供应口径变化，不具备推荐条件"
+}
