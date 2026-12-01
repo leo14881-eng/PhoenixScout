@@ -1,0 +1,212 @@
+{
+  "coin_id": "just",
+  "researched_at": "2026-12-01T10:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "JST（TRON 链）：合约 TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9 沿用 2026-11-24/11-17 研究（本次未重新核实）；候选文件 2026-12-01 显示市值=FDV=$1,357,114,627、流通/总量 100%，按现价推得流通约 7,897,599,110；服务器研究口径未来 12 个月流通量 8,018,019,892",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-24-just.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 2026-12-01：价格 $0.169258（prelim）/ $0.171839（pathBNotListed），市值 $1,357,114,627，FDV $1,357,114,627，circRatio 1.0，unlock12mPct 0、unlock36mPct 0；未来 12 个月供应持平或因回购销毁下降",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件 2026-12-01（DefiLlama 口径）：季度收入 q0 $745,087 / q1 $128,029 / q2 $120,883，最近季度 +482%；近 12 个月实际 $1,147,164，近30天×12 $7,770,660、近90天×4 $2,974,064，服务器标记 spike（近期异常偏高）。JustLend 借贷活动真实存在，但可核实收入规模小",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "buyback",
+      "claim": "据搜索结果摘要（标题）：JST 已完成多轮回购销毁（第 5 轮超 1.7 亿枚、约 $23.53M；累计销毁超 3.55 亿枚），Q1 2026 累计回购 $60.03M；'$50M 储备金 + DAO 治理' 升级为公告，不计为已执行。候选文件 DefiLlama 持币人收入年化为 0（未计入回购）",
+      "sources": [
+        {
+          "url": "https://cryptoslate.com/just-completes-5th-jst-buyback-burn-over-170m-tokens-23-53m-burned-ahead-of-major-deflationary-upgrade/",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/just-reports-q1-2026-financials-total-buyback-amounts-reach-60-03m",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://cryptoslate.com/?p=548656",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": null,
+      "claim": "候选文件 2026-12-01：30 天日均成交 $26,726,789（约合 30 天 $8.0 亿，总成交口径，未拆分现货）；主流交易所现货 Binance、Kraken。约 39% 成交集中在 HTX（沿用 2026-11-17 研究）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-17-just.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要：搜索 'JustLend exploit OR hack OR security incident' 结果均为其他借贷协议（UwU Lend、zkLend、Purrlend 等）事件，JustLend 仅出现 Immunefi 漏洞赏金页；未见 JustLend 被攻击，但仅凭标题不能确认",
+      "sources": [
+        {
+          "url": "https://immunefi.com/bug-bounty/justlenddao/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "重大矛盾未解决：DefiLlama 近 12 个月收入约 $1.15M，而据搜索结果摘要 Q1 2026 累计回购达 $60.03M，回购资金远超可核实协议收入；近30天×12（$7.77M）是 12 个月实际的 6.8 倍；候选文件内 prelim.annualRevenue $2,988,536 与 pathBNotListed.revenueAnnual $1,147,164 口径不同",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/just-reports-q1-2026-financials-total-buyback-amounts-reach-60-03m",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "supply_growth_12m_pct": 0,
+      "claim": "候选文件：circRatio 1.0、unlock12mPct 0；回购销毁持续，12 个月供应增长 ≤0%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分'第三方审计'为 ✓（DefiLlama 审计记录），本次未打开审计报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "候选文件质量分'团队背景'缺失；沿用 2026-11-17 研究：TRON/孙宇晨生态推广，未找到实名核心团队页",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-17-just.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "claim": "候选文件：circRatio 1.0，unlock12mPct 0、unlock36mPct 0，视为已全部流通（沿用 2026-11-17 研究，未找到官方代币经济页）",
+      "unlock_12m_pct": 0,
+      "unlock_36m_pct": 0,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": true,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-17-just.json",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.169258,
+    "circulating_supply": 8018019892,
+    "total_supply": 8018019892,
+    "supply_by_month": {
+      "12": 8018019892,
+      "24": 8018019892,
+      "36": 8018019892
+    },
+    "annual_revenue_usd": 1147164,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 3.5,
+      "median": 8.17,
+      "p75": 20.33
+    },
+    "peers": [
+      {
+        "name": "DefiLlama 全部协议（75 个，同赛道 Liquid Staking 不足 5 个）",
+        "multiple": 8.17,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，服务器 used=近12个月实际 $1,147,164）；增速与倍数取自候选文件 prelim.just；供应按不变"
+  },
+  "risks": [
+    "市值/收入约 1,180 倍，现价远高于服务器估值目标 $0.00117（gate：现价已高于估值目标）",
+    "回购资金远超可核实协议收入，依赖储备等外部资金，可持续性存疑",
+    "近 30 天收入异常偏高（spike），季度 +482% 可能不可持续",
+    "币价 90 天 +67.5%、30 天 +26.7%，短期涨幅大",
+    "成交集中于 HTX，治理集中、团队未实名"
+  ],
+  "unverified": [
+    "no_security_issue（仅凭搜索标题）",
+    "第三方审计报告",
+    "团队实名",
+    "回购链上交易与资金来源",
+    "$50M 储备金回购升级是否执行",
+    "30 天纯现货成交额",
+    "合约地址与最大供应（沿用 2026-11-17 研究）"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要，JUST 宣布 DAO 治理 + $50M 储备金升级回购销毁机制（公告，未核实执行）",
+      "url": "https://www.kucoin.com/news/flash/just-upgrades-jst-buyback-and-burn-mechanism-with-dao-governance-and-50m-reserve-fund",
+      "date": "2026-12-01"
+    }
+  ],
+  "summary_reason": "全流通、已执行多轮回购销毁、流动性好，但可核实收入仅约 $1.1M/年、回购远超收入、估值极高，维持 B"
+}

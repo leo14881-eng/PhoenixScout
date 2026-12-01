@@ -1,0 +1,196 @@
+{
+  "coin_id": "geodnet",
+  "researched_at": "2026-12-01T10:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "合约地址未重新核实（本次不打开网页）；候选文件（服务器取自 CoinGecko）价格 $0.19859、市值 $147,145,590、FDV $180,762,821，推得流通约 740,952,480、总量约 910,232,243（11-21 为 923.4M，继续略降，与销毁一致）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：流通率 81.4%；服务器标“解锁数据缺失、解锁数据冲突”；历史研究记录的 CoinGecko 与 DefiLlama 流通量冲突（约 745M vs 447M）未解决，无官方 12 个月释放表",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-21-geodnet.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度收入 q2 $2,458,092 → q1 $2,746,317 → q0 $2,811,440，最近季度 +2.4%；近12个月实际 $10,115,198，近30天×12 $11,504,856，近90天×4 $11,140,708（无 spike）。增速放缓但仍为正",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "buyback",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $9,331,700（约为协议收入 92%，回购销毁口径）；推得总量持续下降，说明销毁在执行。据搜索结果摘要（CoinStats 标题“80% Burn Rate”、Blockworks 透明度报告条目）有回购销毁披露，逐月金额未核实。协议收入不等于持币人利润",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://coinstats.app/news/274a2d887e4253db8b6d05dad925d1346d67033500b9eec4c6fe0719ca22b9a5_Geodnet-Token-Listing-on-Coinbase-Can-80-Burn-Rate-Fuel-GEOD-Price",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://blockworks.com/token-transparency/filing/geodnet",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 75406625,
+      "claim": "候选文件：30 天日均成交额 $2,513,554（30 天合计约 $75.4M，CoinGecko 口径，可能含 DEX），高于 50 万美元门槛；主流交易所现货：Coinbase",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要：搜索 'GEODNET audit OR hack OR security' 未见 GEODNET 自身安全事故（结果多为 GeoServer 等无关项目）；仅凭标题不能确认",
+      "sources": [
+        {
+          "url": "https://www.cyberscope.io/audits/coin-geodnet",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "流通量来源冲突（CoinGecko vs DefiLlama）仍未解决，候选文件服务器仍标“解锁数据冲突”；收入三个口径之间一致",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "CoinGecko 口径流通率 81.4%（≥50%），尚未流通约 169.3M = 流通量 22.8%（全部释放上限，不是 12 个月实际数）；据搜索结果摘要 DefiLlama 解锁页标题显示下一次解锁仅占流通 0.019%（挖矿日常释放），但流通量冲突未解决，不能认定",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://defillama.com/unlocks/geodnet",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "据搜索结果摘要：Cyberscope 有“coin-geodnet”条目，未打开核实范围与日期；候选文件显示 DefiLlama 无审计记录（未知）",
+      "sources": [
+        {
+          "url": "https://www.cyberscope.io/audits/coin-geodnet",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用 2026-11-14/11-21 研究（据搜索结果摘要）：联合创始人兼 CEO Mike Horton 实名可查；候选文件质量分'团队背景' ✓",
+      "sources": [
+        {
+          "url": "https://insideunmannedsystems.com/geodnet-ceo-mike-horton-discusses-the-future-of-blockchain-based-gnss-reference-networks-at-xponential-2024/",
+          "date": "2026-11-14"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": true,
+      "claim": "无官方 12/36 个月解锁表可核实；据搜索结果摘要 DefiLlama 解锁页标题“Unlock Value $16,828.66，0.019% of float”（日常挖矿小额释放，日期未显示）；11-14 研究记录私募第 3 轮自报约 2026-12 释放完，数量未核实；流通量来源冲突",
+      "sources": [
+        {
+          "url": "https://defillama.com/unlocks/geodnet",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.195423,
+    "circulating_supply": 740952480,
+    "total_supply": 910232243,
+    "supply_by_month": {},
+    "annual_revenue_usd": 10115198,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.1541,
+      "optimistic": 0.3082
+    },
+    "peer_multiples": {
+      "p25": 3.5,
+      "median": 8.17,
+      "p75": 20.33
+    },
+    "peers": [
+      {
+        "name": "DefiLlama 全部协议（75 个，同赛道 Oracle 不足 5 个）",
+        "multiple": 8.17,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-01.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，近12个月实际 $10,115,198，取自候选文件）；增速与倍数取自候选文件 prelim.geodnet"
+  },
+  "risks": [
+    "当前倍数约 13 倍高于中位数 8.2 倍，现价高于代码估值目标 $0.089；乐观情景 36 个月约 3.5 倍，未达 5 倍",
+    "收入增速放缓到季度 +2.4%",
+    "流通量与解锁数据来源冲突，私募第 3 轮可能 2026-12 释放完",
+    "回购销毁逐月金额未核实；币价 30 天 -20.9%"
+  ],
+  "unverified": [
+    "合约地址",
+    "未来 12/36 个月解锁比例和下一次大额解锁",
+    "真实流通量（CoinGecko vs DefiLlama 冲突）",
+    "第三方审计（Cyberscope 条目未打开）",
+    "安全事故（仅凭搜索标题）",
+    "每月已执行回购销毁的确切金额"
+  ],
+  "catalysts": [],
+  "summary_reason": "真实 RTK 订阅收入（年化约 $10.1M）且持币人收入约占 92%，但增速放缓、现价高于估值目标、解锁数据冲突，维持观察"
+}
