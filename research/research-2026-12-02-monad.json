@@ -1,0 +1,215 @@
+{
+  "coin_id": "monad",
+  "researched_at": "2026-12-02T14:45:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "MON 为 Monad L1 原生代币（无合约地址）；主网 2025-11-24 上线（The Block）；候选文件 FDV/价格 推算总量 ≈ 101.59B（最大供应未核实，原生代币含增发）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.theblock.co/post/380094/monad-mainnet-launches",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.008613，流通市值 $222.00M，FDV $874.92M，流通率 25.37%（≈25.78B / 101.59B）；但 2026-11-24 一周年解锁规模据搜索结果摘要有 10.7B 与 16.6B 两种说法，CoinGecko 流通量是否已计入未核实，未来 12 个月供应变化无可核实数字",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://coinranking.com/news/monad-token-unlock-releases-16-6-billion-mon-november-24",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://pluang.com/en/news-feed/monad-buka-kunci-nov-24-10-7-miliar-mon-terbebas",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama）：协议收入 近30天×12 $3.17M、近90天×4 $3.67M、近12个月实际 $1.95M（采用）；最近季度收入 +61.0%；持币人收入年化 $3.22M。运营约 12 个月（主网 2025-11-24）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "other",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $3.22M > 0（服务器质量分“价值捕获”✓）；具体机制（基础费销毁或质押分配）仅凭搜索结果摘要无法确认。另据搜索结果摘要：Monad 基金会 $60M 早期投资者退出（回购）计划几乎无人接受，非协议收入回购，不计入",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://pro.edgex.exchange/en-US/news/article/monad-foundation-60m-mon-buyback-offer",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://yellow.com/news/monad-60m-exit-public-records",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 678750513,
+      "claim": "候选文件：30 天日均成交额 $22.63M（30 天合计约 $678.8M），Coinbase、OKX、Bybit、Kraken 有现货",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Monad 链上 BTCFi 协议 Echo Protocol 被攻击，攻击者用管理员密钥增发约 1,000 eBTC（名义 $76.7M），实际抽走约 $816K；Monad 联合创始人确认网络本身未受影响。时间据报道链接推测为 2026-05，未核实；赔付无证据。未见 Monad 链本身的资金损失或停机",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/post/401771/echo-protocol-monad-exploit",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://yellow.com/news/echo-protocol-monad-exploit-may-hacks",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/monad-co-founder-confirms-network-unaffected-by-echoprotocol-security-incident",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件持币人收入年化 $3.22M 高于协议收入（12 个月实际）$1.95M，口径差异未解释；11-24 解锁规模 10.7B 与 16.6B 两说冲突；“$60M 退出计划”有报道称公开链上记录找不到痕迹",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://coinranking.com/news/monad-token-unlock-releases-16-6-billion-mon-november-24",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://pluang.com/en/news-feed/monad-buka-kunci-nov-24-10-7-miliar-mon-terbebas",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://yellow.com/news/monad-60m-exit-public-records",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "supply_growth_12m_pct": null,
+      "claim": "流通/总量 25.4% < 50%，不满足第 9 项；主网时 50.6% 锁仓（The Block），一周年悬崖后进入后续释放，未来 12 个月增长数字未核实；无抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.theblock.co/post/380094/monad-mainnet-launches",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://cryptoticker.io/en/monad-mon-unlock-lock-up-expiry/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "搜索结果未给出客户端/共识审计报告，未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-02.json",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Monad Labs 由前 Jump Trading 开发者创立（2023 年融资 $19M），2024-04 Paradigm 领投 $225M（Greenoaks、Jump Crypto 参与）",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/post/287257/monad-labs-raises-225-million-in-funding-round-led-by-paradigm",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.theblock.co/post/211352/monad-labs-funding-blockchain-former-jump-trading-developers",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要：2026-11-24 一周年悬崖解锁，规模 10.7B 或 16.6B MON（两说冲突）；之后团队/投资人的按月释放计划、下一次大额解锁日期和数量未能从摘要核实",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": true,
+      "sources": [
+        {
+          "url": "https://coinranking.com/news/monad-token-unlock-releases-16-6-billion-mon-november-24",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://pluang.com/en/news-feed/monad-buka-kunci-nov-24-10-7-miliar-mon-terbebas",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://coinedition.com/monad-leads-november-token-unlocks-with-323m-release/",
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.008612564500282785,
+    "circulating_supply": 25776733166,
+    "total_supply": 101586441526,
+    "supply_by_month": null,
+    "annual_revenue_usd": 1951817,
+    "revenue_growth": null,
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama，服务器取 min 口径 = 近12个月实际 $1.95M）；公链不按协议收入估值，流通市值/年收入 ≈ 114 倍，不输出情景"
+  },
+  "risks": [
+    "流通率仅 25.4%，2026-11-24 悬崖后持续释放，高稀释风险",
+    "币价 30 天 -55.1%、90 天 -66.0%",
+    "解锁规模来源冲突（10.7B vs 16.6B），后续解锁表缺失",
+    "公链类无法估值，流通市值/收入约 114 倍",
+    "生态应用（Echo Protocol）被攻击"
+  ],
+  "unverified": [
+    "11-24 解锁规模及 CoinGecko 流通量是否已计入",
+    "未来 12/36 个月解锁比例、下一次大额解锁",
+    "价值捕获具体机制（基础费销毁/质押）与持币人收入口径",
+    "核心客户端审计",
+    "Echo Protocol 事件确切日期与赔付",
+    "最大供应与年增发率"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增（最近季度 +61%）且币价 90 天 -66%，但流通率 25% 且解锁数据冲突、公链无法估值，只能观察"
+}
