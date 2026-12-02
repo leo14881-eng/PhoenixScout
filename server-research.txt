@@ -153,3 +153,5 @@ research-2026-11-30-evaa-protocol.json
 research-2026-11-30-venus.json
 research-2026-12-01-geodnet.json
 research-2026-12-01-just.json
+research-2026-12-02-arbitrum.json
+research-2026-12-02-monad.json
