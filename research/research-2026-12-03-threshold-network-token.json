@@ -1,0 +1,207 @@
+{
+  "coin_id": "threshold-network-token",
+  "researched_at": "2026-12-03T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "T：以太坊合约 0xcdf7028ceab81fa0c6971208e83fa7872994bee5（沿用 2026-11-19 研究）；无最大供应",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-26-threshold-network-token.json",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.003730，流通市值 = FDV $41.53M，流通率 100%（推算约 11.13B）；无最大供应，未来 12 个月是否增发未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-26-threshold-network-token.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：tBTC 桥收入，季度收入 q0 $0.25M、q1 $0.14M、q2 $0.13M（连增，最近季度 +71.0%）；年化口径 30d×12 $1.96M、90d×4 $0.97M、近12个月实际 $0.64M，采用 $0.64M；标“近期收入异常偏高”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "mechanism": "buyback",
+      "claim": "据搜索结果摘要：2025-04-17 DAO 重组并“launches strategic reinvestment via T token buyback”（Decrypt/The Defiant 新闻稿），Daily Hodl 称回购消息后 T 周涨 55%；2026-12-03 重新搜索仍未见已执行回购的数量和日期；候选文件持币人收入 $0、质量分“价值捕获”✗",
+      "sources": [
+        {
+          "url": "https://decrypt.co/315301/threshold-network-restructures-for-profitability-launches-strategic-reinvestment-via-t-token-buyback",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://dailyhodl.com/2025/04/19/native-asset-of-bitcoin-defi-project-surges-by-more-than-55-this-week-amid-new-token-buyback",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 69498016,
+      "claim": "候选文件：30 天日均成交额 $2.32M（≥50 万门槛），Binance、Coinbase、Kraken、OKX 有现货（候选文件质量分交易所字段）；成交额为服务器 CoinGecko 口径，未单独剔除衍生品/刷量",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故分开记录（据搜索结果摘要）：① 2026-05-18 攻击者试图无抵押铸造 tBTC 失败，官方称未发出无效 tBTC、用户资金未受风险，无损失（沿用 2026-11-19 研究）；② 新见标题：tBTC 赎回冻结 11 天（investinglive/edgex）、“tBTC bridge resumes, Aave $120M reserve frozen”（Cointelegraph）、“所有 tBTC 节点运营者已修补或下线（Linux 内核漏洞）”（edgex），日期与是否与①为同一事件未核实，标题显示桥已恢复；③ 过往交易延展性漏洞经 Immunefi 赏金修复，无资金损失",
+      "sources": [
+        {
+          "url": "https://cointelegraph.com/news/tbtc-bridge-resumes-aave-120m-reserve-frozen",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://investinglive.com/cryptocurrency/11-day-bitcoin-redemption-freeze-the-risk-hiding-inside-btc-backed-tokens/",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://pro.edgex.exchange/en-US/news/article/threshold-tbtc-operators-patched-offline-linux-kernel-flaw",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/threshold-network-thwarts-malicious-attempt-to-mint-tbtc-without-backing",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.threshold.network/blog/a-tale-of-two-bugs",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "总量约 11.1B 与初始 10B 设计不同（增发历史未核实）；收入 30d×12 为 12 个月实际约 3.1 倍；11-19 研究发现 30 天成交曾被单日异常放量主导",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-26-threshold-network-token.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "流通率 100%（≥50%）；但无最大供应、未来 12 个月增发量未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓（DefiLlama 审计记录）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "Threshold 由 Keep Network 与 NuCypher 2022 年合并而来（沿用 2026-11-19 研究的搜索结果）；候选文件质量分“团队背景”✓；现任核心成员实名未确认",
+      "sources": [
+        {
+          "url": "https://blog.threshold.network/decentralized-merger",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-26-threshold-network-token.json",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "claim": "候选文件流通率 100%，似无锁仓，但官方解锁/增发计划未从搜索摘要获得（候选文件 unlock 标“解锁数据缺失”）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.003729887953411277,
+    "circulating_supply": 11134320000,
+    "total_supply": 11134320000,
+    "supply_by_month": null,
+    "annual_revenue_usd": 635485,
+    "revenue_growth": null,
+    "peer_multiples": {
+      "p25": 3.59,
+      "median": 8.81,
+      "p75": 20.7
+    },
+    "peers": [
+      {
+        "name": "DefiLlama 全部协议（75 个协议，服务器计算的流通市值/年化收入分位数）",
+        "multiple": 8.81,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-03.json"
+      }
+    ],
+    "metric": "Threshold 协议收入（DefiLlama revenue 口径，候选文件 revenueBasis.used = 近 12 个月实际）；同赛道 Decentralized BTC 0 个，服务器退回全部协议 75 个分位数；流通量由市值除以价格推算"
+  },
+  "risks": [
+    "流通市值约为年化收入 65 倍，现价远高于候选估值目标",
+    "收入规模很小（年化 $0.64M）",
+    "tBTC 桥多次暂停/赎回冻结（含 11 天冻结报道）",
+    "无最大供应，增发未核实"
+  ],
+  "unverified": [
+    "回购是否实际执行及数量",
+    "未来 12 个月增发/解锁",
+    "各次暂停/冻结事件的日期、关系与是否完全恢复",
+    "现任团队实名",
+    "合约地址（沿用 2026-11-19 研究）"
+  ],
+  "catalysts": [],
+  "summary_reason": "tBTC 桥有真实收入且连增，但规模小、回购执行未证实、桥多次暂停、估值远高于目标，观察"
+}
