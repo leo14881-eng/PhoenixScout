@@ -1,0 +1,224 @@
+{
+  "coin_id": "lighter",
+  "researched_at": "2026-12-04T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "LIT：Ethereum 0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2（沿用 2026-11-20 研究）；候选文件按 FDV/价格推算总量约 983.1M；最大供应 1B 沿用 2026-11-20 研究",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.theblock.co/post/383940/lighter-native-token-lit",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 2026-12-04：价格 $2.475，市值 $619.4M，FDV $2432.9M，流通率 25.5%；据搜索结果摘要（标题）2026 年 12 月起团队/投资人解锁悬崖，具体数量与日期未核实，未来 12 个月供应变化不可核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $7.25M → $8.08M → $15.01M，最近季度 +85.7%；年化协议收入（保守口径）$50.6M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $44.0M > 0；据搜索结果摘要（标题）：2026-01 The Block“protocol indicates active buyback”，KuCoin“Lighter repurchases 7.48M LIT（约流通量 3%）”，2026-07“Lighter burns 15.6 million LIT”——属已执行回购销毁；累计规模未逐笔核实。注意：协议收入≠持币人利润",
+      "mechanism": "buyback",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.theblock.co/post/384399/lighter-lit-buyback",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/lighter-repurchases-7-48m-lit-tokens-accounting-for-3-of-circulating-supply",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.mitrade.com/insights/news/live-news/article-3-1893370-20260711",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交 $65.2M（30 天合计按日均×30 推算约 $1.96B，现货占比未核实）；主流所现货：Bybit、OKX、Coinbase、Kraken",
+      "spot_volume_30d_usd": 1955986233,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（标题），分开记录：① 2026-11-17 前后一名交易者 API 密钥泄露，$10M 以上被转走，Lighter 暂停提款后恢复，追回/返还约 $5M USDC（The Block、Crypto Briefing 标题）；Unchained 标题称合约未被攻破；剩余损失是否赔付未见证据。② 另有 AMBCrypto 标题“重大故障后以稳定币补偿用户”、The Defiant 标题“向受故障影响用户发放积分”，日期与金额未核实。③ forklog 标题称金库在 ARC 代币交易亏损 $8.2M（沿用 2026-11-27 研究，未核实）",
+      "sources": [
+        {
+          "url": "https://theblock.co/news/defi/2026-11-17-lighter-reopens-withdrawals-after-traders-api-key-leak-returns-about-5-million-in-usdc-442113",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://unchainedcrypto.com/lighter-pins-drain-on-traders-leaked-api-key-says-contracts-were-not-hit/",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://cryptobriefing.com/lighter-api-key-security-exploit/",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://ambcrypto.com/lighter-dex-to-repay-users-in-stablecoins-after-major-outage-details/amp/",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://thedefiant.io/lighter-distributes-points-to-users-affected-by-platform-outage",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 prelim 年化收入 $60.2M 与 pathBNotListed 保守口径 $50.6M 口径不同；prelim 同类为全部协议 74 个、估值目标为 Derivatives 5 个（中位数 4.2 倍），两者结论差异大；解锁数量缺失无法交叉核对",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "流通率 25.5% < 50%（候选文件）；据搜索结果标题团队/投资人占比高、2026 年 12 月起解锁悬崖；无抵消稀释的强证据",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://cointelegraph.com/news/lighter-lit-tokenomics-split-community-reaction",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "沿用 2026-11-20 研究：据搜索结果摘要（标题）zkSecurity 发布 Lighter 电路审计报告；候选文件质量分“第三方审计”为 ✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://reports.zksecurity.xyz/reports/zklighter-block.md",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用 2026-11-20 研究：创始人 Vladimir Novakovski 实名；融资 $68M，Founders Fund、Robinhood 参投（据搜索结果标题）",
+      "sources": [
+        {
+          "url": "https://thedefiant.io/news/defi/lighter-becomes-top-perp-dex-by-volume-reveals-usd68-million-raise",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要（标题）：TGE 2025-12-30，团队/投资人份额 1 年锁定后线性释放，2026 年 12 月首次解锁悬崖；具体日期与数量未从摘要取得",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://www.tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://coinlaunch.space/projects/lighter/vesting/?timeStatus=past",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2025-12-30-lighter-native-token-lit-383940",
+          "date": "2026-12-04"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 2.47477100044006,
+    "circulating_supply": 250300825,
+    "total_supply": 983090812,
+    "supply_by_month": null,
+    "annual_revenue_usd": 50640063.0,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 3.33,
+      "median": 8.56,
+      "p75": 19.55
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 74 个的流通市值/年化收入分位数",
+        "multiple": 8.56,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-04.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，候选文件 pathBNotListed.revenueAnnual）"
+  },
+  "risks": [
+    "流通仅约 25%，FDV 约为市值 3.9 倍；2026 年 12 月团队/投资人解锁悬崖就在本月",
+    "2026-11-17 API 密钥事件 $10M+ 被转走，仅追回约 $5M，剩余赔付不明",
+    "按同赛道（Derivatives）倍数现价远高于估值目标",
+    "90 天币价 -48.6%"
+  ],
+  "unverified": [
+    "12 月解锁具体日期与数量、未来 12/36 个月解锁比例",
+    "回购销毁累计规模与链上记录",
+    "API 密钥事件最终损失与赔付；故障补偿事件的日期与金额",
+    "金库 ARC 交易亏损 $8.2M",
+    "30 天成交额中现货占比",
+    "合约地址与最大供应 1B（沿用 2026-11-20 研究）"
+  ],
+  "catalysts": [],
+  "summary_reason": "永续 DEX 最近季度收入 +86%、回购销毁已执行，但流通仅 25%、本月解锁悬崖、刚发生 API 密钥盗币事件，只能观察"
+}
