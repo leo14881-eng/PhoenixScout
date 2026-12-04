@@ -159,3 +159,6 @@ research-2026-12-03-overtime.json
 research-2026-12-03-pyth-network.json
 research-2026-12-03-threshold-network-token.json
 research-2026-12-03-venice-token.json
+research-2026-12-04-fxn-token.json
+research-2026-12-04-lighter.json
+research-2026-12-04-yield-basis.json
