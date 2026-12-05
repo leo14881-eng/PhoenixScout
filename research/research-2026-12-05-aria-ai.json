@@ -1,0 +1,225 @@
+{
+  "coin_id": "aria-ai",
+  "researched_at": "2026-12-05T03:30:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "Aria.AI（ARIA），BNB Chain，合约 0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238（沿用 2026-11-03 研究）；候选文件 2026-12-05 总量/最大供应 1,000,000,000",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-05.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": false,
+      "claim": "候选文件 2026-12-05：价格 $0.197469（路径 A 计算价 $0.20524），市值 $36,126,050，FDV $197,410,110，流通 183,000,000（仍等于官方 TGE 释放量 18.3%，疑未更新）。沿用 2026-11-03 研究：DropsTab 显示流通约 4.4 亿，两源相差 2 倍以上；据搜索结果摘要，games.gg 有“AriaAI Updates $ARIA Tokenomics”报道（未打开，内容未核实）。TGE 日期未知，未来 12 个月供应变化无法核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-05.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://games.gg/hi/news/ariaai-updates-aria-tokenomics/",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": null,
+      "claim": "候选文件无收入数据（不在路径 B / DefiLlama）；沿用 2026-11-03 研究：未找到用户数、收入或付费数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-05.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": false,
+      "mechanism": "other",
+      "claim": "沿用 2026-11-03 研究：代币用途为治理、游戏内消耗、AI 使用，无回购/销毁/手续费分配；据搜索结果摘要，本次未见任何已执行回购或销毁",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": null,
+      "spot_volume_30d_usd": null,
+      "claim": "候选文件 2026-12-05：24h 成交 $16,361,380，30 天日均 $25,594,691（总口径，含 DEX，单日最大占比 38.5%，前三大交易所集中度 54.6%）；沿用 2026-11-03 研究：无 Binance/Coinbase/OKX/Bybit/Kraken/Upbit 现货，Binance 仅永续合约。严格口径主流 CEX 现货 30 天成交额未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-05.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": false,
+      "claim": "据搜索结果摘要（标题）：AInvest 报道“ARIA Token Crashes 80% After Sentinacle Flags Unverified Code Risks”（2026-04）；Bitcoin.com 报道创新高后瞬间暴跌 80%。沿用 2026-11-03 研究：未发现合约被盗，但有闪崩与操纵嫌疑。未验证合约代码风险未见项目方解决说明，按未解决处理。无资金损失/赔付证据",
+      "sources": [
+        {
+          "url": "https://www.ainvest.com/news/aria-token-crashes-80-sentinacle-flags-unverified-code-risks-2604/",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://news.bitcoin.com/aria-token-plummets-80-moments-after-reaching-new-all-time-high/",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "流通量口径冲突（CoinGecko/候选文件 1.83 亿 vs DropsTab 4.40 亿，沿用 2026-11-03 研究）仍未解决",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-05.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件：流通/总量 18.3% < 50%；官方归属表（沿用 2026-11-03 研究）社区 51%、团队 15%、投资人 8.5%、生态 9.7% 仍在线性释放，无需求增长抵消稀释的证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-05.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "据搜索结果摘要：Cyberscope 有“coin-aria-ai”审计页面、CertiK Skynet 有 aria 项目页（均未打开，是否为同一项目、审计范围和结论未核实）；另有报道称 Sentinacle 标记未验证代码风险",
+      "sources": [
+        {
+          "url": "https://www.cyberscope.io/audits/coin-aria-ai",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://skynet-cn.certik.com/projects/aria",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "沿用 2026-11-03 研究：无团队页，未找到实名团队；据搜索结果摘要，RootData 有 Aria 项目页（未打开，可能为同名项目）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/Aria?k=MTU4ODE%3D",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要，CoinGlass、DropsTab、tokenomics.com 有 ARIA 解锁页（未打开）；沿用 2026-11-03 研究：TGE 日期未知、下次解锁日期缺失，流通口径冲突导致 12/36 个月解锁比例无法计算",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": true,
+      "sources": [
+        {
+          "url": "https://www.coinglass.com/currencies/ARIA/vesting",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://dropstab.com/coins/aria/vesting",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://app.tokenomics.com/tokenomics/aria/unlocks",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-03-aria-ai.json",
+          "date": "2026-12-05"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": true,
+  "scenario_inputs": {
+    "price_usd": 0.197469,
+    "circulating_supply": 183000000,
+    "total_supply": 1000000000,
+    "supply_by_month": {
+      "12": null,
+      "24": null,
+      "36": null
+    },
+    "annual_revenue_usd": null,
+    "revenue_growth": {
+      "conservative": null,
+      "base": null,
+      "optimistic": null
+    },
+    "peer_multiples": {
+      "p25": null,
+      "median": null,
+      "p75": null
+    },
+    "peers": [],
+    "metric": "无可核实收入，无法估值"
+  },
+  "risks": [
+    "近 30 天 +61%、90 天 +488%，典型投机拉升，曾多次 80—90% 闪崩",
+    "据搜索结果标题，安全方标记未验证合约代码风险",
+    "流通仅 18.3%（或 44%），FDV 约为市值 5.5 倍，持续解锁",
+    "无收入、无价值捕获、无实名团队",
+    "流通量疑为项目自报未更新"
+  ],
+  "unverified": [
+    "真实流通量与 TGE 日期",
+    "解锁计划及下次解锁日期",
+    "tokenomics 更新内容（games.gg 报道未打开）",
+    "产品用户与收入",
+    "团队",
+    "Cyberscope/CertiK 审计是否对应本项目及结论",
+    "主流交易所现货成交额",
+    "合约代码风险是否已解决"
+  ],
+  "catalysts": [],
+  "summary_reason": "路径 A 价格强反弹，但无收入/价值捕获、流通仅 18%、供应口径冲突、有未验证代码风险报道，维持淘汰 C"
+}
