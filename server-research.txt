@@ -163,3 +163,6 @@ research-2026-12-04-fxn-token.json
 research-2026-12-04-lighter.json
 research-2026-12-04-yield-basis.json
 research-2026-12-05-aria-ai.json
+research-2026-12-06-liquity.json
+research-2026-12-06-nest-2.json
+research-2026-12-06-trust-wallet-token.json
