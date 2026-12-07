@@ -166,3 +166,8 @@ research-2026-12-05-aria-ai.json
 research-2026-12-06-liquity.json
 research-2026-12-06-nest-2.json
 research-2026-12-06-trust-wallet-token.json
+research-2026-12-07-hyperlend.json
+research-2026-12-07-near.json
+research-2026-12-07-syrup.json
+research-2026-12-07-venus.json
+research-2026-12-07-yearn-finance.json
