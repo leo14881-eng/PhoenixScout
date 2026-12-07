@@ -1,0 +1,235 @@
+{
+  "coin_id": "near",
+  "researched_at": "2026-12-07T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "NEAR Protocol 原生 L1 代币 NEAR（原生链资产，无合约地址，沿用 2026-11-04 研究）；今日候选文件 coinId near、名称 NEAR Protocol（NEAR）一致",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-04-near.json",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $2.8824、流通市值 $3,779,745,995、FDV $3,779,746,208、流通率 ≈100%（推得流通约 1,311,319,792）；无最大供应，供应变化来自验证者增发。据搜索结果摘要（仅标题）：AltcoinBuzz“NEAR Protocol Approves Token Issuance Cut to 1.6%”、Coinpaper“Token Jumps 7% as Network Cuts Inflation to 1.6%”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.altcoinbuzz.io/near-protocol-token-issuance-cut-1-6-percent",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://coinpaper.com/39218/why-is-near-up-today-token-jumps-7-as-network-cuts-inflation-to-1-6",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $1,688,333 → q1 $1,886,810 → q0 $6,333,726（最近季度 +235.7%）；年化收入 近30天×12 $25,704,540、近90天×4 $25,242,636、近12个月实际 $10,996,883，采用 $10,996,883，spike=true（近期收入异常偏高，可能不可持续）。据搜索结果摘要（仅标题）：Intents 累计成交约 $33B",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.tapbit.com/en/learn/article/near-protocol-intents-buybacks-price-outloo-20261030",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $24,793,002（>0，已发生）。据搜索结果摘要（仅标题）：AMBCrypto“NEAR Intents fuels $2.7M in Q4 buybacks as revenue surges”（已执行回购）；沿用 11-04 研究：自 2026-02-23 起 Intents 收入在公开市场回购 NEAR（不销毁），70% gas 永久销毁但规模小。增发仍大于回购",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://ambcrypto.com/near-intents-fuels-2-7m-in-q4-buybacks-as-revenue-surges/",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-04-near.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "mechanism": "buyback"
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $603,076,473（×30 ≈ $18,092,294,196，换算值）；主流交易所现货 Binance、Coinbase、OKX、Bybit、Kraken",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ],
+      "spot_volume_30d_usd": 18092294196
+    },
+    "no_security_issue": {
+      "ok": true,
+      "claim": "事故 1：2026-10-01 NEAR Intents 因退款余额漏洞被盗约 $3.8M，暂停服务并承诺全额赔付（The Block 标题）；据搜索结果摘要（仅标题）：Cointelegraph“NEAR Intents recovers entire stolen $3.8M after ultimatum to exploiter”、Decrypt“recovers $3.8 million after 48-hour ultimatum”、Crypto Briefing“recovers exploit funds and closes its investigation”、crypto.news“resumes service”——资金已全部追回、服务恢复。NEAR L1 本身未受影响。本次未见其他未解决事故",
+      "sources": [
+        {
+          "url": "https://theblock.co/news/ecosystems/2026-10-01-near-intents-halts-services-after-3-8-million-exploit-promises-full-compensation-417404",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://cointelegraph.com/news/near-intents-recovers-entire-stolen-38m-after-ultimatum-to-exploiter",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://decrypt.co/380014/near-intents-recovers-3-8-million-after-48-hour-ultimatum",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-intents-recovers-exploit-funds/",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://crypto.news/near-intents-resumes-service-after-3-8m-exploit/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件内部口径差异较大：采用年化收入 $11.0M（近12个月实际），而持币人收入年化 $24.8M、prelim 年化收入 $25.4M（近期口径），持币人收入高于采用的协议收入；收入集中在最近一个季度（spike=true）。是否构成矛盾还是口径差异未能核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "claim": "候选文件流通率 ≈100% ≥ 50%；据搜索结果摘要（仅标题）年增发上限已获批降至 1.6%（AltcoinBuzz、Coinpaper），12 个月供应增长约 ≤1.6%（生效日期未核实；按旧上限 2.5% 也 ≤25%）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.altcoinbuzz.io/near-protocol-token-issuance-cut-1-6-percent",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://coinpaper.com/39218/why-is-near-up-today-token-jumps-7-as-network-cuts-inflation-to-1-6",
+          "date": "2026-12-07"
+        }
+      ],
+      "supply_growth_12m_pct": 1.6
+    },
+    "audit": {
+      "ok": null,
+      "claim": "本次未检索到 NEAR 核心协议或 Intents 的第三方审计记录（候选文件质量分审计“未知”）；Intents 2026-10 漏洞说明审计覆盖存疑",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题）：联合创始人 Illia Polosukhin 实名提出协议主权基金方案（The Block、KuCoin）；沿用 11-04 研究：a16z、Multicoin、Pantera、Dragonfly、Coinbase Ventures 等机构投资",
+      "sources": [
+        {
+          "url": "https://theblock.co/post/410528/near-protocol-sovereign-fund",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.kucoin.com/blog/bd-near-protocol-sovereign-wealth-fund-proposal-how-illia-polosukhin-aims-to-use-treasury-and-revenue-for-ecosystem-sustainability",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-04-near.json",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "claim": "候选文件流通率 99.99999%，无锁仓份额待解锁；新增供应来自验证者增发（据搜索结果摘要已降至 1.6%/年），不是解锁",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json",
+          "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.altcoinbuzz.io/near-protocol-token-issuance-cut-1-6-percent",
+          "date": "2026-12-07"
+        }
+      ],
+      "unlock_12m_pct": 0,
+      "unlock_36m_pct": 0,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": true,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 2.882398342479685,
+    "circulating_supply": 1311319792,
+    "total_supply": 1311319866,
+    "supply_by_month": {
+      "12": 1332300909,
+      "24": 1353617723,
+      "36": 1375275607
+    },
+    "annual_revenue_usd": 10996883.38,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 3.032243035819463,
+      "median": 6.9413620973070955,
+      "p75": 17.017991578410108
+    },
+    "peers": [
+      {
+        "name": "全部协议 73 个（同赛道 Bridge 只有 2 个，服务器 prelim 退回全部协议分位数）",
+        "multiple": 6.9413620973070955,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-07.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际 $11.0M）；增速按候选文件 prelim；供应按 1.6%/年增发（据搜索结果摘要），回购不销毁不扣减；公链类，规则上不按协议收入估值，仅供参考"
+  },
+  "risks": [
+    "流通市值/年化收入约 344 倍（采用口径），候选文件估值目标 $0.058 远低于现价",
+    "收入集中在最近一个季度（+236%），近期收入异常偏高可能不可持续",
+    "公链类，不按协议收入估值，最高 B",
+    "回购不销毁，增发仍大于回购"
+  ],
+  "unverified": [
+    "1.6% 增发上限的生效日期",
+    "核心协议与 Intents 审计",
+    "持币人收入与协议收入口径差异原因"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：NEAR 年增发上限获批降至 1.6%",
+      "url": "https://www.altcoinbuzz.io/near-protocol-token-issuance-cut-1-6-percent",
+      "date": "2026-12-07"
+    }
+  ],
+  "summary_reason": "Intents 收入暴增、已执行回购、增发降至 1.6%、被盗资金已追回，但市值/收入数百倍且为公链类，无 5 倍估值空间，B 级观察"
+}
