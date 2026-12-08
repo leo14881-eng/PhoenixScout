@@ -1,0 +1,1834 @@
+{
+  "scanDay" : "2026-12-08",
+  "status" : "ok",
+  "benchmarks" : {
+    "btcLong" : -0.4027884193196739,
+    "ethLong" : -0.4955819061858907,
+    "benchALong" : -0.684480236596424,
+    "btcRecent" : -0.2675996491675643,
+    "ethRecent" : -0.24724050619361004,
+    "benchARecent" : -0.2674286077628961,
+    "btc30" : -0.374237135746847,
+    "eth30" : -0.3547453758315745,
+    "benchB30" : -0.18196982603035688,
+    "btc90" : -0.3955693093721657,
+    "eth90" : -0.4191430338373593,
+    "benchB90" : -0.2225017175336389,
+    "btc180" : -0.2287259036734992,
+    "eth180" : -0.1094734023854097,
+    "btc365" : -0.4754551268115953,
+    "eth365" : -0.5284310728352966
+  },
+  "benchInfo" : {
+    "aTotal" : 100,
+    "aComputable" : 95,
+    "aNoCurrentData" : 5,
+    "bTotal" : 100,
+    "bComputable" : 91,
+    "baseDate" : "2025-10-31",
+    "midDate" : "2026-07-31",
+    "breadthTop100Long" : -0.6102497083846862
+  },
+  "pathA" : [ ],
+  "pathB" : [ {
+    "coinId" : "trust-wallet-token",
+    "protocol" : "Trust Wallet",
+    "q0" : 8947960.0,
+    "q1" : 2169300.0,
+    "q2" : 998637.42,
+    "revenueGrowth" : 3.1248144562762183,
+    "price90" : -0.5863195771124,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "near",
+    "protocol" : "NEAR Protocol",
+    "q0" : 6310659.0,
+    "q1" : 1888308.33,
+    "q2" : 1705633.05,
+    "revenueGrowth" : 2.3419642860972814,
+    "price90" : 0.2625526993236085,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "pyth-network",
+    "protocol" : "Pyth Network",
+    "q0" : 2345810.09,
+    "q1" : 703940.19,
+    "q2" : 619055.94,
+    "revenueGrowth" : 2.3323997170839186,
+    "price90" : -0.2372844387845494,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "yield-basis",
+    "protocol" : "Yield Basis",
+    "q0" : 437944.0,
+    "q1" : 137403.0,
+    "q2" : 94659.0,
+    "revenueGrowth" : 2.1872957650124087,
+    "price90" : -0.4210283127806541,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "venus",
+    "protocol" : "Venus",
+    "q0" : 2135765.13,
+    "q1" : 739579.79,
+    "q2" : 672162.69,
+    "revenueGrowth" : 1.8878089408040744,
+    "price90" : -0.3796214684984559,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "venice-token",
+    "protocol" : "Venice Token",
+    "q0" : 3701324.0,
+    "q1" : 1310196.0,
+    "q2" : 566120.6799999999,
+    "revenueGrowth" : 1.82501549386504,
+    "price90" : -0.07978779265176406,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "liquity",
+    "protocol" : "Liquity",
+    "q0" : 352127.54000000004,
+    "q1" : 146242.74,
+    "q2" : 80178.52,
+    "revenueGrowth" : 1.4078292023248475,
+    "price90" : -0.5176297992196705,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "lighter",
+    "protocol" : "Lighter",
+    "q0" : 1.5559631E7,
+    "q1" : 7936842.0,
+    "q2" : 7397435.0,
+    "revenueGrowth" : 0.9604309875388726,
+    "price90" : -0.6096745135417727,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "strike-2",
+    "protocol" : "Strike",
+    "q0" : 122004.0,
+    "q1" : 66912.0,
+    "q2" : 37406.0,
+    "revenueGrowth" : 0.8233500717360114,
+    "price90" : -0.17119664807507062,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  }, {
+    "coinId" : "nest-2",
+    "protocol" : "NEST",
+    "q0" : 2361907.9,
+    "q1" : 1408699.0,
+    "q2" : 1172369.0,
+    "revenueGrowth" : 0.6766590307794638,
+    "price90" : -0.21976356429749422,
+    "pass" : true,
+    "priceLagging" : true,
+    "notes" : [ ]
+  } ],
+  "newPool" : [ {
+    "coin" : {
+      "id" : "aero",
+      "symbol" : "aero",
+      "name" : "Aero",
+      "rank" : 126,
+      "price" : 0.310982,
+      "marketCap" : 2.46493093E8,
+      "fdv" : 6.64254753E8,
+      "circulating" : 7.924749574925327E8,
+      "totalSupply" : 2.135578125E9,
+      "maxSupply" : null,
+      "volume24h" : 2.2897305E7
+    },
+    "firstDay" : "2026-10-23"
+  }, {
+    "coin" : {
+      "id" : "ritual",
+      "symbol" : "ritual",
+      "name" : "Ritual",
+      "rank" : 216,
+      "price" : 0.060497,
+      "marketCap" : 1.08872509E8,
+      "fdv" : 6.04847271E8,
+      "circulating" : 1.8E9,
+      "totalSupply" : 1.0E10,
+      "maxSupply" : 1.0E10,
+      "volume24h" : 4.9654181E7
+    },
+    "firstDay" : "2026-10-28"
+  }, {
+    "coin" : {
+      "id" : "infinity-gaming",
+      "symbol" : "$inf8",
+      "name" : "Infinity Gaming",
+      "rank" : 351,
+      "price" : 0.26571,
+      "marketCap" : 5.3142065E7,
+      "fdv" : 6.6427599E7,
+      "circulating" : 1.9999971944160566E8,
+      "totalSupply" : 2.4999971944160566E8,
+      "maxSupply" : 2.5E8,
+      "volume24h" : 169650.0
+    },
+    "firstDay" : "2026-09-26"
+  }, {
+    "coin" : {
+      "id" : "numa-x",
+      "symbol" : "crx",
+      "name" : "NUMA-X",
+      "rank" : 380,
+      "price" : 0.04839534,
+      "marketCap" : 4.8405332E7,
+      "fdv" : 4.8405332E7,
+      "circulating" : 1.0E9,
+      "totalSupply" : 1.0E9,
+      "maxSupply" : 1.0E9,
+      "volume24h" : 153148.0
+    },
+    "firstDay" : "2026-10-20"
+  }, {
+    "coin" : {
+      "id" : "marscat-token",
+      "symbol" : "mcat",
+      "name" : "Marscat Token",
+      "rank" : 388,
+      "price" : 0.496785,
+      "marketCap" : 4.6721355E7,
+      "fdv" : 4.96722156E8,
+      "circulating" : 9.405933299999988E7,
+      "totalSupply" : 1.0E9,
+      "maxSupply" : 1.0E9,
+      "volume24h" : 626827.0
+    },
+    "firstDay" : "2026-09-16"
+  }, {
+    "coin" : {
+      "id" : "wojak-8",
+      "symbol" : "wojak",
+      "name" : "wojak",
+      "rank" : 390,
+      "price" : 0.04602303,
+      "marketCap" : 4.6042057E7,
+      "fdv" : 4.6042057E7,
+      "circulating" : 1.0E9,
+      "totalSupply" : 1.0E9,
+      "maxSupply" : 1.0E9,
+      "volume24h" : 1538219.0
+    },
+    "firstDay" : "2026-11-23"
+  }, {
+    "coin" : {
+      "id" : "fastx-network-token",
+      "symbol" : "fxnw",
+      "name" : "FastX Network Token",
+      "rank" : 420,
+      "price" : 0.31093,
+      "marketCap" : 4.0435177E7,
+      "fdv" : 3.11039822E8,
+      "circulating" : 1.3E8,
+      "totalSupply" : 1.0E9,
+      "maxSupply" : 1.0E9,
+      "volume24h" : 208597.0
+    },
+    "firstDay" : "2026-09-23"
+  }, {
+    "coin" : {
+      "id" : "ondo-high-growth-powered-by-blackrock",
+      "symbol" : "blkgrwon",
+      "name" : "Ondo High Growth Powered by BlackRock",
+      "rank" : 443,
+      "price" : 4.56,
+      "marketCap" : 3.7463143E7,
+      "fdv" : 3.7463143E7,
+      "circulating" : 8224223.632309764,
+      "totalSupply" : 8224223.632309764,
+      "maxSupply" : null,
+      "volume24h" : 13129.93
+    },
+    "firstDay" : "2026-09-24"
+  }, {
+    "coin" : {
+      "id" : "extended-2",
+      "symbol" : "xten",
+      "name" : "Extended",
+      "rank" : 462,
+      "price" : 0.117465,
+      "marketCap" : 3.5246719E7,
+      "fdv" : 1.16816584E8,
+      "circulating" : 3.0E8,
+      "totalSupply" : 9.9427622637067E8,
+      "maxSupply" : 1.0E9,
+      "volume24h" : 2796606.0
+    },
+    "firstDay" : "2026-11-30"
+  } ],
+  "added" : [ "strike-2:B" ],
+  "dropped" : [ "aria-ai:A", "hyperlend:B", "syrup:B" ],
+  "quality" : {
+    "cgOk" : 343,
+    "cgFailed" : 1,
+    "cgRateLimited" : 0,
+    "llamaOk" : 18,
+    "llamaFailed" : 0,
+    "marketCoins" : 2500,
+    "universeTarget" : 2500,
+    "tracked" : 332,
+    "trackedWithLatest" : 321,
+    "supplyKnown" : 2500,
+    "pathBMapped" : 40,
+    "snapshotStatus" : "快照 snapshot_v1.json 校验通过",
+    "exclusionsFresh" : true,
+    "problems" : [ ]
+  },
+  "reportFile" : null,
+  "aGrades" : [ ],
+  "prelim" : {
+    "trust-wallet-token" : {
+      "coinId" : "trust-wallet-token",
+      "price" : 0.23367,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 3.589016923076923E7,
+      "marketCap" : 9.7365731E7,
+      "currentMultiple" : 2.7128802423290543,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.7126810549985616,
+        "multipleAt" : {
+          "6" : 1.0000000000000002,
+          "12" : 1.0000000000000002,
+          "24" : 1.0000000000000002,
+          "36" : 1.0000000000000002
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.557413452051344,
+          "12" : 2.314868276072309,
+          "24" : 4.694604828216926,
+          "36" : 8.875360863488087
+        },
+        "monthsTo" : {
+          "3" : 17,
+          "5" : 26,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 17.130649790718557,
+        "multipleAt" : {
+          "6" : 2.666977065498192,
+          "12" : 5.543350273131082,
+          "24" : 18.173401092524326,
+          "36" : 50.52020327757298
+        },
+        "monthsTo" : {
+          "3" : 7,
+          "5" : 12,
+          "10" : 18
+        }
+      } ]
+    },
+    "near" : {
+      "coinId" : "near",
+      "price" : 2.95,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 2.53119839010989E7,
+      "marketCap" : 3.875713462E9,
+      "currentMultiple" : 153.11772783767213,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8363478794926803,
+          "12" : 0.6726957589853606,
+          "24" : 0.34539151797072115,
+          "36" : 0.018087276956081717
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.0301311053835225,
+          "12" : 1.0232955763588358,
+          "24" : 0.8198867290765074,
+          "36" : 0.1572451404221415
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 153.11139794861145,
+        "multipleAt" : {
+          "6" : 1.4142135623730951,
+          "12" : 2.0,
+          "24" : 4.0,
+          "36" : 8.0
+        },
+        "monthsTo" : {
+          "3" : 20,
+          "5" : 28,
+          "10" : null
+        }
+      } ]
+    },
+    "pyth-network" : {
+      "coinId" : "pyth-network",
+      "price" : 0.04072679,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 9409018.492857141,
+      "marketCap" : 3.20734468E8,
+      "currentMultiple" : 34.08798359185771,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8468741659328752,
+          "12" : 0.6937483318657505,
+          "24" : 0.3874966637315008,
+          "36" : 0.08124499559725117
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.0633397446192772,
+          "12" : 1.1046397975386035,
+          "24" : 1.0639193926158101,
+          "36" : 0.7063186333855728
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 34.086631914631845,
+        "multipleAt" : {
+          "6" : 1.4142135623730951,
+          "12" : 2.0,
+          "24" : 4.0,
+          "36" : 8.0
+        },
+        "monthsTo" : {
+          "3" : 20,
+          "5" : 28,
+          "10" : null
+        }
+      } ]
+    },
+    "yield-basis" : {
+      "coinId" : "yield-basis",
+      "price" : 0.06123,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 1756588.5714285714,
+      "marketCap" : 1.9081202E7,
+      "currentMultiple" : 10.862647241568885,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8758267530379115,
+          "12" : 0.7516535060758229,
+          "24" : 0.5033070121516456,
+          "36" : 0.25496051822746824
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.154680221203829,
+          "12" : 1.3283773580333895,
+          "24" : 1.7351320741001681,
+          "36" : 2.216547166725378
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 17.130649790718557,
+        "multipleAt" : {
+          "6" : 1.5502431810127162,
+          "12" : 2.384749863129184,
+          "24" : 5.538999452516736,
+          "36" : 12.616998357550205
+        },
+        "monthsTo" : {
+          "3" : 16,
+          "5" : 23,
+          "10" : 33
+        }
+      } ]
+    },
+    "venus" : {
+      "coinId" : "venus",
+      "price" : 2.03,
+      "peerGroup" : "Lending",
+      "peerCount" : 10,
+      "annualRevenue" : 8566530.466483517,
+      "marketCap" : 3.4252144E7,
+      "currentMultiple" : 3.9983683165560717,
+      "peerMultiples" : {
+        "p25" : 3.350545847038851,
+        "median" : 7.067641576861462,
+        "p75" : 13.204795457508064
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 3.350545847038851,
+        "multipleAt" : {
+          "6" : 0.9727187274801938,
+          "12" : 0.9454374549603877,
+          "24" : 0.8908749099207753,
+          "36" : 0.836312364881163
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.067641576861462,
+        "multipleAt" : {
+          "6" : 1.3807196711320235,
+          "12" : 1.8820586720968546,
+          "24" : 3.3961760162905645,
+          "36" : 5.95389603665377
+        },
+        "monthsTo" : {
+          "3" : 22,
+          "5" : 33,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 13.204795457508064,
+        "multipleAt" : {
+          "6" : 1.9553813518716203,
+          "12" : 3.5306536548565655,
+          "24" : 10.12261461942626,
+          "36" : 26.367843858278786
+        },
+        "monthsTo" : {
+          "3" : 11,
+          "5" : 16,
+          "10" : 24
+        }
+      } ]
+    },
+    "venice-token" : {
+      "coinId" : "venice-token",
+      "price" : 23.82,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 1.484596989010989E7,
+      "marketCap" : 1.176699908E9,
+      "currentMultiple" : 79.26056139881408,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8391563778816198,
+          "12" : 0.6783127557632396,
+          "24" : 0.3566255115264792,
+          "36" : 0.03493826728971887
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.0389914390180273,
+          "12" : 1.044998872714192,
+          "24" : 0.8849966181425761,
+          "36" : 0.30374239082079635
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 79.26461369320131,
+        "multipleAt" : {
+          "6" : 1.4142135623730954,
+          "12" : 2.0,
+          "24" : 4.0,
+          "36" : 8.0
+        },
+        "monthsTo" : {
+          "3" : 20,
+          "5" : 28,
+          "10" : null
+        }
+      } ]
+    },
+    "liquity" : {
+      "coinId" : "liquity",
+      "price" : 0.111253,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 1412379.6934065935,
+      "marketCap" : 1.1004943E7,
+      "currentMultiple" : 7.79177373575557,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8925705975601804,
+          "12" : 0.7851411951203608,
+          "24" : 0.5702823902407214,
+          "36" : 0.35542358536108204
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.207504196241819,
+          "12" : 1.4577691430619821,
+          "24" : 2.123307429185945,
+          "36" : 3.0899417156683766
+        },
+        "monthsTo" : {
+          "3" : 36,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 17.130649790718557,
+        "multipleAt" : {
+          "6" : 1.6967181135977405,
+          "12" : 2.7990435355480368,
+          "24" : 7.196174142192146,
+          "36" : 17.588522426576436
+        },
+        "monthsTo" : {
+          "3" : 13,
+          "5" : 20,
+          "10" : 29
+        }
+      } ]
+    },
+    "lighter" : {
+      "coinId" : "lighter",
+      "price" : 1.89,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 6.240950895604396E7,
+      "marketCap" : 4.72315888E8,
+      "currentMultiple" : 7.568011604331959,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8942980293525242,
+          "12" : 0.7885960587050482,
+          "24" : 0.5771921174100965,
+          "36" : 0.3657881761151446
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.212953949060369,
+          "12" : 1.4711182566917238,
+          "24" : 2.1633547700751707,
+          "36" : 3.1800482326691344
+        },
+        "monthsTo" : {
+          "3" : 35,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 17.130649790718557,
+        "multipleAt" : {
+          "6" : 1.7118296642928195,
+          "12" : 2.8417854554309736,
+          "24" : 7.367141821723894,
+          "36" : 18.10142546517168
+        },
+        "monthsTo" : {
+          "3" : 13,
+          "5" : 20,
+          "10" : 29
+        }
+      } ]
+    },
+    "strike-2" : {
+      "coinId" : "strike-2",
+      "price" : 0.456552,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 489356.7032967033,
+      "marketCap" : 8217943.0,
+      "currentMultiple" : 16.793359413771746,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 2.769368259829384,
+        "multipleAt" : {
+          "6" : 0.8608181121927418,
+          "12" : 0.7216362243854839,
+          "24" : 0.44327244877096766,
+          "36" : 0.16490867315645139
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 1.1073305179558695,
+          "12" : 1.2123947456036868,
+          "24" : 1.3871842368110596,
+          "36" : 1.4336645328248843
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 17.130649790718557,
+        "multipleAt" : {
+          "6" : 1.4189477874688239,
+          "12" : 2.013390410675413,
+          "24" : 4.053561642701652,
+          "36" : 8.160684928104958
+        },
+        "monthsTo" : {
+          "3" : 19,
+          "5" : 28,
+          "10" : null
+        }
+      } ]
+    },
+    "nest-2" : {
+      "coinId" : "nest-2",
+      "price" : 0.00827924,
+      "peerGroup" : "全部协议",
+      "peerCount" : 75,
+      "annualRevenue" : 9473586.631868131,
+      "marketCap" : 2644152.0,
+      "currentMultiple" : 0.2791078081352374,
+      "peerMultiples" : {
+        "p25" : 2.769368259829384,
+        "median" : 7.133636524639942,
+        "p75" : 17.130649790718557
+      },
+      "growth" : {
+        "optimistic" : 1.0,
+        "conservative" : 0.0,
+        "base" : 0.5
+      },
+      "scenarios" : [ {
+        "name" : "conservative",
+        "label" : "保守",
+        "growth" : 0.0,
+        "multiple" : 0.27910721550136813,
+        "multipleAt" : {
+          "6" : 0.9999999999999998,
+          "12" : 0.9999999999999998,
+          "24" : 0.9999999999999998,
+          "36" : 0.9999999999999998
+        },
+        "monthsTo" : {
+          "3" : null,
+          "5" : null,
+          "10" : null
+        }
+      }, {
+        "name" : "base",
+        "label" : "基准",
+        "growth" : 0.5,
+        "multiple" : 7.133636524639942,
+        "multipleAt" : {
+          "6" : 6.2377823655379,
+          "12" : 13.779383922098877,
+          "24" : 39.088151766296626,
+          "36" : 86.26084147416742
+        },
+        "monthsTo" : {
+          "3" : 3,
+          "5" : 5,
+          "10" : 10
+        }
+      }, {
+        "name" : "optimistic",
+        "label" : "乐观",
+        "growth" : 1.0,
+        "multiple" : 17.130649790718557,
+        "multipleAt" : {
+          "6" : 15.645112856735814,
+          "12" : 42.251061573706934,
+          "24" : 165.00424629482768,
+          "36" : 491.0127388844832
+        },
+        "monthsTo" : {
+          "3" : 2,
+          "5" : 3,
+          "10" : 5
+        }
+      } ]
+    }
+  },
+  "picks" : [ ],
+  "simEvents" : [ ],
+  "simSummary" : {
+    "book" : "portfolio",
+    "open" : 0,
+    "invested" : 0.0,
+    "openValue" : 0.0,
+    "unrealized" : 0.0,
+    "closed" : 0,
+    "realized" : 0.0,
+    "wins" : 0,
+    "losses" : 0,
+    "equity" : 5000.0,
+    "cash" : 5000.0
+  },
+  "aList" : [ ],
+  "bList" : [ ],
+  "eliminated" : [ {
+    "coinId" : "syrup",
+    "name" : "Maple Finance（SYRUP）",
+    "grade" : "B",
+    "reason" : "不再满足筛选条件（今日未进入预筛或收入不再连增）"
+  } ],
+  "excludedByQuality" : 0,
+  "pathATotalBeforeCap" : 0,
+  "backtest" : {
+    "from" : "2026-02-16",
+    "to" : "2026-12-06",
+    "signalDays" : 290,
+    "episodes" : 173,
+    "coinsCovered" : 2527,
+    "collapsedPct" : 35.26011560693642,
+    "validated" : false,
+    "verdict" : "入选后 90 天没有跑赢 BTC 或山寨中位数，策略尚未验证有效",
+    "horizons" : [ {
+      "days" : 30,
+      "n" : 160,
+      "avgReturn" : -0.11228769535723773,
+      "winRate" : 0.2625,
+      "excessBtc" : -0.07389591944379917,
+      "excessEth" : -0.048884120368420284,
+      "excessAlt" : -0.0019952910767613566,
+      "avgMaxDrawdown" : -0.42520055085264774
+    }, {
+      "days" : 90,
+      "n" : 95,
+      "avgReturn" : -0.25298258315712013,
+      "winRate" : 0.15789473684210525,
+      "excessBtc" : -0.20547616545556482,
+      "excessEth" : -0.21376760181870194,
+      "excessAlt" : -0.0468286381595649,
+      "avgMaxDrawdown" : -0.6100742293744879
+    }, {
+      "days" : 180,
+      "n" : 50,
+      "avgReturn" : -0.1774963331232518,
+      "winRate" : 0.3,
+      "excessBtc" : -0.23192610787369827,
+      "excessEth" : -0.2597819660639331,
+      "excessAlt" : 0.09168045185494926,
+      "avgMaxDrawdown" : -0.708594957079899
+    } ],
+    "runDay" : "2026-12-06"
+  },
+  "pathAWatch" : [ ],
+  "pathBNotListed" : [ {
+    "coinId" : "trust-wallet-token",
+    "name" : "Trust Wallet（TWT）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 0.23122512801007392,
+    "marketCap" : 9.7365731E7,
+    "fdv" : 2.33687159E8,
+    "r30" : -0.4187476440993614,
+    "r90" : -0.5863195771124,
+    "excess30" : -0.2367778180690045,
+    "excess90" : -0.3638178595787611,
+    "strength" : -0.6005956776477657,
+    "quality" : {
+      "score" : 3,
+      "items" : {
+        "团队背景" : true,
+        "使用/收入数据" : true,
+        "价值捕获" : false,
+        "主流交易所现货" : true,
+        "第三方审计" : false
+      },
+      "missing" : [ "价值捕获", "第三方审计" ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "B",
+      "exchanges" : [ "Binance", "Bybit" ],
+      "auditUnknown" : true
+    },
+    "unlock" : {
+      "circRatio" : 0.4166499,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "解锁数据缺失" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 0.097365731,
+      "targetMcap" : 9.7365731E7,
+      "upside" : -0.5789137113343581,
+      "method" : "年化协议收入 $13.6M × 中位数 7.1 倍（全部协议（同赛道 Interface 只有 2 个，不足 5 个），75 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 0.15029633320654806,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "解锁数据缺失", "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：Trust Wallet 最近季度收入 +312.5%，币价 90 天 -58.6%（收入增速比币价涨幅高 +371 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 1.3669481017343676E7,
+    "revenueGrowth" : 3.1248144562762183,
+    "price90" : -0.5863195771124,
+    "revenueAnnual" : 1.364882142E7,
+    "holdersRevenueAnnual" : 0.0,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 5.8934052E7,
+      "r90x4" : 3.561712E7,
+      "actual12m" : 1.364882142E7,
+      "used" : 1.364882142E7,
+      "spike" : true
+    }
+  }, {
+    "coinId" : "near",
+    "name" : "NEAR Protocol（NEAR）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 2.929611093898546,
+    "marketCap" : 3.875713462E9,
+    "fdv" : 3.87571346E9,
+    "r30" : -0.21500854828505533,
+    "r90" : 0.2625526993236085,
+    "excess30" : -0.03303872225469845,
+    "excess90" : 0.4850544168572474,
+    "strength" : 0.4520156946025489,
+    "quality" : {
+      "score" : 4,
+      "items" : {
+        "团队背景" : true,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : false
+      },
+      "missing" : [ "第三方审计" ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Binance", "Coinbase", "OKX", "Bybit", "Kraken" ],
+      "auditUnknown" : true
+    },
+    "unlock" : {
+      "circRatio" : 1.0000000007611816,
+      "unlock12mPct" : 0.0,
+      "unlock36mPct" : 0.0,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : 1.313746861E9,
+      "flags" : [ ],
+      "blocksA" : false
+    },
+    "target" : {
+      "targetPrice" : 0.05971300199877238,
+      "targetMcap" : 7.844776893677394E7,
+      "upside" : -0.9796174304080375,
+      "method" : "年化协议收入 $11.0M × 中位数 7.1 倍（全部协议（同赛道 Bridge 只有 2 个，不足 5 个），75 个）",
+      "supplyBasis" : "研究核实的未来 12 个月流通量",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 1.904247211034055,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：NEAR Protocol 最近季度收入 +234.2%，币价 90 天 +26.3%（收入增速比币价涨幅高 +208 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 6.13962627122836E8,
+    "revenueGrowth" : 2.3419642860972814,
+    "price90" : 0.2625526993236085,
+    "revenueAnnual" : 1.099688338E7,
+    "holdersRevenueAnnual" : 2.4987437666666668E7,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 2.518152E7,
+      "r90x4" : 2.5134944E7,
+      "actual12m" : 1.099688338E7,
+      "used" : 1.099688338E7,
+      "spike" : true
+    }
+  }, {
+    "coinId" : "pyth-network",
+    "name" : "Pyth Network（PYTH）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 0.04072857308112385,
+    "marketCap" : 3.20734468E8,
+    "fdv" : 4.0728405E8,
+    "r30" : -0.36528066852584096,
+    "r90" : -0.2372844387845494,
+    "excess30" : -0.18331084249548407,
+    "excess90" : -0.014782721250910513,
+    "strength" : -0.19809356374639459,
+    "quality" : {
+      "score" : 5,
+      "items" : {
+        "团队背景" : true,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : true
+      },
+      "missing" : [ ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Binance", "Bybit", "Coinbase", "OKX", "Kraken" ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.7874957737744257,
+      "unlock12mPct" : 26.98,
+      "unlock36mPct" : 26.98,
+      "nextUnlockDate" : "2027-05-19",
+      "nextUnlockAmount" : 2.125041283E9,
+      "supply12m" : 9.999621335387657E9,
+      "flags" : [ ],
+      "blocksA" : false
+    },
+    "target" : {
+      "targetPrice" : 0.0028144040013313183,
+      "targetMcap" : 2.8142974298113044E7,
+      "upside" : -0.9308985366188611,
+      "method" : "年化协议收入 $3.9M × 中位数 7.1 倍（全部协议（同赛道 Oracle 只有 2 个，不足 5 个），75 个）",
+      "supplyBasis" : "研究核实的未来 12 个月流通量",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 0.0264735725027305,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：Pyth Network 最近季度收入 +233.2%，币价 90 天 -23.7%（收入增速比币价涨幅高 +257 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 2.2111823093501117E7,
+    "revenueGrowth" : 2.3323997170839186,
+    "price90" : -0.2372844387845494,
+    "revenueAnnual" : 3945109.09,
+    "holdersRevenueAnnual" : 8939640.833333334,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 8820711.600000001,
+      "r90x4" : 7648213.5600000005,
+      "actual12m" : 3945109.09,
+      "used" : 3945109.09,
+      "spike" : true
+    }
+  }, {
+    "coinId" : "yield-basis",
+    "name" : "Yield Basis（YB）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 0.061363334300080175,
+    "marketCap" : 1.9081202E7,
+    "fdv" : 4.6717492E7,
+    "r30" : 0.22383157443792245,
+    "r90" : -0.4210283127806541,
+    "excess30" : 0.40580140046827934,
+    "excess90" : -0.19852659524701521,
+    "strength" : 0.20727480522126412,
+    "quality" : {
+      "score" : 5,
+      "items" : {
+        "团队背景" : true,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : true
+      },
+      "missing" : [ ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Binance", "Bybit", "OKX", "Coinbase", "Kraken" ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.40843805268079675,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "解锁数据缺失" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 0.016379557903009524,
+      "targetMcap" : 1.249653325658766E7,
+      "upside" : -0.7330725572552839,
+      "method" : "年化协议收入 $1.8M × 中位数 7.1 倍（全部协议（同赛道 Leveraged Farming 只有 1 个，不足 5 个），75 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 0.039886167295052115,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "解锁数据缺失", "现价已高于估值目标" ],
+    "reason" : "收入连增：Yield Basis 最近季度收入 +218.7%，币价 90 天 -42.1%（收入增速比币价涨幅高 +261 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 6031535.966064489,
+    "revenueGrowth" : 2.1872957650124087,
+    "price90" : -0.4210283127806541,
+    "revenueAnnual" : 1751776.0,
+    "holdersRevenueAnnual" : 3489460.8333333335,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 3441660.0,
+      "r90x4" : 1751776.0,
+      "actual12m" : 2947372.0,
+      "used" : 1751776.0,
+      "spike" : false
+    }
+  }, {
+    "coinId" : "venus",
+    "name" : "Venus（XVS）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 2.0306871177386348,
+    "marketCap" : 3.4252144E7,
+    "fdv" : 6.0262528E7,
+    "r30" : -0.26934836022452247,
+    "r90" : -0.3796214684984559,
+    "excess30" : -0.08737853419416558,
+    "excess90" : -0.157119750964817,
+    "strength" : -0.2444982851589826,
+    "quality" : {
+      "score" : 4,
+      "items" : {
+        "团队背景" : false,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : true
+      },
+      "missing" : [ "团队背景" ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Binance" ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.5683821417090802,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "解锁数据缺失" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 1.0132572377974587,
+      "targetMcap" : 3.0139445877951957E7,
+      "upside" : -0.5010273966154777,
+      "method" : "年化协议收入 $4.3M × 中位数 7.1 倍（同赛道 Lending，10 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 1.3199466265301127,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "解锁数据缺失", "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：Venus 最近季度收入 +188.8%，币价 90 天 -38.0%（收入增速比币价涨幅高 +227 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 1088618.1458320294,
+    "revenueGrowth" : 1.8878089408040744,
+    "price90" : -0.3796214684984559,
+    "revenueAnnual" : 4264427.61,
+    "holdersRevenueAnnual" : 3237537.8333333335,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 1.4727957959999997E7,
+      "r90x4" : 8523543.2,
+      "actual12m" : 4264427.61,
+      "used" : 4264427.61,
+      "spike" : true
+    }
+  }, {
+    "coinId" : "venice-token",
+    "name" : "Venice Token（VVV）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 23.819462445540104,
+    "marketCap" : 1.176699908E9,
+    "fdv" : 1.937079804E9,
+    "r30" : 0.15235311581640132,
+    "r90" : -0.07978779265176406,
+    "excess30" : 0.3343229418467582,
+    "excess90" : 0.14271392488187484,
+    "strength" : 0.47703686672863305,
+    "quality" : {
+      "score" : 4,
+      "items" : {
+        "团队背景" : false,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : true
+      },
+      "missing" : [ "团队背景" ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Coinbase", "Bybit", "Kraken", "OKX" ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.6074607280232854,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "解锁数据缺失", "解锁数据冲突" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 0.5189960672007774,
+      "targetMcap" : 4.220773296553134E7,
+      "upside" : -0.978211260292402,
+      "method" : "年化协议收入 $5.9M × 中位数 7.1 倍（全部协议（同赛道 Farm 只有 1 个，不足 5 个），75 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 15.482650589601068,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "解锁数据缺失", "解锁数据冲突", "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：Venice Token 最近季度收入 +182.5%，币价 90 天 -8.0%（收入增速比币价涨幅高 +190 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 4.8873436274014264E7,
+    "revenueGrowth" : 1.82501549386504,
+    "price90" : -0.07978779265176406,
+    "revenueAnnual" : 5916720.43,
+    "holdersRevenueAnnual" : 2.1431875333333332E7,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 2.1138288E7,
+      "r90x4" : 1.3261144E7,
+      "actual12m" : 5916720.43,
+      "used" : 5916720.43,
+      "spike" : true
+    }
+  }, {
+    "coinId" : "liquity",
+    "name" : "Liquity（LQTY）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 0.11113237170699344,
+    "marketCap" : 1.1004943E7,
+    "fdv" : 1.1125348E7,
+    "r30" : -0.37273815240959873,
+    "r90" : -0.5176297992196705,
+    "excess30" : -0.19076832637924185,
+    "excess90" : -0.29512808168603155,
+    "strength" : -0.4858964080652734,
+    "quality" : {
+      "score" : 5,
+      "items" : {
+        "团队背景" : true,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : true
+      },
+      "missing" : [ ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Binance", "OKX", "Coinbase", "Kraken" ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.9891774353215855,
+      "unlock12mPct" : 1.16,
+      "unlock36mPct" : 1.16,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : 1.000651893571316E8,
+      "flags" : [ ],
+      "blocksA" : false
+    },
+    "target" : {
+      "targetPrice" : 0.05272641747456525,
+      "targetMcap" : 5276078.948715544,
+      "upside" : -0.5255530259573571,
+      "method" : "年化协议收入 $739606 × 中位数 7.1 倍（全部协议（同赛道 CDP 只有 3 个，不足 5 个），75 个）",
+      "supplyBasis" : "研究核实的未来 12 个月流通量",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 0.07223604160954573,
+    "downside" : 0.3500000000000001,
+    "refPrice" : null,
+    "risks" : [ "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：Liquity 最近季度收入 +140.8%，币价 90 天 -51.8%（收入增速比币价涨幅高 +193 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 1422480.6657394501,
+    "revenueGrowth" : 1.4078292023248475,
+    "price90" : -0.5176297992196705,
+    "revenueAnnual" : 739605.8,
+    "holdersRevenueAnnual" : 474232.3333333333,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 1954092.0,
+      "r90x4" : 1405150.1600000001,
+      "actual12m" : 739605.8,
+      "used" : 739605.8,
+      "spike" : true
+    }
+  }, {
+    "coinId" : "lighter",
+    "name" : "Lighter（LIT）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 1.8843074617164823,
+    "marketCap" : 4.72315888E8,
+    "fdv" : 1.855085413E9,
+    "r30" : -0.43021581459449854,
+    "r90" : -0.6096745135417727,
+    "excess30" : -0.24824598856414165,
+    "excess90" : -0.3871727960081338,
+    "strength" : -0.6354187845722754,
+    "quality" : {
+      "score" : 5,
+      "items" : {
+        "团队背景" : true,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : true,
+        "第三方审计" : true
+      },
+      "missing" : [ ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "A",
+      "exchanges" : [ "Bybit", "OKX", "Coinbase", "Kraken" ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.25460600596421695,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "高稀释风险（流通率 <30%）", "解锁数据缺失" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 0.19310439726477333,
+      "targetMcap" : 1.8961099968308756E8,
+      "upside" : -0.8975196982509066,
+      "method" : "年化协议收入 $50.3M × 中位数 3.8 倍（同赛道 Derivatives，5 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 1.2247998501157136,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "高稀释风险（流通率 <30%）", "解锁数据缺失", "现价已高于估值目标" ],
+    "reason" : "收入连增：Lighter 最近季度收入 +96.0%，币价 90 天 -61.0%（收入增速比币价涨幅高 +157 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 6.043766153721936E7,
+    "revenueGrowth" : 0.9604309875388726,
+    "price90" : -0.6096745135417727,
+    "revenueAnnual" : 5.0256179E7,
+    "holdersRevenueAnnual" : 6.42988015E7,
+    "gate" : "现价已高于估值目标",
+    "revenueBasis" : {
+      "r30x12" : 6.6438876E7,
+      "r90x4" : 6.1734996E7,
+      "actual12m" : 5.0256179E7,
+      "used" : 5.0256179E7,
+      "spike" : false
+    }
+  }, {
+    "coinId" : "strike-2",
+    "name" : "Strike（STRIKE）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 0.45252794986204575,
+    "marketCap" : 8217943.0,
+    "fdv" : 1.141381E7,
+    "r30" : 0.15125756744388208,
+    "r90" : -0.17119664807507062,
+    "excess30" : 0.33322739347423896,
+    "excess90" : 0.051305069458568275,
+    "strength" : 0.38453246293280724,
+    "quality" : {
+      "score" : 3,
+      "items" : {
+        "团队背景" : false,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : false,
+        "第三方审计" : true
+      },
+      "missing" : [ "团队背景", "主流交易所现货" ],
+      "researched" : false,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "B",
+      "exchanges" : [ ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.72,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "解锁数据缺失" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 0.05385724008735599,
+      "targetMcap" : 1346431.0021838997,
+      "upside" : -0.8809858261710144,
+      "method" : "年化协议收入 $356870 × 中位数 3.8 倍（同赛道 Derivatives，5 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 0.29414316741032975,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "解锁数据缺失", "现价已高于估值目标" ],
+    "reason" : "收入连增：Strike 最近季度收入 +82.3%，币价 90 天 -17.1%（收入增速比币价涨幅高 +99 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 30615.108718519146,
+    "revenueGrowth" : 0.8233500717360114,
+    "price90" : -0.17119664807507062,
+    "revenueAnnual" : 356870.0,
+    "holdersRevenueAnnual" : 622738.6666666666,
+    "gate" : "流动性不足：30 天日均成交额 $30615（< 50 万美元）",
+    "revenueBasis" : {
+      "r30x12" : 614208.0,
+      "r90x4" : 481960.0,
+      "actual12m" : 356870.0,
+      "used" : 356870.0,
+      "spike" : false
+    }
+  }, {
+    "coinId" : "nest-2",
+    "name" : "NEST（NEST）",
+    "path" : "B",
+    "grade" : "B",
+    "price" : 0.008265797688959308,
+    "marketCap" : 2644152.0,
+    "fdv" : 1.6831777E7,
+    "r30" : -0.6454883651236576,
+    "r90" : -0.21976356429749422,
+    "excess30" : -0.4635185390933007,
+    "excess90" : 0.0027381532361446803,
+    "strength" : -0.460780385857156,
+    "quality" : {
+      "score" : 3,
+      "items" : {
+        "团队背景" : false,
+        "使用/收入数据" : true,
+        "价值捕获" : true,
+        "主流交易所现货" : false,
+        "第三方审计" : true
+      },
+      "missing" : [ "团队背景", "主流交易所现货" ],
+      "researched" : true,
+      "selfReported" : false,
+      "excluded" : false,
+      "cap" : "B",
+      "exchanges" : [ ],
+      "auditUnknown" : false
+    },
+    "unlock" : {
+      "circRatio" : 0.1570928592133101,
+      "unlock12mPct" : null,
+      "unlock36mPct" : null,
+      "nextUnlockDate" : null,
+      "nextUnlockAmount" : null,
+      "supply12m" : null,
+      "flags" : [ "高稀释风险（流通率 <30%）", "解锁数据缺失", "解锁数据冲突" ],
+      "blocksA" : true
+    },
+    "target" : {
+      "targetPrice" : 0.007297523543733871,
+      "targetMcap" : 1.483590635302564E7,
+      "upside" : -0.11714225071329398,
+      "method" : "年化协议收入 $5.1M × 中位数 2.9 倍（同赛道 Dexs，7 个）",
+      "supplyBasis" : "总量（未找到解锁计划，假设全部解锁，保守）",
+      "reason" : null
+    },
+    "ev" : {
+      "n" : null,
+      "pTarget" : null,
+      "pStop" : null,
+      "ev" : null,
+      "note" : "样本不足（路径 B 没有可回测的历史收入数据）"
+    },
+    "stop" : 0.005372768497823551,
+    "downside" : 0.35,
+    "refPrice" : null,
+    "risks" : [ "高稀释风险（流通率 <30%）", "解锁数据缺失", "解锁数据冲突", "现价已高于估值目标", "近期收入异常偏高，可能不可持续（近30天×12 超过近12个月实际的 2 倍）" ],
+    "reason" : "收入连增：NEST 最近季度收入 +67.7%，币价 90 天 -22.0%（收入增速比币价涨幅高 +90 个百分点）",
+    "excluded" : false,
+    "avgVolume30" : 128297.61201395915,
+    "revenueGrowth" : 0.6766590307794638,
+    "price90" : -0.21976356429749422,
+    "revenueAnnual" : 5147119.9,
+    "holdersRevenueAnnual" : 1.1581279666666666E7,
+    "gate" : "流动性不足：30 天日均成交额 $128298（< 50 万美元）",
+    "revenueBasis" : {
+      "r30x12" : 1.07396148E7,
+      "r90x4" : 9403551.6,
+      "actual12m" : 5147119.9,
+      "used" : 5147119.9,
+      "spike" : true
+    }
+  } ],
+  "nearMiss" : [ {
+    "coinId" : "syrup",
+    "name" : "Maple Finance（SYRUP）",
+    "missing" : "只差收入连增：前一季度收入 -3.6%（没有增长）",
+    "detail" : "最近季度收入 +50.1%（比两个季度前 +44.8%），币价 90 天 -69.9%；30 天日均成交额 $6.9M"
+  }, {
+    "coinId" : "threshold-network-token",
+    "name" : "Threshold Network（T）",
+    "missing" : "只差收入连增：前一季度收入 -12.3%（没有增长）",
+    "detail" : "最近季度收入 +118.8%（比两个季度前 +92.0%），币价 90 天 -30.0%；30 天日均成交额 $2.1M"
+  }, {
+    "coinId" : "yearn-finance",
+    "name" : "yearn.finance（YFI）",
+    "missing" : "只差收入连增：前一季度收入 -4.5%（没有增长）",
+    "detail" : "最近季度收入 +7.9%（比两个季度前 +3.1%），币价 90 天 -36.6%；30 天日均成交额 $8.0M"
+  } ],
+  "watch" : [ {
+    "entry" : {
+      "coinId" : "arbitrum",
+      "name" : "Arbitrum（ARB）",
+      "added" : "2026-10-20",
+      "reason" : "渣打银行（Geoff Kendrick，2026-09-15）预测 2030 年 10 美元：Arbitrum 拿其他链（如 Robinhood Chain）净协议收入的 10%，押注资产代币化增长。当前持币人收入为 0，属于无法估值。",
+      "revenueSlugs" : [ "arbitrum", "arbitrum-nitro", "arbitrum-timeboost" ],
+      "partners" : [ {
+        "slug" : "robinhood-chain",
+        "name" : "Robinhood Chain",
+        "share" : 0.1
+      } ],
+      "signals" : [ "分成收入连续增长：Arbitrum 相关收入 + 合作链收入 × 10%（估算）连续两个 30 天环比增长", "持币人收入出现：DefiLlama 持币人收入 > 0（DAO 通过回购/分红等价值捕获）" ]
+    },
+    "price" : 0.10578436496255895,
+    "marketCap" : 7.41266264E8,
+    "fdv" : 1.059304344E9,
+    "circRatio" : 0.6997670388,
+    "r30" : -0.3744010766500946,
+    "r90" : -0.358677217025561,
+    "revenue30" : 654318.0,
+    "revenuePrev30" : 640397.0,
+    "partner30" : 68555.40000000001,
+    "partnerPrev30" : 114107.8,
+    "holders30" : 0.0,
+    "revenueGrowing" : false,
+    "revenueNote" : "近 30 天 $722873，比前 30 天 $754505 下降",
+    "holdersPositive" : false,
+    "newlyTriggered" : [ ]
+  } ]
+}
