@@ -1,0 +1,217 @@
+{
+  "coin_id": "strike-2",
+  "researched_at": "2026-12-08T16:30:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题，未打开页面）：CoinGecko/Coinbase 有 strike-2 页面，Cardano 生态有 Strike Finance 永续合约（DefiLlama strike-finance-perpetuals），GitHub 有 strike-finance 组织；合约地址（Cardano policy id）、总量未取得，不能确认 strike-2 与候选文件里 DefiLlama 协议“Strike”为同一项目（DefiLlama 另有以太坊借贷协议 Strike/STRK，coingecko id 为 strike）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.coingecko.com/en/coins/strike-2",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://defillama.com/protocol/strike-finance-perpetuals",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://cardano.org/apps/strike-finance/",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://defillama.com/token/strike-coingecko%3Astrike",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.4525、市值 $8,217,943、FDV $11,413,810、流通率 72%（推得流通约 18.16M、总量约 25.22M）；最大供应、排放/解锁表未取得（候选文件 unlock 标“解锁数据缺失”），搜索结果有 Medium“STRIKE tokenomics”标题但未打开",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://medium.com/@strikecardano/strike-tokenomics-d969ea6d1bee",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 协议“Strike”）：季度收入 q2 $37,406 → q1 $66,912 → q0 $122,004（最近季度 +82.3%）；年化收入取保守口径 $356,870（近30天×12 $614,208、近90天×4 $481,960、近12个月实际 $356,870）；规模很小，且协议映射未确认（见 identity）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "mechanism": "fee_share",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $622,739，高于协议年化收入 $356,870（口径不一致）；搜索结果未见已执行回购，质押分成是否全部来自手续费未能核实（据搜索结果摘要，仅标题）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://defillama.com/token/STRIKE",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "spot_volume_30d_usd": 918453,
+      "claim": "候选文件：30 天日均成交额 $30,615（< 50 万美元门槛，30 天合计约 $918,453），候选文件未列出任何主流交易所现货",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：搜到 Immunefi 上有 Strike Finance 漏洞赏金页面；Cardano 生态 2026-06 的 SecondFi 钱包被盗事件与本项目无直接关联；未搜到 Strike Finance 自身被攻击的报道，但仅凭标题不足以判断，治理/合规争议未核实",
+      "sources": [
+        {
+          "url": "https://immunefi.com/bounty/strikefinance/",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://cointelegraph.com/news/cardano-wallet-secondfi-flaw-16-million-ada-exploit",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "矛盾未解决：① 持币人收入年化 $622,739 大于协议年化收入 $356,870；② DefiLlama 协议名“Strike”与 Cardano 的 Strike Finance、以太坊借贷 Strike（STRK）存在映射歧义；③ 候选文件估值目标 $0.0539 低于现价 88%（现价已高于估值目标）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件流通率 72%（≥ 50%），但未来 12 个月排放/解锁数据缺失，增长率无法核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分“第三方审计”为 ✓（DefiLlama 审计记录，归属协议“Strike”，映射未确认）；未取得具体审计报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：RootData 有 Strike Finance 项目页、iq.wiki 有词条，但未能从标题确认核心团队实名与融资背景；候选文件质量分“团队背景”为 ✗",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.rootdata.com/Projects/detail/Strike%20Finance?k=MTcwODk%3D",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://iq.wiki/wiki/strike-finance",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "解锁计划未取得（候选文件标“解锁数据缺失”，搜索结果只有代币经济标题未打开）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.mexc.com/price/strike/tokenomics",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": null,
+  "scenario_inputs": {
+    "price_usd": 0.45252794986204575,
+    "circulating_supply": 18160078,
+    "total_supply": 25222332,
+    "supply_by_month": {
+      "12": null,
+      "24": null,
+      "36": null
+    },
+    "annual_revenue_usd": 356870,
+    "revenue_growth": {
+      "conservative": null,
+      "base": null,
+      "optimistic": null
+    },
+    "peer_multiples": {
+      "p25": null,
+      "median": 3.8,
+      "p75": null
+    },
+    "peers": [
+      {
+        "name": "候选文件同赛道 Derivatives 5 个项目中位数",
+        "multiple": 3.8,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-08.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 口径，保守取 min 值）"
+  },
+  "risks": [
+    "流动性极低：30 天日均成交额约 $3 万，远低于 50 万美元门槛",
+    "按候选文件估值（年化收入 $356,870 × 3.8 倍）目标价约 $0.054，现价高出约 8 倍",
+    "DefiLlama 协议“Strike”与 coingecko strike-2 的映射存在歧义，收入可能不属于本币",
+    "持币人收入大于协议收入，数据口径矛盾",
+    "解锁/排放计划缺失",
+    "收入规模极小（年化约 36 万美元），增速基数低"
+  ],
+  "unverified": [
+    "合约地址与最大供应（ok=null）",
+    "DefiLlama 协议映射是否正确",
+    "价值捕获机制（是否已执行回购、质押收益是否来自手续费）",
+    "安全事故与治理争议（仅有搜索标题）",
+    "第三方审计报告具体内容",
+    "团队实名/机构背景",
+    "未来 12/36 个月解锁比例与下一次解锁",
+    "CoinGecko 流通量是否项目自报（self_reported_mcap=null）",
+    "收入增速三情景（未给出）"
+  ],
+  "catalysts": [],
+  "summary_reason": "Strike 最近季度收入 +82.3%，但日均成交额仅约 $3 万、现价远高于收入估值目标且协议映射存疑，暂判 C（淘汰）"
+}
