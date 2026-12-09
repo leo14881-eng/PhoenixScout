@@ -1,0 +1,180 @@
+{
+  "coin_id": "tornado-cash",
+  "researched_at": "2026-12-09T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Tornado Cash（TORN），价格 $2.6204；FDV/价格换算总量 ≈ 10,047,077（约 10M）。合约地址本次未核实（服务器端有 2026-10-21/10-28 旧研究，但分支上无法读取）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：流通市值 $12.50M，FDV $26.33M，流通率 47.48%（≈4,770,569 / 10,047,077）；未来 12 个月供应变化无解锁计划数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q0 $954,940 / q1 $904,189 / q2 $495,513，最近季度 +5.6%；保守年化收入 $3.33M（近 12 月实际）；据搜索结果标题 DefiLlama TVL 约 $761M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://defillama.com/protocol/148",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $3.89M > 0（中继手续费归 TORN 质押者口径）；机制细节仅凭搜索标题无法逐条核实；不是回购",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $705,716（≈30 天 $21.17M），处于 50 万–100 万“流动性接近门槛”；exchanges 列表为空，主流交易所现货未见",
+      "spot_volume_30d_usd": 21171477,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": false,
+      "claim": "据搜索结果摘要（仅标题），分开记录：①2023 年治理被劫持攻击，攻击者后通过提案交还控制权（损失与赔付证据本次未核实）；②2025-03 美国财政部取消制裁（标题）；③联合创始人 Roman Storm 刑事重审已推迟到 2027-04-26（未结案，法律/监管风险未解决）",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/amp/post/232401/tornado-cash-dao-passes-attackers-proposal-to-hand-back-control",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://fxstreet.com/amp/cryptocurrencies/news/torn-skyrockets-as-us-treasury-removes-tornado-cash-from-ofac-sanctions-list-202503211650",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://decrypt.co/376577/roman-storms-tornado-cash-retrial-pushed-to-april-2027",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://cryptobriefing.com/roman-storm-retrial-postponed-april-2027/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件：市值/价格换算流通 4,770,569 与流通率 47.48% × 总量 10,047,077 一致；收入 r30×12 $3.83M、r90×4 $3.81M、近 12 月 $3.33M 无异常尖峰（spike=false）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件：流通/总量 47.5% < 50%；未来 12 个月解锁数据缺失，无强证据抵消稀释",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分：第三方审计 ✓（DefiLlama 审计记录）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "团队实名背景未核实（创始人涉诉，搜索结果不足以判断当前开发团队）",
+      "sources": [
+        {
+          "url": "https://decrypt.co/376577/roman-storms-tornado-cash-retrial-pushed-to-april-2027",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "未找到可核实的解锁计划（流通率 47.5%，余量去向未知）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 2.620400977934616,
+    "circulating_supply": 4770569,
+    "total_supply": 10047077,
+    "supply_by_month": null,
+    "annual_revenue_usd": 3333664,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.056,
+      "optimistic": 0.084
+    },
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama，保守口径近 12 月实际 $3.33M）；服务器估值目标 $2.43（同类不足，用全部协议中位数 7.3 倍），现价高 7%"
+  },
+  "risks": [
+    "现价已高于服务器估值目标（-7%）",
+    "联合创始人刑事重审 2027-04 未结，监管/法律风险",
+    "流通率 47.5% 且解锁数据缺失",
+    "无主流交易所现货，流动性接近门槛",
+    "币价 90 天 -58.9%"
+  ],
+  "unverified": [
+    "合约地址",
+    "未来 12/36 个月解锁计划",
+    "团队背景",
+    "持币人收入机制细节（中继质押费分配）",
+    "2023 治理攻击损失与赔付情况"
+  ],
+  "catalysts": [
+    {
+      "claim": "Roman Storm 重审推迟到 2027-04-26（据搜索结果标题）",
+      "url": "https://decrypt.co/376577/roman-storms-tornado-cash-retrial-pushed-to-april-2027",
+      "date": "2026-12-09"
+    }
+  ],
+  "summary_reason": "收入小幅连增且有持币人收入，但现价已高于估值目标、流通率不足 50%、法律风险未解，维持 B 观察"
+}

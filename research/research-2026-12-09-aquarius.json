@@ -1,0 +1,176 @@
+{
+  "coin_id": "aquarius",
+  "researched_at": "2026-12-09T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Aquarius（AQUA，Stellar 上的 AMM/流动性激励协议），FDV/价格换算总量 ≈ 100,042,024,519；Stellar 资产发行账户本次未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://defillama.com/protocol/aquarius-stellar",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $0.00020009，流通市值 $8.94M，FDV $20.02M，流通率 44.67%（≈44,689,789,288 / 100,042,024,519）；未来 12 个月供应变化无数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q0 $239,541 / q1 $204,034 / q2 $183,421，连续两季增长，最近季度 +17.4%；保守年化 $760,488；据搜索结果标题 DefiLlama TVL 约 $35–37M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://defillama.com/protocol/aquarius-stellar",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $771,050 > 0；据搜索结果标题，AQUA 锁仓为 ICE 参与流动性投票；手续费分配给持币人的具体口径未逐条核实；非回购",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://medium.com/aquarius-aqua/ice-the-next-stage-of-aquarius-810edc7cf3bb",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交额 $144,813（≈30 天 $4.34M）< 50 万美元门槛；exchanges 为空，无主流交易所现货",
+      "spot_volume_30d_usd": 4344386,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：未见 Aquarius 被盗事件，但仅凭标题不足以确认",
+      "sources": [
+        {
+          "url": "https://certora.com/reports/aquarius-amm-security",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件：市值/价格换算流通 44,689,789,288 与流通率 44.67% 一致；收入 r30×12 $760k、r90×4 $952k、近 12 月 $786k，无尖峰",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件：流通/总量 44.7% < 50%；解锁/释放计划未核实（AQUA 有持续奖励释放），无强证据",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分：第三方审计 ✓（DefiLlama）；据搜索结果标题 Certora 有“Aquarius AMM Security”报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://certora.com/reports/aquarius-amm-security",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果标题：项目获 Stellar Community Fund 资助；核心团队实名未核实",
+      "sources": [
+        {
+          "url": "https://communityfund.stellar.org/project/aquarius",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "未找到可核实的解锁/释放计划（据搜索标题有“Aquanomics”文章，未打开）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://medium.com/aquarius-aqua/aquanomics-c8a70c6ff3f7",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.0002000872043138349,
+    "circulating_supply": 44689789288,
+    "total_supply": 100042024519,
+    "supply_by_month": null,
+    "annual_revenue_usd": 760488,
+    "revenue_growth": {
+      "conservative": 0.087,
+      "base": 0.174,
+      "optimistic": 0.261
+    },
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama 保守口径 $760k）；服务器估值目标按 Dexs 中位数 4.0 倍，现价高 84.7%"
+  },
+  "risks": [
+    "流动性不足（日均 $14.5 万 < 50 万门槛）",
+    "现价远高于估值目标（-84.7%）",
+    "流通率 44.7%，奖励释放持续稀释",
+    "团队与解锁未核实"
+  ],
+  "unverified": [
+    "发行账户/身份",
+    "解锁与奖励释放计划",
+    "团队背景",
+    "安全事件记录"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连续两季增长，但流动性不足、估值已偏高，仅观察"
+}

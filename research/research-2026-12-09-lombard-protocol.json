@@ -1,0 +1,185 @@
+{
+  "coin_id": "lombard-protocol",
+  "researched_at": "2026-12-09T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件仅有 nearMiss 条目：Lombard（BARD，比特币流动性质押 LBTC 协议的治理代币）；合约地址和总量本次未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://lombard.gitbook.io/lombard/governance/usdbard-lombards-token/usdbard-tokenomics-and-launch-overview",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件无价格、市值、FDV、流通量字段；无法核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件 nearMiss：最近季度收入 +73.1%（比两个季度前 +65.3%），前一季度 -4.5%（只差收入连增）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "据搜索结果，未见 BARD 已执行回购或手续费分配的标题（搜索“buyback”只返回无关的 Lombard 银行）；候选文件无持币人收入字段",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件 nearMiss：30 天日均成交额 $11.7M（≈30 天 $351M）；据搜索结果标题 Binance Research 有 Lombard 项目页（是否 Binance 现货未逐条核实）",
+      "spot_volume_30d_usd": 351000000,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.binance.com/research/projects/lombard",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：未见 Lombard 被盗事件；Immunefi 有漏洞报告（如 PartnerVault 中危，状态未核实）；跨链由 LayerZero 改为 Chainlink CCIP（安全审查后）。仅凭标题不足以确认",
+      "sources": [
+        {
+          "url": "https://reports.immunefi.com/lombard",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://decrypt.co/368100/lombard-finance-dumps-layerzero-chainlink-1-billion-bitcoin-assets?amp=1",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件数据不足以交叉核对",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-09.json",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "流通/总量与未来 12 个月解锁未取得（第三方解锁页仅见标题，未打开）",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://tokenomist.ai/lombard-protocol/unlock-events",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://defillama.com/unlocks/lombard",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要（标题）：OpenZeppelin 发布 Lombard 审计（LBTC rate limits、BridgeV2、GMP 合约，2025-11-10），Ackee 发布 Lombard Liquid Bitcoin 审计摘要",
+      "sources": [
+        {
+          "url": "https://www.openzeppelin.com/news/lombard-audit",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.openzeppelin.com/news/lombard-gmp-contracts-audit",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://ackee.xyz/blog/lombard-liquid-bitcoin-audit-summary/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要（标题）：Binance Labs 投资 Lombard；BARD 2025-08 在 Buidlpad 以 $450M 估值社区销售",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/amp/post/321450/binance-labs-bitcoin-liquid-staking-lombard",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.theblock.co/news/deals/2025-08-19-bitcoin-lombard-bard-token-sale-450-million-valuation-buidlpad-367548",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "解锁计划未核实（tokenomist/DefiLlama/DropsTab 解锁页仅见标题）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://tokenomist.ai/lombard-protocol/unlock-events",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://dropstab.com/coins/lombard/vesting",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": null,
+    "circulating_supply": null,
+    "total_supply": null,
+    "supply_by_month": null,
+    "annual_revenue_usd": null,
+    "revenue_growth": null,
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "候选文件无收入绝对值和价格字段，暂不能推算"
+  },
+  "risks": [
+    "前一季度收入 -4.5%，收入连增未成立",
+    "币价 90 天 -55.7%",
+    "2025-09 上线的新币，流通率低、解锁压力大概率较高（未核实）",
+    "价值捕获未见已执行机制"
+  ],
+  "unverified": [
+    "合约、价格、市值、FDV、流通量",
+    "解锁计划（12/36 个月）",
+    "价值捕获机制",
+    "安全事件记录",
+    "年化收入绝对值",
+    "上线不足 12 个月须按实际运营时长记录"
+  ],
+  "catalysts": [],
+  "summary_reason": "接近入选：最近季度收入 +73%、成交活跃、有审计和机构背景，但供应/解锁/价值捕获均未核实"
+}
