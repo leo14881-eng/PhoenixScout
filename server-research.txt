@@ -172,3 +172,7 @@ research-2026-12-07-syrup.json
 research-2026-12-07-venus.json
 research-2026-12-07-yearn-finance.json
 research-2026-12-08-strike-2.json
+research-2026-12-09-aquarius.json
+research-2026-12-09-arbitrum.json
+research-2026-12-09-lombard-protocol.json
+research-2026-12-09-tornado-cash.json
