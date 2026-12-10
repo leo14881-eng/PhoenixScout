@@ -176,3 +176,6 @@ research-2026-12-09-aquarius.json
 research-2026-12-09-arbitrum.json
 research-2026-12-09-lombard-protocol.json
 research-2026-12-09-tornado-cash.json
+research-2026-12-10-aero.json
+research-2026-12-10-pyth-network.json
+research-2026-12-10-venice-token.json
