@@ -1,0 +1,192 @@
+{
+  "coin_id": "fxn-token",
+  "researched_at": "2026-12-11T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "FXN（f(x) Protocol，AladdinDAO 体系）；候选文件按 FDV/价格推算总量约 1.260M；合约地址、最大供应未从候选文件取得（null）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-04-fxn-token.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 2026-12-11：价格 $10.84，市值 $1.80M，FDV $13.66M，流通率 13.2%；未来 12 个月排放/解锁未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $174K → $222K → $649K，最近季度 +191.9%；近 12 个月实际 $1.23M；服务端标记 spike（近 30 天×12 超过近 12 个月实际的 2 倍），可能不可持续",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件：持币人收入 null（DefiLlama 无数据），质量分“价值捕获”✗；据搜索结果摘要（标题）官方文档有“veFXN and revenue distribution”“protocol revenue and distribution”页，但分配是否已执行、比例多少无法从摘要确认",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://docs.aladdin.club/f-x-protocol/vefxn-and-revenue-distribution",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://fxprotocol.gitbook.io/fx-docs/earn-with-f-x/protocol-revenue-and-distribution",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交仅 $38,492（< 50 万美元门槛），交易所列表为空，无主流交易所现货",
+      "spot_volume_30d_usd": 1154770,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（标题），分开记录：① ChainSecurity 博客“circumventing access control with a double flash loan attack”，日期、是否实际被利用未核实；② f(x) 官方 Medium“Post Mortem: ManagerPool Contract Harvest Vulnerability”，日期、损失与赔付未从摘要取得；未见 2026 年被盗报道（仅凭标题）",
+      "sources": [
+        {
+          "url": "https://www.chainsecurity.com/blog/f-x-protocol-circumventing-access-control-with-a-double-flash-loan-attack",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://medium.com/@protocol_fx_667/post-mortem-managerpool-contract-harvest-vulnerability-196c7cd5b539",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "收入口径差异大：近 30 天×12 $2.71M、近 90 天×4 $2.60M、近 12 个月实际 $1.23M，服务端判定 spike；prelim 用 $2.60M 得 0.69 倍市值/收入，pathBNotListed 用 $1.23M 得 1.47 倍并判定现价高于估值目标（按 FDV 算），结论随口径反转",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "流通率 13.2% < 50%（候选文件），FDV 约为市值 7.6 倍；无抵消稀释的强证据",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要（标题）：OpenZeppelin 2025-08-04 发布 f(x) V2 审计；候选文件质量分“第三方审计”✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.openzeppelin.com/news/fx-v2-audit",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "AladdinDAO 体系项目，核心成员实名情况未能从搜索结果摘要核实；候选文件质量分“团队背景”✗",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://iq.wiki/wiki/fx-protocol",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "官方代币经济页仅见搜索结果标题，解锁/排放比例与日期未取得",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-04-fxn-token.json",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 10.841253039022952,
+    "circulating_supply": 166098,
+    "total_supply": 1260349,
+    "supply_by_month": null,
+    "annual_revenue_usd": 1227217.0,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 2.72,
+      "median": 6.14,
+      "p75": 21.9
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 77 个的流通市值/年化收入分位数（同赛道 Dual-Token Stablecoin 不足 5 个）",
+        "multiple": 6.14,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 近 12 个月实际，候选文件 pathBNotListed.revenueAnnual）"
+  },
+  "risks": [
+    "流动性极差：日均成交约 $3.8 万，无主流交易所现货",
+    "流通率仅约 13%，FDV 约为市值 7.6 倍",
+    "最近季度收入被判定为异常偏高，可能不可持续",
+    "持币人收入无数据，价值捕获未证实",
+    "币价 90 天 -62.2%"
+  ],
+  "unverified": [
+    "合约地址、最大供应",
+    "veFXN 收入分配是否已执行及比例",
+    "未来 12/36 个月排放/解锁",
+    "ChainSecurity 所述攻击路径与 ManagerPool 漏洞是否造成实际损失、是否赔付",
+    "团队实名背景"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入季度暴增但被判异常、口径矛盾，流动性极差、流通仅 13%、价值捕获未证实，倾向淘汰"
+}

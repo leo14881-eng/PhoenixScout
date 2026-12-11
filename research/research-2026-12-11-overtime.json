@@ -1,0 +1,207 @@
+{
+  "coin_id": "overtime",
+  "researched_at": "2026-12-11T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "OVER（原 THALES 1:1 迁移，2025-04 上线）：Ethereum 0x90ce5720c17587d28e4af120ae2d313b3bad1722（搜索结果 Phantom 代币页 URL 含该地址），Base 0x7750c092e284e2c7366f50c8306f43c7eb2e82a2（搜索结果 Phantom 页 URL，标题未写代币名，未核实）；沿用 2026-10-30 研究",
+      "sources": [
+        {
+          "url": "https://phantom.com/tokens/ethereum/0x90ce5720c17587d28e4af120ae2d313b3bad1722",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-overtime.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 2026-12-11：价格 $0.155，流通市值 = FDV $8.16M，流通率 100%（推算流通 = 总量约 52.68M，较 12-03 推算的 52.90M 再减约 0.4%，与回购销毁方向一致）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-overtime.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：链上体育博彩/Speed Markets 收入，季度 $490K → $625K → $823K，最近季度 +31.6%；年化口径 30d×12 $3.16M、90d×4 $3.27M、近 12 个月实际 $2.58M，采用 $2.58M；博彩收入受赛果影响",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件持币人收入年化 $0.85M（>0，DefiLlama 口径）；回购并销毁 OVER 已执行（沿用 2026-10-30 研究：SafeBoxBuyback 合约）；总量从 53.98M（10-30）→ 52.90M（12-03）→ 52.68M（12-11，均按候选文件推算）持续减少可印证",
+      "mechanism": "buyback",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-overtime.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交额仅 $18,066（远低于 50 万美元门槛），交易所列表为空、质量分主流交易所现货 ✗",
+      "spot_volume_30d_usd": 541987,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（标题）：搜索“Overtime Markets exploit/hack”只出现 Polymarket、Ostium 等其他项目事故，未见 Overtime 事故标题；搜索结果另有 Cyberscope“coin overtime”审计页；仅凭标题不能确认",
+      "sources": [
+        {
+          "url": "https://bleepingcomputer.com/news/security/polymarket-halts-trading-after-crypto-draining-script-breach-25m-traced",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://www.cyberscope.io/audits/coin-overtime",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-overtime.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件流通 = 总量，总量持续下降与回购销毁、持币人收入 > 0 一致；三种年化收入口径接近（$2.58M—$3.27M），无重大矛盾",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "流通率 100%（≥50%），近 6 周总量净减约 2.4%（53.98M→52.68M）；但未找到官方文档说明是否还有质押奖励等增发，12 个月增长率无法确认",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-overtime.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓；沿用 2026-10-30 研究：DefiLlama 列 iosiro、Decurity、CertiK 审计",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-overtime.json",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "搜索结果只见 Optimism 治理资助评审帖、f4.fund 创投页标题，未见团队实名信息；候选文件质量分“团队背景”✗",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://gov.optimism.io/t/review-gf-phase-1-voting-cycle-7-overtime-markets/3579/18",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://f4.fund/startups/overtime",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "候选文件流通 = 总量，但未找到官方解锁/金库持仓说明，不能确认已全部解锁（候选文件 unlock 标“解锁数据缺失”）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.1549550482253272,
+    "circulating_supply": 52680672,
+    "total_supply": 52680672,
+    "supply_by_month": null,
+    "annual_revenue_usd": 2582177.0,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 2.72,
+      "median": 6.14,
+      "p75": 21.9
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 77 个的流通市值/年化收入分位数（同赛道 Prediction Market 只有 2 个）",
+        "multiple": 6.14,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-11.json"
+      }
+    ],
+    "metric": "Overtime 协议收入（DefiLlama revenue 口径，候选文件 revenueBasis.used = 近 12 个月实际）"
+  },
+  "risks": [
+    "流动性极差：日均成交约 $1.8 万，只在 DEX 交易，无法满足推荐门槛",
+    "博彩收入受赛果影响，波动大，可能出现负收入",
+    "团队不实名",
+    "金库作为做市方承担赔付风险（沿用 2026-10-30 研究）"
+  ],
+  "unverified": [
+    "团队实名背景",
+    "是否还有增发及 12 个月供应变化",
+    "解锁/金库持仓",
+    "安全事故（只看了搜索标题）",
+    "Base 合约地址对应代币"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入最近季度 +32%、回购销毁持续、市值仅约 3.2 倍年化收入，但日均成交约 1.8 万美元，流动性不达标"
+}
