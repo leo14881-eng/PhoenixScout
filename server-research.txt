@@ -183,3 +183,5 @@ research-2026-12-11-fxn-token.json
 research-2026-12-11-lighter.json
 research-2026-12-11-overtime.json
 research-2026-12-11-yield-basis.json
+research-2026-12-12-football-fun.json
+research-2026-12-12-sanctum-2.json
