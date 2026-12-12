@@ -1,0 +1,212 @@
+{
+  "coin_id": "sanctum-2",
+  "researched_at": "2026-12-12T14:20:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "Sanctum 治理代币 CLOUD，已更名 SANC（据搜索结果摘要：Solana Compass 标题“Sanctum Burns Its CLOUD Community Reserve … as SANC Ticker Appears”）；Solana 链 mint 地址、总量未在候选文件中取得，未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solanacompass.com/news/sanctum-burns-its-cloud-community-reserve-cutting-token-supply-to-7407-million-as-sanc-ticker-appears",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件仅在 nearMiss 中列出 Sanctum，没有价格、市值、FDV 字段；据搜索结果摘要，社区储备 259M 已销毁，总量降至 740.7M（未与链上核对），12 个月供应变化未取得",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solanacompass.com/news/sanctum-burns-its-cloud-community-reserve-cutting-token-supply-to-7407-million-as-sanc-ticker-appears",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solanacompass.com/news/sanctum-governance-vote-passes-259m-cloud-tokens-to-be-burned-ticker-renames-to-sanc",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件 nearMiss：最近季度收入 +26.6%、两季度前 +19.7%，前一季度 -5.4%；据搜索结果摘要，Sanctum Q3 2026 报告 TVL 创新高 18.62M SOL，但毛利以 SOL 计下降 16%；Q2 2026 美元收入下降 39%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solanacompass.com/news/sanctum-q3-2026-report-tvl-hits-a-record-1862m-sol-as-gross-profit-falls-16-in-sol-terms",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solanacompass.com/news/sanctum-q2-2026-protocol-tvl-hits-1664m-sol-all-time-high-as-usd-revenue-falls-39",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "据搜索结果摘要：一次性销毁 259M 社区储备（治理投票通过，标题称已销毁），这是储备销毁而非持续手续费回购；tokenomist 有 sanctum-2 buyback 页面标题，但无法确认持续回购已执行及规模",
+      "mechanism": null,
+      "sources": [
+        {
+          "url": "https://solanacompass.com/news/sanctum-burns-its-cloud-community-reserve-cutting-token-supply-to-7407-million-as-sanc-ticker-appears",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://tokenomist.ai/sanctum-2/buyback",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://research.sanctum.so/t/cloud-as-the-engine-of-sanctum/1837/4",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件 nearMiss：30 天日均成交额 $6.4M（高于 50 万美元门槛）；现货交易所列表未在候选文件中给出",
+      "spot_volume_30d_usd": 192000000,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要：CoinGape 报道 Sanctum 发出网站被入侵警报（日期、损失未从摘要取得）；未见合约被盗标题；Neodyme 有 Sanctum Infinity 审计报告",
+      "sources": [
+        {
+          "url": "https://coingape.com/solana-based-sanctum-protocol-sounds-alarm-on-compromised-website",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.neodyme.io/reports/Sanctum-Infinity.pdf",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件季度收入增速（最近季度 +26.6%）与搜索摘要“Q3 毛利以 SOL 计 -16%”口径不同（美元/SOL、收入/毛利），无法确认是否矛盾；候选文件缺市值数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solanacompass.com/news/sanctum-q3-2026-report-tvl-hits-a-record-1862m-sol-as-gross-profit-falls-16-in-sol-terms",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "销毁后总量 740.7M（据搜索摘要），流通率与 12 个月解锁量未取得",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://solanacompass.com/news/sanctum-burns-its-cloud-community-reserve-cutting-token-supply-to-7407-million-as-sanc-ticker-appears",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://app.tokenomics.com/tokenomics/sanctum/unlocks",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Neodyme 出具 Sanctum Infinity 审计报告（PDF）；Sanctum 文档有“Is Sanctum Safe”安全页",
+      "sources": [
+        {
+          "url": "https://www.neodyme.io/reports/Sanctum-Infinity.pdf",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://learn.sanctum.so/docs/security/is-sanctum-safe",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要：联合创始人兼 CEO FP Lee 实名（Solana 官方播客、Blockworks Lightspeed 访谈）；AppWorks 发布“Why We Invested: FP Lee”投资说明",
+      "sources": [
+        {
+          "url": "https://appworks.tw/why-we-invested-fp-lee-co-founder-ceo-of-sanctum/",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://solana.com/podcasts/lightspeed/episodes/sanctum-founder-solana-s-liquid-staking-future-fp-lee-2025-09-12",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要：tokenomics.com 有 Sanctum 解锁页、Bitrue 有归属计划文章，但摘要无具体数字",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://app.tokenomics.com/tokenomics/sanctum/unlocks",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.bitrue.com/blog/sanctum-cloud-tokenomics-and-vesting-schedule",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": null,
+    "circulating_supply": null,
+    "total_supply": null,
+    "supply_by_month": null,
+    "annual_revenue_usd": null,
+    "revenue_growth": null,
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "候选文件未提供 Sanctum 的价格/收入数值，情景输入缺失"
+  },
+  "risks": [
+    "收入以 SOL 计价，受 SOL 价格影响大（Q2 美元收入 -39%）",
+    "前一季度收入 -5.4%，增长不连续",
+    "价值捕获只见一次性储备销毁，持续回购未证实",
+    "网站曾被入侵（前端风险）",
+    "空投争议影响社区信任（据 Blockworks 标题）"
+  ],
+  "unverified": [
+    "mint 地址、流通量与市值",
+    "持续回购是否执行",
+    "解锁计划",
+    "12 个月供应增长",
+    "网站入侵事件时间与损失"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：Q3 2026 TVL 创新高 18.62M SOL",
+      "url": "https://solanacompass.com/news/sanctum-q3-2026-report-tvl-hits-a-record-1862m-sol-as-gross-profit-falls-16-in-sol-terms",
+      "date": "2026-12-12"
+    }
+  ],
+  "summary_reason": "Solana LST 基础设施，TVL 创新高、最近季度收入 +27%、团队实名有审计，但收入连增中断且持续价值捕获未证实"
+}

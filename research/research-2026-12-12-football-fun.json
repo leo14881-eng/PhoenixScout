@@ -1,0 +1,213 @@
+{
+  "coin_id": "football-fun",
+  "researched_at": "2026-12-12T14:20:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "Sport.fun（FUN，原 Football.Fun），Base 链代币（据搜索结果摘要：The Block 2026-01-15 报道上线 FUN、icobench 标题“Launches FUN Token on Base”）；合约地址与最大供应未在候选文件或搜索摘要中取得，未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-01-15-footballdotfun-debuts-fun-token-385736",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://icobench.com/?p=24593",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 2026-12-12：价格 $0.01054，流通市值 $1,887,189，FDV $10,602,187，流通率 17.8%（推算流通约 179.1M、总量约 1006M）；未来 12 个月供应变化未取得",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：链上体育竞猜/梦幻足球收入，最近季度 +12.4%；年化 30d×12 $1.24M、90d×4 $1.29M、近 12 个月实际 $1.79M，采用 $1.24M；DefiLlama 有 sport.fun 协议页（据搜索结果摘要 TVL 约 $1.77M）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://defillama.com/protocol/sport.fun?fees=true&tvl=false",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件持币人收入为 null、质量分“价值捕获”✗；据搜索结果摘要仅见 tokenomist 有 buyback/burn 页面标题，无法确认回购是否已执行及规模",
+      "mechanism": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://tokenomist.ai/football-fun/buyback",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://tokenomist.ai/football-fun/burn",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交额 $428,437（< 50 万美元门槛，gate 标流动性不足）；交易所含 Coinbase、Kraken",
+      "spot_volume_30d_usd": 12853115,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要：搜索“Sport.fun hack exploit”未见该项目事故标题（结果为 FIFA、XPlayer 等其他事件），另有 CertiK Skynet 项目页；仅凭标题不能确认无事故",
+      "sources": [
+        {
+          "url": "https://skynet.certik.com/projects/sport-fun",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.darkreading.com/application-security/fifa-bug-world-cup-streams-remote-takeover",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件三种年化收入口径 $1.24M—$1.79M 量级一致；流通率 17.8% 与 FDV/市值之比一致；无重大矛盾",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "流通率仅 17.8%（< 50%），候选文件标“高稀释风险、解锁数据缺失”；无需求增长足以抵消稀释的强证据",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分“第三方审计”✗（auditUnknown）；搜索结果仅见 CertiK Skynet 项目页标题，不能确认审计报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://skynet.certik.com/projects/sport-fun",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要：RootData 有项目页、Delphi Digital 有研究报告标题，但摘要未显示团队实名；候选文件质量分“团队背景”✗",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/SportFun?k=MjA2NjA%3D",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://members.delphidigital.io/reports/sport-fun-reimagining-the-fantasy-sports-frontier",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要：tokenomist 有 unlock-events 页、Kraken 有代币销售说明页，但摘要无具体解锁数字；流通率 17.8%，大量待解锁",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.tokenomist.ai/football-fun/unlock-events",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://support.kraken.com/articles/sport-fun-sale-details",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.010536284091115422,
+    "circulating_supply": 179113337,
+    "total_supply": 1006254853,
+    "supply_by_month": null,
+    "annual_revenue_usd": 1235148.0,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.81,
+      "median": 6.44,
+      "p75": 18.22
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 74 个的流通市值/年化收入分位数（同赛道 Prediction Market 只有 2 个）",
+        "multiple": 6.44,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-12.json"
+      }
+    ],
+    "metric": "Sport.fun 协议收入（DefiLlama revenue 口径，候选文件 revenueBasis.used = 30d×12）"
+  },
+  "risks": [
+    "流通率仅 17.8%，FDV 约为流通市值 5.6 倍，解锁稀释风险高",
+    "日均成交约 $43 万，低于流动性门槛",
+    "持币人收入为 null，价值捕获未证实",
+    "币价 90 天 -43.8%，按总量算现价已高于估值目标",
+    "体育竞猜收入季节性强（赛季影响）"
+  ],
+  "unverified": [
+    "合约地址与最大供应",
+    "回购/销毁是否已执行",
+    "解锁计划具体数字",
+    "团队实名",
+    "第三方审计",
+    "安全事故（只看了搜索标题）"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入最近季度 +12%、流通市值约 1.4 倍年化收入，但流通率仅 18%、流动性不达标、价值捕获未证实"
+}
