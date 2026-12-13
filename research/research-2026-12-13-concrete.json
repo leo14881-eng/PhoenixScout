@@ -1,0 +1,210 @@
+{
+  "coin_id": "concrete",
+  "researched_at": "2026-12-13T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-11-19 研究：CT 在以太坊与 BSC 同地址 0x0a092e544da31150b439a1aaa1a3a2214a867f46，固定总量 1B（KuCoin 标题“fixed supply of 1 billion”）；本次候选文件推得总量约 998M，与 1B 基本一致",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-19-concrete.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/concrete-launches-foundation-and-governance-token-ct-with-1-billion-fixed-supply",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.1495、市值 $28,343,190、FDV $149,174,686、流通率 19.00%（推得流通约 189.6M、总量约 998.0M）；流通量约 190M 为整数口径（沿用 2026-11-19 研究，疑为项目申报），未来 12 个月释放表未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：年化收入 近30天×12 $601,152、近90天×4 $608,500、近12个月实际 $186,852，采用 $186,852（spike=true）；季度收入 q2 $937 → q1 $32,763 → q0 $152,204（最近季度 +364.6%）；持币人收入年化 $0；有真实金库业务，但收入规模极小，且近期收入异常偏高",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": false,
+      "claim": "候选文件持币人收入 $0；据搜索结果摘要（仅标题，Bitrue/Phemex 代币经济文章）CT 定位为治理代币，未见已执行回购、销毁或手续费分配",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.bitrue.com/blog/concrete-ct-tokenomics",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://phemex.com/academy/what-is-concrete-ct-defi-vault-token",
+          "date": "2026-12-13"
+        }
+      ],
+      "mechanism": null
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $7,381,098（×30 ≈ $221,432,943，CoinGecko 全部交易所口径），主流交易所现货：Coinbase、Kraken；成交真实性与集中度未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ],
+      "spot_volume_30d_usd": 221432943
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要：未见 Concrete 合约被盗报道（结果中 Concentric 为其他项目）；搜索结果只有标题，不能确认",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://cointelegraph.com/news/concentric-liquidity-manager-exploited-private-key-hack",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://cantina.xyz/portfolio/a2f10547-e4df-4281-a733-df5200da0be5",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件：币价 90 天数据缺失；近30天×12 收入为近12个月实际的约 3.2 倍（spike）；流通量为整数口径，未与第二来源核对",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件流通率 19%（< 50%，标“高稀释风险”）；81% 未流通，无公开释放表；无需求增长足以抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ],
+      "supply_growth_12m_pct": null
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Concrete 文档站有 Zellic、Cantina、Code4rena 审计报告 PDF；候选文件质量分第三方审计 ✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://docs.concrete.xyz/assets/files/Zellic-Audit-Report-5dbb9d52d444adcd197dfbaa941a86ab.pdf",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://docs.concrete.xyz/assets/files/cantinacode-concrete-finance-813b45d86d6450723139b0cc55857c4d.pdf",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用 2026-11-19 研究：开发方 Blueprint Finance 2024-02 融资 $7.5M；据搜索结果标题，cryptorank 记录 2026-08-19 一轮战略融资；创始人实名未从摘要直接确认",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-19-concrete.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://cryptorank.io/insights/deals/concrete-strategic-2026-08-19",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "流通 19%，其余 81% 的解锁时间表未能从搜索摘要获得（Bitrue 代币经济文章、RootData 仅见标题）；候选文件标“解锁数据缺失”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.bitrue.com/blog/concrete-ct-tokenomics",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/concrete?k=MTEzMTE%3D",
+          "date": "2026-12-13"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.14946752010087233,
+    "circulating_supply": 189627753,
+    "total_supply": 998040818,
+    "supply_by_month": {},
+    "annual_revenue_usd": 186851.91,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.874280667644685,
+      "median": 6.995202620585119,
+      "p75": 21.49197773771663
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径 revenueBasis.used）；增速取候选文件 prelim（已按基准 50%/乐观 100% 上限截断）；倍数为 prelim.peerMultiples（全部协议 75 个“流通市值/年化收入”分位数），无具体可比项目名单；流通量=市值/价格、总量=FDV/价格"
+  },
+  "risks": [
+    "流通仅 19%，81% 待释放且无公开时间表（高稀释风险）",
+    "代币无可验证价值捕获（持币人收入 $0）",
+    "收入极小：流通市值/采用年化收入约 152 倍，FDV 约 798 倍",
+    "现价远高于估值目标（候选文件目标价 $0.0013）",
+    "币价 90 天数据缺失，上线时间短"
+  ],
+  "unverified": [
+    "解锁时间表",
+    "流通量是否项目自报",
+    "是否发生过安全事故",
+    "真实现货成交占比",
+    "同赛道具体可比项目倍数"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入季度大增但绝对值极小、无价值捕获、流通仅 19% 且估值远高于收入支撑，维持淘汰（C）"
+}

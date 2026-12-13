@@ -1,0 +1,202 @@
+{
+  "coin_id": "nest-2",
+  "researched_at": "2026-12-13T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "沿用 2026-12-06 研究：CoinGecko nest-2 显示为 Solana 代币，而 DefiLlama 收入属 HyperEVM 上的 Nest Exchange，映射可能错误；本次搜索结果有 Blockworks 透明度报告 nest-2、DefiLlama token/NEST 页面标题（未打开），不足以确认",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-06-nest-2.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://blockworks.com/api/transparency-report/nest-2",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://defillama.com/token/NEST",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": false,
+      "claim": "候选文件：价格 $0.0086、市值 $2,846,214、FDV $17,628,981、流通率 16.15%（推得流通约 330.5M、总量约 2047.0M）；沿用 11-21 研究 CoinGecko 页面总量约 998.87M，与推得总量矛盾，无排放表",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-06-nest-2.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：年化收入 近30天×12 $10,956,148、近90天×4 $9,802,055、近12个月实际 $5,279,262，采用 $5,279,262（spike=true）；季度收入 q2 $1,289,408 → q1 $1,350,129 → q0 $2,457,405（最近季度 +82.0%）；持币人收入年化 $10,854,808；该收入是否归属 nest-2 存疑",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $10,854,808（veNEST 投票者分手续费），但代币映射存疑，且大于采用的协议年化收入，不能确认归属本币",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://blockworks.com/token-transparency/filing/nest-exchange",
+          "date": "2026-12-13"
+        }
+      ],
+      "mechanism": "fee_share"
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交额 $93,148（×30 ≈ $2,794,444，CoinGecko 全部交易所口径），主流交易所现货：无（< 50 万美元门槛）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ],
+      "spot_volume_30d_usd": 2794444
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：未见 Nest Exchange 被攻击报道（Yahoo 标题中的 HyperEVM Hypurr NFT 被盗事件与本项目无关）；历史研究提到单一地址可关停 gauge 的中心化问题未确认是否已改",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://blockworks.com/token-transparency/filing/nest-exchange",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://finance.yahoo.com/news/zachxbt-flags-400k-exploit-hypurr-093215277.html",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "重大矛盾未解决：① 代币映射（Solana 代币 vs HyperEVM DEX）；② 供应口径不一致；③ 持币人收入年化 $10,854,808 大于协议年化收入 $5,279,262；候选文件 unlock 标“解锁数据冲突”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件流通率 16.15%（远低于 50%），无排放表，无需求抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ],
+      "supply_growth_12m_pct": null
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分第三方审计 ✓（DefiLlama 审计记录属 Nest Exchange 协议），但代币映射存疑，不能确认属于本币",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "team": {
+      "ok": false,
+      "claim": "沿用 2026-12-06 研究（Blockworks 透明度文件，据搜索结果）：核心成员化名、无法律实体；本次搜索结果“Project and Team”页仅见标题，未找到实名团队",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-06-nest-2.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://blockworks.com/token-transparency/filing/nest-exchange/b2af2dc3-99b9-487b-b9d6-0cc1d9de570b",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "无可核实的排放/解锁表；供应口径冲突（候选文件 unlock 标“解锁数据冲突”）；DefiLlama unlocks 页仅见标题",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-13.json",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://defillama.com/unlocks/nest",
+          "date": "2026-12-13"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": true
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.00861222634647182,
+    "circulating_supply": 330485276,
+    "total_supply": 2046971397,
+    "supply_by_month": {},
+    "annual_revenue_usd": 5279261.69,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.874280667644685,
+      "median": 6.995202620585119,
+      "p75": 21.49197773771663
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径 revenueBasis.used）；增速取候选文件 prelim（已按基准 50%/乐观 100% 上限截断）；倍数为 prelim.peerMultiples（全部协议 75 个“流通市值/年化收入”分位数），无具体可比项目名单；流通量=市值/价格、总量=FDV/价格"
+  },
+  "risks": [
+    "CoinGecko 代币与 DefiLlama 协议可能对不上（映射错误）",
+    "流通率 16%，高稀释风险，无排放表",
+    "流动性不足（日均 $93,148）",
+    "核心团队化名",
+    "币价 30 天 -40.4%"
+  ],
+  "unverified": [
+    "nest-2 与 Nest Exchange 是否同一代币",
+    "合约地址",
+    "供应与排放表（来源冲突）",
+    "审计归属",
+    "治理中心化问题是否已改"
+  ],
+  "catalysts": [],
+  "summary_reason": "代币映射与供应口径存在无法解释的矛盾、流动性不足、团队化名，维持淘汰（C）"
+}
