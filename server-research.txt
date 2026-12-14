@@ -189,3 +189,5 @@ research-2026-12-13-concrete.json
 research-2026-12-13-liquity.json
 research-2026-12-13-nest-2.json
 research-2026-12-13-trust-wallet-token.json
+research-2026-12-14-near.json
+research-2026-12-14-venus.json
