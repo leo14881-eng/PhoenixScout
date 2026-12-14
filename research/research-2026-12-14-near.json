@@ -1,0 +1,241 @@
+{
+  "coin_id": "near",
+  "researched_at": "2026-12-14T03:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "NEAR Protocol 原生 L1 代币 NEAR（原生链资产，无合约地址，沿用 2026-11-04 / 2026-12-07 研究）；今日候选文件 coinId near、名称 NEAR Protocol（NEAR）一致",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-near.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $2.5069、流通市值 $3,303,436,877、FDV $3,303,436,982、流通率 ≈100%（推得流通约 1,317,724,226）；候选文件未来 12 个月流通量 1,314,291,421。无最大供应，供应变化来自验证者增发。据搜索结果摘要（仅标题）：HSP-029 已批准把最高年增发从 2.5% 降到 1.6%（Crypto Briefing、Coinranking），另有标题称“over two years”逐步下调",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-protocol-cuts-max-issuance-1-6-percent/",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://coinranking.com/news/near-ratifies-hsp-029-inflation-cut-lowering-maximum-issuance-1-6",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-protocol-token-issuance-cut-proposal/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $1,691,253 → q1 $2,002,205 → q0 $6,449,160（最近季度 +222.1%）；年化收入 近30天×12 $24,886,440、近90天×4 $25,625,920、近12个月实际 $11,336,768，采用 $11,336,768，spike=true。据搜索结果摘要（仅标题）：AltcoinBuzz“NEAR Intents generates $52M in fees as token buyback allocation tops $8M”、CryptoDaily“…as Swaps Top $1B a Week”（2026-11）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://www.altcoinbuzz.io/near-intents-fees-buybacks-52-million",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptodaily.co.uk/2026/11/near-co-founder-ties-token-buybacks-to-intents-revenue-as-swaps-top-1b-a-week",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "buyback",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $24,713,712（>0，已发生）。据搜索结果摘要（仅标题）：AltcoinBuzz“NEAR Intents has bought back $6.68M of NEAR using fees”、AMBCrypto“NEAR Intents fuels $2.7M in Q4 buybacks”（已执行回购）；但 Stocktwits 标题“Buybacks Are 'Still Real,' But Issuance Runs Six Times Higher”——增发约为回购的 6 倍，回购不销毁，净稀释仍在",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://www.altcoinbuzz.io/near-intents-has-bought-back-6-68m-of-near-using-fees",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://ambcrypto.com/near-intents-fuels-2-7m-in-q4-buybacks-as-revenue-surges/",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/near-treasury-firm-ceo-says-buybacks-are-still-real-but-issuance-runs-six-times-higher/cZDteDIRBl3",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 18003662200,
+      "claim": "候选文件：30 天日均成交额 $600,122,073（×30 ≈ $18,003,662,200，换算值）；主流交易所现货 Binance、Coinbase、OKX、Bybit、Kraken",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": true,
+      "claim": "事故 1：2026-10-01 NEAR Intents 被盗约 $3.8M，暂停服务并承诺全额赔付（The Block 标题）；沿用 2026-12-07 研究（据搜索结果摘要）：Cointelegraph/Decrypt/Crypto Briefing 标题称资金已全部追回、调查关闭、服务恢复（本次搜索再次出现 Crypto Briefing“recovers $3.8 million from exploit and closes its investigation”）。NEAR L1 本身未受影响。本次搜索未见新的未解决事故",
+      "sources": [
+        {
+          "url": "https://theblock.co/news/ecosystems/2026-10-01-near-intents-halts-services-after-3-8-million-exploit-promises-full-compensation-417404",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-intents-recovers-exploit-funds/",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-near.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件内部口径差异较大：采用年化收入 $11.3M（近12个月实际），而持币人收入年化 $24.7M、prelim 年化收入 $25.9M（近期口径），持币人收入高于采用的协议收入；收入集中在最近一个季度（spike=true）。是口径差异还是矛盾未能核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "supply_growth_12m_pct": 2.5,
+      "claim": "候选文件流通率 ≈100% ≥ 50%；未来 12 个月供应增长按旧最高增发 2.5% 保守取值（据搜索结果摘要 HSP-029 已批准降至 1.6%，可能分两年逐步执行），均远低于 25%；候选文件 12 个月流通量 1,314,291,421 反而比由市值÷价格推得的当前流通约低 0.26%（口径差异，未核实原因）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-protocol-cuts-max-issuance-1-6-percent/",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-protocol-token-issuance-cut-proposal/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分审计“未知”；搜索结果出现 hacken.io/audits/near/ 页面（仅链接，审计对象和日期未核实）；Intents 2026-10 漏洞说明审计覆盖存疑",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://hacken.io/audits/near/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题）：联合创始人实名公开把回购与 Intents 收入挂钩（CryptoDaily 2026-11 标题“NEAR Co-Founder Ties Token Buybacks to Intents Revenue”）；沿用 2026-12-07 / 11-04 研究：联合创始人 Illia Polosukhin 实名，a16z、Multicoin、Pantera、Dragonfly、Coinbase Ventures 等机构投资",
+      "sources": [
+        {
+          "url": "https://cryptodaily.co.uk/2026/11/near-co-founder-ties-token-buybacks-to-intents-revenue-as-swaps-top-1b-a-week",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-near.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "unlock_12m_pct": 0,
+      "unlock_36m_pct": 0,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": true,
+      "conflict": false,
+      "claim": "候选文件流通率 99.999997%、unlock12mPct=0，无锁仓份额待解锁；新增供应来自验证者增发（≤2.5%/年，据搜索结果摘要正降至 1.6%），不是解锁",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://cryptobriefing.com/near-protocol-cuts-max-issuance-1-6-percent/",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 2.506925813548236,
+    "circulating_supply": 1317724226,
+    "total_supply": 1317724268,
+    "supply_by_month": {
+      "12": 1350667332,
+      "24": 1384434015,
+      "36": 1419044865
+    },
+    "annual_revenue_usd": 11336768.38,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.8502962356762884,
+      "median": 7.494703372491458,
+      "p75": 18.500397265741917
+    },
+    "peers": [
+      {
+        "name": "全部协议 75 个（同赛道 Bridge 只有 3 个，服务器 prelim 退回全部协议分位数）",
+        "multiple": 7.494703372491458,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际 $11.3M）；增速按候选文件 prelim；供应按 2.5%/年增发保守计（回购不销毁不扣减）；公链类，规则上不按协议收入估值，仅供参考"
+  },
+  "risks": [
+    "流通市值/年化收入约 291 倍（采用口径），候选文件估值目标 $0.065 远低于现价 $2.51",
+    "收入集中在最近一个季度（+222%），近期收入异常偏高可能不可持续",
+    "增发约为回购的 6 倍（据搜索结果标题），回购不销毁",
+    "公链类，不按协议收入估值，最高 B",
+    "币价 30 天 -27.3%"
+  ],
+  "unverified": [
+    "HSP-029 1.6% 增发上限的生效节奏",
+    "核心协议与 Intents 第三方审计（Hacken 页面未打开）",
+    "持币人收入与协议收入口径差异原因",
+    "回购累计执行金额（$6.68M / $8M 分配仅来自标题）"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：NEAR Intents 周兑换量超 $10 亿，联合创始人将回购与 Intents 收入挂钩",
+      "url": "https://cryptodaily.co.uk/2026/11/near-co-founder-ties-token-buybacks-to-intents-revenue-as-swaps-top-1b-a-week",
+      "date": "2026-12-14"
+    }
+  ],
+  "summary_reason": "Intents 收入暴增、已执行回购、增发下调、被盗资金已追回，但市值/收入近 300 倍且为公链类，无 5 倍估值空间，B 级观察"
+}

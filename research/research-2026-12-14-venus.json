@@ -1,0 +1,225 @@
+{
+  "coin_id": "venus",
+  "researched_at": "2026-12-14T03:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId venus、名称 Venus（XVS），BNB Chain 借贷协议代币；合约地址与最大供应候选文件没有，以前研究也未核实（null）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：价格 $2.0714、流通市值 $35,272,793、FDV $62,058,196、流通率 56.84%（推得流通约 17,028,244、总量约 29,959,128）；未来 12 个月供应变化候选文件为空（标“解锁数据缺失”），此部分未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $660,676 → q1 $821,020 → q0 $2,035,603（最近季度 +147.9%，前一季度 +24.3%，收入连增）；年化收入 近30天×12 $12,841,380、近90天×4 $8,080,300、近12个月实际 $4,216,949，采用 $4,216,949，spike=true（近期收入异常偏高，可能不可持续）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "fee_share",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $2,844,676（>0，已发生的链上统计口径），质量分价值捕获 ✓。据搜索结果摘要（仅标题）：Venus 社区帖“[Multi-Chain] January 2026 Prime Reward Adjustment and Q1 2026 XVS Buyback Distribution”、“VIP-552 Quarterly XVS Buyback and Funds Allocation”，显示存在季度 XVS 回购/分配安排；回购实际执行数量未从标题核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://community.venus.io/t/multi-chain-january-2026-prime-reward-adjustment-and-q1-2026-xvs-buyback-distribution/5633",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://www.binance.com/en/square/post/30742425697850",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 31182561,
+      "claim": "候选文件：30 天日均成交额 $1,039,419（×30 ≈ $31,182,561，换算值），高于 50 万门槛但在 50–150 万区间偏低；主流交易所现货只有 Binance；订单簿深度未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故 1（据搜索结果摘要，仅标题）：2026-03-15 前后 THE 代币价格操纵/供应上限捐赠攻击，The Block 标题约 $2M 坏账、web3isgoinggreat/KuCoin 标题 $2.15M，Cointelegraph 标题 $3.7M（损失数字不一致）。赔付：本次搜索结果出现 Venus 社区帖标题“[BNB Chain] THE Market Bad Debt Repayment”，说明有坏账偿还方案，但是否已执行、由谁出资未从标题核实。Hashnode 标题“…Became a $2.15M Bad Debt — Twice”暗示同类攻击可能两次，时间与损失未核实",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-03-15-venus-protocol-left-with-roughly-2m-in-bad-debt-after-exploit-manipulates-thenas-the-token-price-393622",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://web3isgoinggreat.com/single/venus-protocol-bad-debt",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://community.venus.io/t/bnb-chain-the-market-bad-debt-repayment/5719",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://hashnode.com/posts/the-venus-protocol-donation-attack-how-a-dismissed-audit-finding-became-a-215m-bad-debt-twice/69c8159ddceb0a7a008b287d",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://www.halborn.com/blog/post/explained-the-venus-protocol-hack-march-2026",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件内部年化收入口径差异大：pathBNotListed 采用 $4,216,949（近12个月实际），prelim 用 $8,164,781，近30天×12 为 $12,841,380（约 3 倍）；安全事故损失数字 $2M / $2.15M / $3.7M 不一致；市场数据只有候选文件一个来源",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/venus-protocol-suffers-2-15m-loss-in-suspected-the-liquidation-attack",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "流通/总量 56.84% ≥ 50% 满足；未来 12 个月供应增长没有数据（候选文件 unlock12mPct=null；搜索结果有 DefiLlama unlocks、Tokenomist unlock-events 页标题，未打开），无法判断是否 ≤ 25%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://defillama.com/unlocks/venus",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://tokenomist.ai/venus/unlock-events",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓（DefiLlama 审计记录）；沿用 2026-11-30 研究：OpenZeppelin、Hacken 等审计（据搜索结果摘要）；但 Hashnode 标题称被利用问题是“被驳回的审计发现”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-30-venus.json",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：RootData 有 Venus XVS 项目页、Tokenomist 有 fundraising 页，但标题未显示团队实名或投资机构；候选文件质量分团队背景 ✗",
+      "sources": [
+        {
+          "url": "https://www.rootdata.com/projects/detail/Venus%20XVS?k=NDYz",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://tokenomist.ai/venus/fundraising",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "claim": "候选文件标“解锁数据缺失”（流通率 56.84%）；解锁表只出现在搜索结果标题（DefiLlama unlocks、Tokenomist unlock-events、Token Terminal vesting schedule），未打开，数量与日期未取得",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://defillama.com/unlocks/venus",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://tokenomist.ai/venus/unlock-events",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 2.0714286783221456,
+    "circulating_supply": 17028244,
+    "total_supply": 29959128,
+    "supply_by_month": {
+      "12": 29959128,
+      "24": 29959128,
+      "36": 29959128
+    },
+    "annual_revenue_usd": 4216948.5,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 3.517868045580503,
+      "median": 7.9296167767489685,
+      "p75": 13.6939356338733
+    },
+    "peers": [
+      {
+        "name": "同赛道 Lending 10 个（服务器 prelim 计算，未列出具体项目名）",
+        "multiple": 7.9296167767489685,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-14.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际 $4.22M）；持币人收入另列 $2.84M；增速按候选文件 prelim；未来供应按总量保守处理（解锁计划未核实）"
+  },
+  "risks": [
+    "2026-03 THE 代币操纵事故（$2M–$3.7M），坏账偿还方案是否执行未核实，可能发生过两次",
+    "候选文件估值目标 $1.12 低于现价 $2.07（保守口径）",
+    "近 30 天收入是近 12 个月均值约 3 倍，可能不可持续",
+    "流动性约 $104 万/日，只有 Binance 一家主流所",
+    "流通率 57%，解锁计划未核实（解锁数据缺失，阻止 A）",
+    "币价 90 天 -32.0%"
+  ],
+  "unverified": [
+    "合约地址与最大供应",
+    "未来 12/36 个月解锁与下一次大额解锁",
+    "回购实际执行量",
+    "THE 事故坏账偿还是否已执行、是否发生第二次",
+    "团队实名与投资机构"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增（最近季度 +147.9%）且有持币人收入和审计，但保守估值低于现价、解锁未核实、2026-03 安全事故赔付未确认，B 级观察"
+}
