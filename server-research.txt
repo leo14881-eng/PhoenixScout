@@ -191,3 +191,4 @@ research-2026-12-13-nest-2.json
 research-2026-12-13-trust-wallet-token.json
 research-2026-12-14-near.json
 research-2026-12-14-venus.json
+research-2026-12-15-strike-2.json
