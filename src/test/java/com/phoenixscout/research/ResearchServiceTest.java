@@ -92,6 +92,25 @@ class ResearchServiceTest {
     }
 
     @Test
+    void gradeKeepsResearchDateAcrossRegrade(@TempDir Path dir) throws Exception {
+        var db = new TestDb(dir);
+        Path rd = Files.createDirectories(dir.resolve("research"));
+        var svc = new ResearchService(rd, db.jdbc, new Capture(), Clock.systemUTC());
+        Files.writeString(rd.resolve("research-2026-10-17-hero.json"), research(true));
+        assertEquals(1, svc.ingest());
+        assertEquals("2026-10-17T03:00:00Z", db.jdbc.queryForObject("SELECT researched_at FROM research_grade ORDER BY id DESC LIMIT 1", String.class),
+                "研究日期取研究文件里的 researched_at");
+        // 规则版本变化后重评，结果不同（新增一条）：研究日期沿用原研究，不用重评时间
+        db.jdbc.update("UPDATE research_raw SET json = ?", research(false));
+        db.jdbc.update("DELETE FROM kv WHERE k = 'research:regraded'");
+        assertEquals(1, svc.regradeIfRulesChanged());
+        var last = db.jdbc.queryForMap("SELECT grade, researched_at, graded_at FROM research_grade ORDER BY id DESC LIMIT 1");
+        assertEquals("B", last.get("grade"));
+        assertEquals("2026-10-17T03:00:00Z", last.get("researched_at"));
+        assertNotEquals("2026-10-17T03:00:00Z", last.get("graded_at"));
+    }
+
+    @Test
     void missingSourceDateFailsItem() throws Exception {
         var om = new com.fasterxml.jackson.databind.ObjectMapper();
         var r = om.readTree(research(true).replace("\"date\":\"2026-10-10\"", "\"date\":\"recent\""));

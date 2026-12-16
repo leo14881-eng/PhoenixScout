@@ -532,9 +532,7 @@ public class DailyScanService {
         pathB.forEach(r -> candIds.add(r.coinId()));
         Map<String, com.fasterxml.jackson.databind.JsonNode> raw =
                 com.phoenixscout.research.ResearchService.latestRaw(jdbc, candIds, Instant.now(clock));
-        Set<String> researchA = new HashSet<>(jdbc.queryForList("SELECT g.coin_id FROM research_grade g JOIN (SELECT coin_id, MAX(id) mid"
-                + " FROM research_grade GROUP BY coin_id) l ON g.id = l.mid WHERE g.grade = 'A' AND g.graded_at >= ?", String.class,
-                Instant.now(clock).minus(14, ChronoUnit.DAYS).toString()));
+        Set<String> researchA = new HashSet<>(latestResearchA(jdbc, Instant.now(clock)));
         // 第十七条：最新研究评级为 C = 淘汰，不进入 A/B 推荐与选币台账（模拟台账里已有的持仓按“逻辑失效”卖出）
         Set<String> researchC = latestResearchC(jdbc);
         Map<String, Valuation.PeerStats> peerCache = new HashMap<>();
@@ -753,6 +751,8 @@ public class DailyScanService {
                         r.coinId(), day.toString(), now, sent ? 1 : 0);
             }
         }
+        // 第二十四条第 3、4 款：数据质量异常（status=partial）推送一次提醒，同一天不重复
+        if ("partial".equals(status)) qualityAlert(jdbc, notifier, Instant.now(clock), day, problems);
         // 重点观察：信号由不满足变为满足时单独提醒
         for (var w : watch) {
             if (w.newlyTriggered().isEmpty()) continue;
@@ -779,11 +779,14 @@ public class DailyScanService {
     /** 周日汇总：本周扫描是否正常、A/B 级出现次数、模拟台账复盘。 */
     String weeklyText(LocalDate day) {
         String from = day.minusDays(6).toString();
-        Integer ok = jdbc.queryForObject("SELECT COUNT(*) FROM scan_run WHERE scan_day >= ? AND status IN ('ok','partial')", Integer.class, from);
+        Integer ok = jdbc.queryForObject("SELECT COUNT(*) FROM scan_run WHERE scan_day >= ? AND status = 'ok'", Integer.class, from);
+        Integer partial = jdbc.queryForObject("SELECT COUNT(*) FROM scan_run WHERE scan_day >= ? AND status = 'partial'", Integer.class, from);
         Integer failed = jdbc.queryForObject("SELECT COUNT(*) FROM scan_run WHERE scan_day >= ? AND status = 'failed'", Integer.class, from);
         List<String> recs = jdbc.queryForList("SELECT DISTINCT name FROM rec_daily WHERE scan_day >= ?", String.class, from);
         StringBuilder s = new StringBuilder("📅 每周汇总（").append(from).append(" → ").append(day).append("）\n");
-        s.append("扫描 ").append(ok).append(" 次正常").append(failed != null && failed > 0 ? "，" + failed + " 次失败" : "").append("，服务运行中\n");
+        s.append("扫描 ").append(ok).append(" 次正常")
+                .append(partial != null && partial > 0 ? "，" + partial + " 次数据不完整" : "")
+                .append(failed != null && failed > 0 ? "，" + failed + " 次失败" : "").append("，服务运行中\n");
         s.append(recs.isEmpty() ? "本周没有币满足 A 级或 B 级条件，所以没有提醒。" : "本周出现过的 A/B 级：" + String.join("、", recs));
         for (var w : WatchList.load()) {
             List<Map<String, Object>> m = jdbc.queryForList("SELECT * FROM watch_metric WHERE coin_id = ? ORDER BY day DESC LIMIT 1", w.coinId());
@@ -886,12 +889,34 @@ public class DailyScanService {
                 + " GROUP BY coin_id) l ON g.id = l.mid WHERE g.grade = 'C'", String.class));
     }
 
+    /** 上一次实际完成的扫描日（ok / partial；失败或进行中的不算），没有则 null。“今日淘汰”的“上一日”按它取。 */
+    static String previousScanDay(JdbcTemplate jdbc, LocalDate day) {
+        List<String> r = jdbc.queryForList("SELECT MAX(scan_day) FROM scan_run WHERE scan_day < ? AND status IN ('ok','partial')",
+                String.class, day.toString());
+        return r.isEmpty() ? null : r.get(0);
+    }
+
+    /** 数据质量异常提醒：同一天已成功推送过就不再推；推送结果记入 notification(kind='quality')。返回是否推送了。 */
+    static boolean qualityAlert(JdbcTemplate jdbc, TelegramNotifier notifier, Instant now, LocalDate day,
+                                List<String> problems) {
+        Integer n = jdbc.queryForObject("SELECT COUNT(*) FROM notification WHERE kind = 'quality' AND scan_day = ? AND ok = 1",
+                Integer.class, day.toString());
+        if (n != null && n > 0) return false;
+        StringBuilder s = new StringBuilder("⚠️ ").append(day).append(" 扫描数据质量异常（部分数据缺失，结果可能不完整）：");
+        for (String p : problems) s.append("\n- ").append(p);
+        s.append("\n完整日报已写入 data/reports；缺失的数据不会用旧数据或 0 代替。");
+        boolean ok = notifier.send(s.toString());
+        jdbc.update("INSERT INTO notification(kind, scan_day, sent_at, ok) VALUES ('quality', ?, ?, ?)", day.toString(), now.toString(), ok ? 1 : 0);
+        return ok;
+    }
+
     /** 上一次推荐（A + B 观察）里今天不在名单上的币和原因。 */
     private List<Eliminated> eliminated(LocalDate day, Set<String> listed, Map<String, String> whyNot, Map<String, PathA.Result> pathAAll) {
-        List<String> prev = jdbc.queryForList("SELECT MAX(scan_day) FROM rec_daily WHERE scan_day < ?", String.class, day.toString());
-        if (prev.isEmpty() || prev.get(0) == null) return List.of();
+        String prev = previousScanDay(jdbc, day);
+        if (prev == null) return List.of();
         List<Eliminated> out = new ArrayList<>();
-        for (var r : jdbc.queryForList("SELECT coin_id, name, grade FROM rec_daily WHERE scan_day = ? ORDER BY rank", prev.get(0))) {
+        // 上一次扫描没有推荐时 rec_daily 没有那天的行 → 今日淘汰为空（不能回头去找更早一次有推荐的日子）
+        for (var r : jdbc.queryForList("SELECT coin_id, name, grade FROM rec_daily WHERE scan_day = ? ORDER BY rank", prev)) {
             String id = (String) r.get("coin_id");
             if (listed.contains(id)) continue;
             String why = whyNot.get(id);
@@ -907,11 +932,19 @@ public class DailyScanService {
         return out;
     }
 
+    /**
+     * 最新研究评级为 A、且研究本身在 14 天内的币（新的在前）。按研究日期 researched_at 算，不按入库/重新评级时间 graded_at，
+     * 否则规则版本重评会把旧研究的有效期重新计起；老记录没有研究日期时退回 graded_at。
+     */
+    static List<String> latestResearchA(JdbcTemplate jdbc, Instant now) {
+        return jdbc.queryForList("SELECT g.coin_id FROM research_grade g JOIN (SELECT coin_id, MAX(id) mid FROM research_grade"
+                + " GROUP BY coin_id) l ON g.id = l.mid WHERE g.grade = 'A' AND COALESCE(g.researched_at, g.graded_at) >= ? ORDER BY g.id DESC",
+                String.class, now.minus(14, ChronoUnit.DAYS).toString());
+    }
+
     /** 研究层评为 A 且 14 天内仍有效的币（每个币取最新一次评级）。 */
     private List<String> currentAGrades(Map<String, MarketCoin> byId) {
-        String since = Instant.now(clock).minus(14, ChronoUnit.DAYS).toString();
-        List<String> ids = jdbc.queryForList("SELECT g.coin_id FROM research_grade g JOIN (SELECT coin_id, MAX(id) mid FROM research_grade"
-                + " GROUP BY coin_id) l ON g.id = l.mid WHERE g.grade = 'A' AND g.graded_at >= ? ORDER BY g.id DESC", String.class, since);
+        List<String> ids = latestResearchA(jdbc, Instant.now(clock));
         return ids.stream().map(id -> byId.containsKey(id) ? byId.get(id).name() + "（" + byId.get(id).symbol().toUpperCase(java.util.Locale.ROOT) + "）" : id).toList();
     }
 

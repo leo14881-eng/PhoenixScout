@@ -46,6 +46,7 @@ public class ResearchService {
 
     public static final String RULES_VERSION = "V2.6.5";
 
+
     /**
      * 评级规则变了（如 V2.6.5 收紧“合理的 5 倍情景”）时，用每个币最近一份研究原文按新规则重新评级一次，
      * 只在结果和原评级不同时新增一条记录（不推送）。用 kv 记下已按哪个规则版本重评过。
@@ -56,7 +57,7 @@ public class ResearchService {
         if (!done.isEmpty() && RULES_VERSION.equals(done.get(0))) return 0;
         int n = 0;
         java.util.Set<String> seen = new java.util.HashSet<>();
-        for (var row : jdbc.queryForList("SELECT coin_id, research_file, json FROM research_raw ORDER BY coin_id, researched_at DESC, research_file DESC")) {
+        for (var row : jdbc.queryForList("SELECT coin_id, research_file, researched_at, json FROM research_raw ORDER BY coin_id, researched_at DESC, research_file DESC")) {
             String coin = (String) row.get("coin_id");
             if (!seen.add(coin)) continue;   // 每个币只看最新一份
             try {
@@ -65,9 +66,10 @@ public class ResearchService {
                 ChecklistEvaluator.Result res = ChecklistEvaluator.evaluate(r, candidatePath(coin), mkt == null ? null : (Double) mkt.get("price"));
                 String prev = previousGrade(coin);
                 if (res.grade().equals(prev)) continue;
-                jdbc.update("INSERT INTO research_grade(coin_id, research_file, graded_at, grade, failed_items, detail) VALUES (?,?,?,?,?,?)",
-                        coin, row.get("research_file") + "（" + RULES_VERSION + " 重新评级）", Instant.now(clock).toString(), res.grade(),
-                        om.writeValueAsString(res.failed()), om.writeValueAsString(res));
+                // 重新评级不改变研究日期：沿用原研究的 researched_at，不能因重评把 14 天有效期重新计起
+                jdbc.update("INSERT INTO research_grade(coin_id, research_file, graded_at, researched_at, grade, failed_items, detail) VALUES (?,?,?,?,?,?,?)",
+                        coin, row.get("research_file") + "（" + RULES_VERSION + " 重新评级）", Instant.now(clock).toString(), row.get("researched_at"),
+                        res.grade(), om.writeValueAsString(res.failed()), om.writeValueAsString(res));
                 log.info("规则 {} 重新评级 {}：{} → {}", RULES_VERSION, coin, prev, res.grade());
                 n++;
             } catch (Exception e) {
@@ -104,15 +106,16 @@ public class ResearchService {
             JsonNode r = om.readTree(f.toFile());
             String coin = r.path("coin_id").asText("");
             if (coin.isBlank()) throw new IOException("缺少 coin_id");
+            String researchedAt = r.path("researched_at").asText(Instant.now(clock).toString());
             jdbc.update("INSERT OR REPLACE INTO research_raw(coin_id, research_file, researched_at, json) VALUES (?,?,?,?)",
-                    coin, f.getFileName().toString(), r.path("researched_at").asText(Instant.now(clock).toString()), om.writeValueAsString(r));
+                    coin, f.getFileName().toString(), researchedAt, om.writeValueAsString(r));
             Map<String, Object> mkt = market(coin);
             Double price = mkt == null ? null : (Double) mkt.get("price");
             String path = candidatePath(coin);
             ChecklistEvaluator.Result res = ChecklistEvaluator.evaluate(r, path, price);
             String prev = previousGrade(coin);
-            jdbc.update("INSERT INTO research_grade(coin_id, research_file, graded_at, grade, failed_items, detail) VALUES (?,?,?,?,?,?)",
-                    coin, f.getFileName().toString(), Instant.now(clock).toString(), res.grade(),
+            jdbc.update("INSERT INTO research_grade(coin_id, research_file, graded_at, researched_at, grade, failed_items, detail) VALUES (?,?,?,?,?,?,?)",
+                    coin, f.getFileName().toString(), Instant.now(clock).toString(), researchedAt, res.grade(),
                     om.writeValueAsString(res.failed()), om.writeValueAsString(res));
             saveEvidence(coin, res);
             // V2.6.5：研究 9 项通过只是 A 级的必要条件，不直接推送。下一次每日扫描还要过推荐门槛

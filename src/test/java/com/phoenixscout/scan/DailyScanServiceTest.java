@@ -203,6 +203,10 @@ class DailyScanServiceTest {
         assertEquals("ok", db.jdbc.queryForObject("SELECT status FROM scan_run WHERE scan_day = ?", String.class, DAY.toString()));
         assertEquals(0, db.jdbc.queryForObject("SELECT COUNT(*) FROM notification WHERE kind = 'rec'", Integer.class), "没有 A/B 级就不推送");
         assertTrue(svc.weeklyText(DAY).contains("本周没有币满足 A 级或 B 级条件"));
+        // 周日汇总：partial 不算“正常”，单独写“数据不完整”
+        db.jdbc.update("INSERT INTO scan_run(scan_day, started_at, status) VALUES (?, 't', 'partial')", DAY.minusDays(1).toString());
+        String wk = svc.weeklyText(DAY);
+        assertTrue(wk.contains("扫描 1 次正常，1 次数据不完整"), wk);
 
         // 同一天再跑：日线已是最新、行情和分类在缓存期内 → 不再请求第三方
         int before = cgCalls.get();
