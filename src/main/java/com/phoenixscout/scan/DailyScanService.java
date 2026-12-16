@@ -535,6 +535,8 @@ public class DailyScanService {
         Set<String> researchA = new HashSet<>(jdbc.queryForList("SELECT g.coin_id FROM research_grade g JOIN (SELECT coin_id, MAX(id) mid"
                 + " FROM research_grade GROUP BY coin_id) l ON g.id = l.mid WHERE g.grade = 'A' AND g.graded_at >= ?", String.class,
                 Instant.now(clock).minus(14, ChronoUnit.DAYS).toString()));
+        // 第十七条：最新研究评级为 C = 淘汰，不进入 A/B 推荐与选币台账（模拟台账里已有的持仓按“逻辑失效”卖出）
+        Set<String> researchC = latestResearchC(jdbc);
         Map<String, Valuation.PeerStats> peerCache = new HashMap<>();
         int exchangeFailed = 0;
         List<Rec> recs = new ArrayList<>();
@@ -609,11 +611,12 @@ public class DailyScanService {
             }
             boolean gradeA = researchA.contains(id) && "A".equals(quality.cap()) && !unlock.blocksA() && target.available()
                     && target.upside() > 0;
-            String grade = gradeA ? "A" : "B";
+            String grade = researchC.contains(id) ? "C" : gradeA ? "A" : "B";   // C 级 = 淘汰（第十七条）
             // 推荐门槛：按顺序取第一个不满足的原因；null = 可以进入推荐
             // 逐条检查全部门槛（不再只取第一个），用于判断“只差一个条件”；gate 仍是第一个不满足的原因
             List<String> fails = new ArrayList<>();
             boolean allClose = true;
+            if (researchC.contains(id)) { fails.add(RESEARCH_C_FAIL); allClose = false; }
             if (path.equals("A")) { fails.add("路径 A 已降级为观察，不进入推荐"); allClose = false; }
             if (quality.excluded()) { fails.add("质量分 " + quality.score() + "/5（已研究，≤1 分排除）"); allClose = false; }
             if (vol30 == null || vol30 < MIN_AVG_VOLUME) {
@@ -694,10 +697,8 @@ public class DailyScanService {
         List<com.phoenixscout.sim.SimLedger.Event> simEvents = List.of();
         com.phoenixscout.sim.SimLedger.Summary simSummary = null;
         if (sim != null) {
-            java.util.Set<String> invalid = new java.util.HashSet<>(jdbc.queryForList(
-                    "SELECT g.coin_id FROM research_grade g JOIN (SELECT coin_id, MAX(id) mid FROM research_grade GROUP BY coin_id) l"
-                            + " ON g.id = l.mid WHERE g.grade = 'C'", String.class));
-            simEvents = sim.run(day, hist, picks, invalid, benchB);
+            // 季度复核：今天数据有问题（status 将为 partial）且没有可买候选时，不消耗本季度复核
+            simEvents = sim.run(day, hist, picks, researchC, benchB, problems.isEmpty());
             simSummary = sim.summary(com.phoenixscout.sim.SimLedger.PORTFOLIO);
             try {
                 sim.exportCsv(reports.dir().getParent().resolve("sim").resolve("ledger.csv"));
@@ -875,6 +876,14 @@ public class DailyScanService {
         for (Rec r : a) rows.add(new Object[]{day.toString(), r.coinId(), r.name(), "A", ++i});
         for (Rec r : b) rows.add(new Object[]{day.toString(), r.coinId(), r.name(), "B", ++i});
         if (!rows.isEmpty()) jdbc.batchUpdate("INSERT INTO rec_daily(scan_day, coin_id, name, grade, rank) VALUES (?,?,?,?,?)", rows);
+    }
+
+    static final String RESEARCH_C_FAIL = "研究层最新评级 C（淘汰）：不进入推荐与台账";
+
+    /** 每个币取最新一次研究评级，返回评级为 C（淘汰）的币。 */
+    static Set<String> latestResearchC(JdbcTemplate jdbc) {
+        return new HashSet<>(jdbc.queryForList("SELECT g.coin_id FROM research_grade g JOIN (SELECT coin_id, MAX(id) mid FROM research_grade"
+                + " GROUP BY coin_id) l ON g.id = l.mid WHERE g.grade = 'C'", String.class));
     }
 
     /** 上一次推荐（A + B 观察）里今天不在名单上的币和原因。 */

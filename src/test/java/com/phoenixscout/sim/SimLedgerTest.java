@@ -112,6 +112,68 @@ class SimLedgerTest {
     }
 
     @Test
+    void fullAtQuarterStartMarksReviewSoMidQuarterSlotNotRefilled(@TempDir Path dir) {
+        var db = new TestDb(dir);
+        var sim = new SimLedger(db.jdbc);
+        Map<String, TreeMap<LocalDate, DailyPoint>> hist = new HashMap<>();
+        double[] flat = new double[200];
+        java.util.Arrays.fill(flat, 1.0);
+        for (String id : List.of("a", "b", "d")) hist.put(id, h(flat));
+        // Q1 建满 2 个
+        sim.run(D0, hist, List.of(pick("a", 1, 2.0, null, 0.65, 0.3), pick("b", 1, 2.0, null, 0.65, 0.2)), Set.of(), List.of());
+        assertEquals(2, sim.summary(SimLedger.PORTFOLIO).open());
+        // Q2 第一次扫描时仍满仓：视为已复核
+        LocalDate q2 = LocalDate.of(2026, 4, 1);
+        sim.run(q2, hist, List.of(), Set.of(), List.of());
+        assertNotNull(db.jdbc.queryForObject("SELECT v FROM kv WHERE k = 'sim:review:2026-Q2'", String.class), "季初满仓也写复核标记");
+        // 季中止损空出位置：不补
+        db.jdbc.update("UPDATE sim_trade SET status='closed', qty=0, pnl_usd=0, pnl_pct=0 WHERE book='portfolio' AND coin_id='a'");
+        var mid = sim.run(q2.plusDays(20), hist, List.of(pick("d", 1, 2.0, null, 0.65, 0.5)), Set.of(), List.of());
+        assertTrue(mid.stream().noneMatch(e -> e.book().equals(SimLedger.PORTFOLIO) && e.kind().equals("入场")), "季中空位不补");
+        assertEquals(1, sim.summary(SimLedger.PORTFOLIO).open());
+    }
+
+    @Test
+    void noCandidatesOnBadDataDoesNotConsumeQuarterlyReview(@TempDir Path dir) {
+        var db = new TestDb(dir);
+        var sim = new SimLedger(db.jdbc);
+        Map<String, TreeMap<LocalDate, DailyPoint>> hist = new HashMap<>();
+        double[] flat = new double[200];
+        java.util.Arrays.fill(flat, 1.0);
+        for (String id : List.of("a", "b", "d")) hist.put(id, h(flat));
+        sim.run(D0, hist, List.of(pick("a", 1, 2.0, null, 0.65, 0.3), pick("b", 1, 2.0, null, 0.65, 0.2)), Set.of(), List.of());
+        db.jdbc.update("UPDATE sim_trade SET status='closed', qty=0, pnl_usd=0, pnl_pct=0 WHERE book='portfolio' AND coin_id='a'");
+        LocalDate q2 = LocalDate.of(2026, 4, 1);
+        // 季度第一次扫描数据不完整（partial）且没有候选：不写标记
+        sim.run(q2, hist, List.of(), Set.of(), List.of(), false);
+        assertTrue(db.jdbc.queryForList("SELECT v FROM kv WHERE k = 'sim:review:2026-Q2'", String.class).isEmpty(), "数据异常无候选不消耗复核");
+        // 次日数据恢复：照常复核补仓
+        var next = sim.run(q2.plusDays(1), hist, List.of(pick("d", 1, 2.0, null, 0.65, 0.5)), Set.of(), List.of(), true);
+        assertTrue(next.stream().anyMatch(e -> e.kind().equals("入场") && e.coinId().equals("d")), "次日复核补仓");
+        // 数据正常但确实没有候选：照常写标记（本季度已复核）
+        db.jdbc.update("UPDATE sim_trade SET status='closed', qty=0, pnl_usd=0, pnl_pct=0 WHERE book='portfolio' AND coin_id='d'");
+        LocalDate q3 = LocalDate.of(2026, 7, 1);
+        sim.run(q3, hist, List.of(), Set.of(), List.of(), true);
+        assertNotNull(db.jdbc.queryForObject("SELECT v FROM kv WHERE k = 'sim:review:2026-Q3'", String.class));
+    }
+
+    @Test
+    void researchGradeCIsNotBoughtBackAfterLogicInvalidSell(@TempDir Path dir) {
+        var db = new TestDb(dir);
+        var sim = new SimLedger(db.jdbc);
+        Map<String, TreeMap<LocalDate, DailyPoint>> hist = Map.of("bad", h(1.0, 1.1, 1.2));
+        sim.run(D0, hist, List.of(pick("bad", 1, 3.0, null, 0.65, 0.3)), Set.of(), List.of());
+        // 研究层改评 C：即使仍出现在推荐里，也只卖出、不再买回
+        var ev = sim.run(D0.plusDays(1), hist, List.of(pick("bad", 1.1, 3.0, null, 0.65, 0.3)), Set.of("bad"), List.of());
+        assertTrue(ev.stream().anyMatch(e -> e.kind().equals("逻辑失效")));
+        assertTrue(ev.stream().noneMatch(e -> e.kind().equals("入场")));
+        assertEquals(0, sim.summary(SimLedger.TRACK).open(), "选币台账不再记 C 级");
+        assertEquals(0, sim.summary(SimLedger.PORTFOLIO).open());
+        var ev2 = sim.run(D0.plusDays(2), hist, List.of(pick("bad", 1.2, 3.0, null, 0.65, 0.3)), Set.of("bad"), List.of());
+        assertTrue(ev2.isEmpty(), "次日不再卖出-买回");
+    }
+
+    @Test
     void noTargetUsesTrailingAfterDoubling(@TempDir Path dir) {
         var db = new TestDb(dir);
         var sim = new SimLedger(db.jdbc);

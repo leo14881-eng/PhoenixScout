@@ -94,12 +94,21 @@ public class SimLedger {
      */
     public List<Event> run(LocalDate day, Map<String, ? extends NavigableMap<LocalDate, DailyPoint>> hist, List<Pick> picks,
                            Set<String> invalid, Collection<String> altIds) {
+        return run(day, hist, picks, invalid, altIds, true);
+    }
+
+    /**
+     * @param dataOk 今天的扫描数据是否完整（扫描 status=ok）。数据不完整且没有可买候选时，不消耗本季度的复核（不写季度标记），
+     *               下次扫描再复核。
+     */
+    public List<Event> run(LocalDate day, Map<String, ? extends NavigableMap<LocalDate, DailyPoint>> hist, List<Pick> picks,
+                           Set<String> invalid, Collection<String> altIds, boolean dataOk) {
         List<Event> ev = new ArrayList<>();
         for (Map<String, Object> t : jdbc.queryForList("SELECT * FROM sim_trade WHERE status='open' ORDER BY id")) {
             replay(t, day, hist.get((String) t.get("coin_id")), invalid, ev);
         }
         recordHorizons(day, hist, altIds);
-        enter(day, picks, ev);
+        enter(day, picks, invalid, dataOk, ev);
         for (String book : List.of(TRACK, PORTFOLIO)) {
             Summary s = summary(book);
             jdbc.update("INSERT OR REPLACE INTO sim_equity(day, book, equity, invested, open_cnt) VALUES (?,?,?,?,?)",
@@ -218,7 +227,9 @@ public class SimLedger {
         }
     }
 
-    private void enter(LocalDate day, List<Pick> picks, List<Event> ev) {
+    private void enter(LocalDate day, List<Pick> picks, Set<String> invalid, boolean dataOk, List<Event> ev) {
+        // 研究层评级 C（淘汰）的币不入场：避免当天按“逻辑失效”卖出后又买回（第十七条）
+        if (invalid != null && !invalid.isEmpty()) picks = picks.stream().filter(k -> !invalid.contains(k.coinId())).toList();
         // 选币台账：每个新进入推荐的币都记一笔（已有未平仓的不重复记）
         for (Pick k : picks) {
             if (hasOpen(TRACK, k.coinId())) continue;
@@ -230,10 +241,14 @@ public class SimLedger {
         eligible.sort(java.util.Comparator.comparing((Pick k) -> !"A".equals(k.grade()))
                 .thenComparing(k -> k.ev() == null ? Double.NEGATIVE_INFINITY : -k.ev()));
         int open = countOpen(PORTFOLIO);
-        if (open >= MAX_OPEN) return;
-        boolean everBought = countAll(PORTFOLIO) > 0;
         String qKey = quarterKey(day);
         boolean reviewDue = kv(qKey) == null;
+        if (open >= MAX_OPEN) {
+            // 季度第一次扫描时已满仓：视为本季度已复核、无需补仓，季中空出来的位置等下季度
+            if (reviewDue) setKv(qKey, day.toString());
+            return;
+        }
+        boolean everBought = countAll(PORTFOLIO) > 0;
         if (everBought && !reviewDue) return;          // 季度中途空出来的位置等季度复核再补
         boolean bought = false;
         for (Pick k : eligible) {
@@ -254,7 +269,8 @@ public class SimLedger {
             open++;
             bought = true;
         }
-        if (bought || everBought) setKv(qKey, day.toString());
+        // 数据不完整且没有可买候选：可能是数据源失败导致的“无候选”，不消耗本季度复核，下次扫描再复核
+        if (bought || (everBought && (dataOk || !eligible.isEmpty()))) setKv(qKey, day.toString());
     }
 
     /** 季度键：2026-Q4。每季度第一次扫描是季度复核日。 */
