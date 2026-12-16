@@ -1,0 +1,196 @@
+{
+  "coin_id": "tornado-cash",
+  "researched_at": "2026-12-16T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Tornado Cash（TORN），价格 $3.2832；FDV/价格换算总量 ≈10,028,762（约 10M）。合约地址本次未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：流通市值 $15.63M，FDV $32.93M，流通率 47.46%（≈4,759,813 / 10,028,762）；未来 12 个月供应变化无解锁计划数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q0 $1,014,400 / q1 $899,501 / q2 $502,957，最近季度 +12.8%；采用年化收入 $3.40M（近 12 月实际）。据搜索结果摘要：2026-12-06 以太坊基金会提示 BN254 密码学弱点、呼吁 Tornado Cash 用户撤资，之后流出约 $44M（28,900 ETH），仍有约 $422M 未撤——近期提款激增可能抬高短期手续费，之后使用量可能结构性下降",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://cryptobriefing.com/tornado-cash-28900-eth-outflows-bn254/",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://coincentral.com/tornado-cash-users-hold-422-million-despite-ethereum-foundations-call-to-withdraw/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $4.82M > 0（中继手续费归 TORN 质押者口径），但高于协议年化收入 $3.40M，口径不一致；不是回购",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $560,974（≈30 天 $16.83M，换算值），处于 50 万–100 万“流动性接近门槛”；exchanges 为空，主流交易所现货未见",
+      "spot_volume_30d_usd": 16829227,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": false,
+      "claim": "据搜索结果摘要（仅标题），分开记录：①【新】2026-12-06 以太坊基金会称 Tornado Cash 使用的 BN254 密码学存在弱点，呼吁用户“冷静”撤资（The Block、Decrypt），此后流出约 $44M / 28,900 ETH，未见资金被盗或修复方案的证据——核心协议密码学风险未解决；②2023 年治理被劫持，攻击者后交还控制权（损失与赔付证据未核实）；③联合创始人 Roman Storm 刑事重审推迟到 2027-04（未结案）",
+      "sources": [
+        {
+          "url": "https://theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://cryptobriefing.com/tornado-cash-28900-eth-outflows-bn254/",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/232401/tornado-cash-dao-passes-attackers-proposal-to-hand-back-control",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://decrypt.co/376577/roman-storms-tornado-cash-retrial-pushed-to-april-2027",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "候选文件：市值/价格换算流通 4,759,813 与流通率 47.46% × 总量一致；但持币人收入年化 $4.82M 高于协议年化收入 $3.40M，口径矛盾未解释；prelim 年化收入 $4.07M 与 pathBNotListed $3.40M 口径不同",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "候选文件：流通/总量 47.5% < 50%；未来 12 个月解锁数据缺失，无强证据抵消稀释",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分：第三方审计 ✓（DefiLlama 审计记录）；但审计不覆盖底层曲线 BN254 弱点",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "团队实名背景未核实（创始人涉诉，搜索结果不足以判断当前开发团队）",
+      "sources": [
+        {
+          "url": "https://decrypt.co/376577/roman-storms-tornado-cash-retrial-pushed-to-april-2027",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "未找到可核实的解锁计划（流通率 47.5%，余量去向未知）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 3.283189103907751,
+    "circulating_supply": 4759813,
+    "total_supply": 10028762,
+    "supply_by_month": null,
+    "annual_revenue_usd": 3395736,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.128,
+      "optimistic": 0.192
+    },
+    "peer_multiples": {
+      "p25": 2.56098588214545,
+      "median": 8.312726416283253,
+      "p75": 20.125642124608994
+    },
+    "peers": [
+      {
+        "name": "全部协议 77 个（候选文件 prelim 流通市值/年化收入分位数；同赛道样本不足 5 个）",
+        "multiple": 8.312726416283253,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，近 12 月实际 $3.40M）；服务器估值目标 $2.82，现价高 14%；BN254 事件后收入可持续性存疑（prelim 基准增速 0.5 未采用，按最近季度 +12.8%）"
+  },
+  "risks": [
+    "2026-12-06 以太坊基金会公开提示 BN254 密码学弱点并呼吁撤资，核心协议安全风险未解决，资金持续流出",
+    "现价已高于估值目标（-14%）",
+    "流通率 47.5% 且解锁数据缺失",
+    "无主流交易所现货，流动性接近门槛",
+    "联合创始人重审 2027-04 未结"
+  ],
+  "unverified": [
+    "合约地址",
+    "BN254 弱点是否可被实际利用、是否有升级/迁移方案",
+    "未来 12/36 个月解锁计划",
+    "团队背景",
+    "持币人收入高于协议收入的口径原因"
+  ],
+  "catalysts": [],
+  "summary_reason": "以太坊基金会 12-06 提示其密码学弱点并呼吁撤资，安全风险不可接受，建议 C 级淘汰"
+}

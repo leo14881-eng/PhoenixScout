@@ -1,0 +1,211 @@
+{
+  "coin_id": "yearn-finance",
+  "researched_at": "2026-12-16T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-12-07 研究：YFI 以太坊合约 0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e，最大供应 36,666；今日候选文件 pathBNotListed：yearn.finance（YFI）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 pathBNotListed（2026-12-16）：价格 $1,293.20，流通市值 $46.75M，FDV $47.78M，流通率 97.83%（换算流通 ≈36,147、总量 ≈36,949）；未来 12 个月供应上限按最大供应封顶",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件：季度收入 q0 $135,213 / q1 $134,075 / q2 $132,065，最近季度 +0.8%（勉强连增）；采用年化收入 $536,772（r30×12 $545,160、r90×4 $536,772、近 12 月 $591,420）；持币人收入年化 $443,536。收入规模极小",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $443,536 > 0（沿用研究：YIP-88 stYFI，收入分给质押者，fee_share）；据搜索结果摘要未见 2026 年已执行回购；分配执行细节未逐条核实",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $6,589,379（≈30 天 $197.7M，换算值），Binance、OKX、Bybit、Coinbase、Kraken 有现货；此前研究发现大量成交在 GroveX，真实现货占比未重新核实",
+      "spot_volume_30d_usd": 197681382,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题），分开记录：①2025-11-30 前后 yETH 被攻击约 $9M，2025-12-01 标题称追回 $2.4M，2025-12-08 标题称公布详情、部分追回并给出补救方案，赔付是否完成无证据；②更早财库脚本错误损失 $1.4M（历史）。本次搜索未见 2026 年新事故",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2025-12-08-yearn-finance-9-million-yeth-exploit-confirms-partial-recovery-outlines-remediation-381740",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/380993/yearn-recovers-2-4-million-stolen-assets-unchecked-arithmetic-bug",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/267483/yearn-finance-says-faulty-script-wiped-out-63-of-treasury",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 FDV/价格换算总量 ≈36,949，高于沿用研究的最大供应 36,666（差 0.8%）；pathBNotListed 价格 $1,293.20 与 prelim $1,303.18 取数时间不同；矛盾未消除",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "claim": "候选文件流通率 97.8%（≥50%）；按最大供应 36,666 封顶，未来 12 个月增长上限 ≈1.4%（36,666/36,147−1）",
+      "supply_growth_12m_pct": 1.44,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分：第三方审计 ✓（DefiLlama 审计记录）；但 2025-11 yETH 旧合约仍被攻击",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://blockworks.com/news/yearn-finance-exploit-old-smart-contracts",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "沿用研究：核心贡献者多为化名，实名团队未能核实（候选文件团队背景 ✗）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "流通率 97.8%，剩余约 500–800 枚（按最大供应或 FDV 口径不一）的释放计划未核实；无已知大额解锁",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-yearn-finance.json",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 1293.2026618255402,
+    "circulating_supply": 36147,
+    "total_supply": 36949,
+    "supply_by_month": {
+      "12": 36666,
+      "24": 36666,
+      "36": 36666
+    },
+    "annual_revenue_usd": 536772,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.0241,
+      "optimistic": 0.0482
+    },
+    "peer_multiples": {
+      "p25": 2.56098588214545,
+      "median": 8.312726416283253,
+      "p75": 20.125642124608994
+    },
+    "peers": [
+      {
+        "name": "全部协议 77 个（候选文件 prelim 流通市值/年化收入分位数；同赛道样本不足 5 个）",
+        "multiple": 8.312726416283253,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，min 口径 $536,772）；流通市值/年收入 ≈ 87 倍，服务器估值目标 $121.69，现价高约 10 倍；增速取候选文件 prelim"
+  },
+  "risks": [
+    "收入规模极小（年化约 $54 万），估值约 87 倍收入，现价远高于估值目标（-90.6%）",
+    "收入增速仅 +0.8%，接近停滞",
+    "2025-11 yETH 被攻击约 $9M，赔付完成情况未核实",
+    "币价 90 天 -37.4%"
+  ],
+  "unverified": [
+    "2026 年 stYFI 分配执行记录",
+    "yETH 事故赔付完成情况",
+    "实名团队",
+    "剩余供应释放计划及总量口径（36,666 vs 36,949）",
+    "真实现货成交占比"
+  ],
+  "catalysts": [],
+  "summary_reason": "几乎全流通、有持币人收入，但收入极小且停滞、估值远高于目标，B 级观察"
+}
