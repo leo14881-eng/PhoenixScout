@@ -77,11 +77,13 @@ ensure_key() {
         as_user ssh-keygen -q -t ed25519 -N '' -C "phoenixscout-relay-$(hostname)" -f "$RELAY_KEY" || { log "中转：生成密钥失败"; return 1; }
         log "中转：已生成上传密钥 $RELAY_KEY.pub"
     fi
+    # 只有真正发送成功才写已通知标记；配置缺失或发送失败时下次运行再试
     if [ ! -f "$NOTIFIED" ]; then
-        send_telegram "研究层不再经过电脑中转，需要你在 GitHub 加一把可写的部署密钥（只需一次）：
+        if send_telegram_checked "研究层不再经过电脑中转，需要你在 GitHub 加一把可写的部署密钥（只需一次）：
 PhoenixScout 仓库 → Settings → Deploy keys → Add deploy key，标题填 phoenixscout-relay，勾选 Allow write access，内容粘贴下面一行：
-$(cat "$RELAY_KEY.pub")"
-        date -u '+%Y-%m-%dT%H:%M:%SZ' > "$NOTIFIED"
+$(cat "$RELAY_KEY.pub")"; then
+            date -u '+%Y-%m-%dT%H:%M:%SZ' > "$NOTIFIED"
+        fi
     fi
 }
 

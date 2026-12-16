@@ -3,7 +3,7 @@
 #   1. 守护：配置到位、没有停用标记、服务却没在跑 → 拉起；健康接口报告卡住（扫描超过 4 小时）→ 重启并通知。
 #   2. 更新：GitHub main 有新提交时（main 只接收 Windows 和 Linux CI 都通过的提交，见 scripts/ship.sh）：
 #      只改文档 → 复制文件，不构建、不重启；否则构建（含全部测试），成功后等扫描不在运行时换 jar 重启；
-#      启动后 10 分钟内启动检查完成才算成功，否则回滚到上一版（2 小时后再试这个版本）。构建失败继续跑旧版，同一提交只提醒一次。
+#      启动后 10 分钟内启动检查完成才算成功，否则回滚到上一版（jar、scripts/、docs/、systemd 单元一起换回；2 小时后再试这个版本）。构建失败继续跑旧版，同一提交只提醒一次。
 # 从不改动：config/application-local.yml、data、logs；也不碰同机的 TrendPilot。
 set -uo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -99,7 +99,7 @@ update() {
 
     if service_ready && systemctl is-active --quiet $SERVICE && ! wait_quiet; then log "扫描一直在运行，$short 稍后再装"; return; fi
     systemctl stop $SERVICE
-    [ -f "$JAR" ] && cp -f "$JAR" "$PREV_JAR"
+    backup_deploy
     install -o "$RUN_USER" -g "$RUN_USER" -m 644 "$SRC_DIR/target/phoenixscout.jar" "$JAR"
     cp -r "$SRC_DIR/scripts/." "$APP_DIR/scripts/"
     cp -r "$SRC_DIR/docs" "$APP_DIR/" 2>/dev/null
@@ -122,7 +122,7 @@ update() {
     else
         log "$short 启动后启动检查没有完成，回滚"
         systemctl stop $SERVICE
-        [ -f "$PREV_JAR" ] && cp -f "$PREV_JAR" "$JAR"
+        restore_deploy
         echo "$latest" > "$START_FAILED_FILE"
         start_service || true
         send_telegram "⚠️ 服务器上 $short 启动后没有正常完成启动检查，已回滚到上一版，2 小时后再试"

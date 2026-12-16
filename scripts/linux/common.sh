@@ -48,16 +48,63 @@ build_src() {
 }
 
 # Telegram 通知：从本机配置读取机器人 token 和 chat id（不输出）。读不到就不发。只发消息，不收消息。
-send_telegram() {
-    [ -f "$CONFIG" ] || return 0
+# 真正发送成功返回 0；配置缺失（没有配置文件 / token / chat id）或 curl 失败返回 1。
+# 需要“确实发出去了”才继续的调用方（如 relay.sh 写已通知标记）用它。
+send_telegram_checked() {
+    [ -f "$CONFIG" ] || return 1
     local token chat text
     token=$(sed -n 's/^[[:space:]]*bot-token:[[:space:]]*["'\'']\{0,1\}\([^"'\''[:space:]#]*\).*/\1/p' "$CONFIG" | head -1)
     chat=$(sed -n 's/^[[:space:]]*chat-id:[[:space:]]*["'\'']\{0,1\}\([^"'\''[:space:]#]*\).*/\1/p' "$CONFIG" | head -1)
-    [ -n "$token" ] && [ -n "$chat" ] || return 0
+    [ -n "$token" ] && [ -n "$chat" ] || return 1
     text="【PhoenixScout】$1"
     curl -fsS -m 20 -o /dev/null "https://api.telegram.org/bot${token}/sendMessage" \
         --data-urlencode "chat_id=${chat}" --data-urlencode "text=${text}" 2>/dev/null \
-        || log "Telegram 发送失败"
+        || { log "Telegram 发送失败"; return 1; }
+}
+
+# 尽力发送：结果不影响调用方（总是返回 0，保持原有行为；install.sh 等用 set -e 的脚本也不会因此退出）
+send_telegram() {
+    send_telegram_checked "$1" || true
+}
+
+# auto-update.sh 部署前备份：jar、scripts/、docs/、systemd 单元；新版本启动检查没通过时整套换回
+PREV_DIR="$BIN/prev"
+UNITS="$SERVICE phoenixscout-update.service $TIMER"
+SYSTEMD_DIR=/etc/systemd/system
+
+backup_deploy() {
+    rm -rf "$PREV_DIR"
+    mkdir -p "$PREV_DIR/units"
+    [ -f "$JAR" ] && cp -f "$JAR" "$PREV_JAR"
+    [ -d "$APP_DIR/scripts" ] && cp -a "$APP_DIR/scripts" "$PREV_DIR/scripts"
+    [ -d "$APP_DIR/docs" ] && cp -a "$APP_DIR/docs" "$PREV_DIR/docs"
+    local u
+    for u in $UNITS; do
+        [ -f "$SYSTEMD_DIR/$u" ] && cp -a "$SYSTEMD_DIR/$u" "$PREV_DIR/units/"
+    done
+    return 0
+}
+
+# 目录整体换回：先复制到临时目录再改名替换（新 inode），正在运行的本脚本仍读旧文件，不会读到一半被改的内容
+restore_dir() {
+    local name=$1
+    [ -d "$PREV_DIR/$name" ] || return 0
+    rm -rf "$APP_DIR/$name.rollback"
+    cp -a "$PREV_DIR/$name" "$APP_DIR/$name.rollback" || return 1
+    rm -rf "$APP_DIR/$name"
+    mv "$APP_DIR/$name.rollback" "$APP_DIR/$name"
+}
+
+restore_deploy() {
+    [ -f "$PREV_JAR" ] && cp -f "$PREV_JAR" "$JAR"
+    restore_dir scripts || log "回滚 scripts/ 失败"
+    restore_dir docs || log "回滚 docs/ 失败"
+    local u restored=0
+    for u in $UNITS; do
+        if [ -f "$PREV_DIR/units/$u" ]; then cp -f "$PREV_DIR/units/$u" "$SYSTEMD_DIR/$u" && restored=1; fi
+    done
+    [ "$restored" -eq 1 ] && systemctl daemon-reload
+    return 0
 }
 
 health_json() {
