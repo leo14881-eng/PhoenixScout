@@ -195,3 +195,8 @@ research-2026-12-15-strike-2.json
 research-2026-12-16-arbitrum.json
 research-2026-12-16-tornado-cash.json
 research-2026-12-16-yearn-finance.json
+research-2026-12-18-aero.json
+research-2026-12-18-overtime.json
+research-2026-12-18-pyth-network.json
+research-2026-12-18-venice-token.json
+research-2026-12-18-yield-basis.json
