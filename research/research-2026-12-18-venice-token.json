@@ -1,0 +1,217 @@
+{
+  "coin_id": "venice-token",
+  "researched_at": "2026-12-18T10:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "VVV：Base 链合约 0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf（沿用 2026-12-03 研究）；无最大供应（持续增发）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-venice-token.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 2026-12-18：价格 $26.08，流通市值 $1311.62M，FDV $2150.69M，流通率 61.0%（推算流通约 50.28M、总量约 82.45M）；未流通部分释放安排无官方说明，候选文件 unlock 标“解锁数据缺失/冲突”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-10-venice-token.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $0.59M → $1.80M → $3.61M，最近季度 +100.6%；年化口径 30d×12 $17.81M、90d×4 $14.37M、近 12 个月实际 $6.27M，采用 $6.27M；标“近期收入异常偏高”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件持币人收入年化 $18.05M（>0）；据搜索结果摘要已执行月度销毁（Bankless“seventh straight record vvv burn at 535k”、Coinranking“burns record 458000 vvv”）；质押收益来自增发，不计",
+      "mechanism": "burn",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/venice-notches-seventh-straight-record-vvv-burn-at-535k",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://coinranking.com/news/venice-burns-record-458000-vvv-monthly-burns-nearly-triple",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $48,865,687，交易所：Coinbase、Bybit、OKX、Kraken；CoinGecko 口径，现货占比未单独核实",
+      "spot_volume_30d_usd": 1465970599,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要未见合约被盗标题；上线时 pump-and-dump 质疑沿用此前研究（未核实）；仅凭标题不能确认",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-10-venice-token.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://news.bitcoin.com/erik-voorheess-venice-token-faces-pump-and-dump-allegations/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "矛盾仍在：持币人收入年化 $18.05M 高于协议收入（12 个月实际 $6.27M）；增发速率说法不一（3M/年、2M/年，Bankless 新标题称到 3 月降至 1M/年）；未流通约 32.2M 无官方说明",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/venice-ai-cuts-vvv-emissions-to-3m-tokens-per-year-80-below-launch-rate",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://cryptobriefing.com/venice-cuts-vvv-emissions-2-million/",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/venice-to-halve-vvv-emissions-to-1m-a-year-by-march.md",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "流通率 61.0%（≥50%）；据搜索结果摘要增发约 1—3M/年（约流通 2%—6%），但未流通份额释放安排未核实，12 个月增长无法确定",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/venice-to-halve-vvv-emissions-to-1m-a-year-by-march.md",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓（DefiLlama 审计记录）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要创始人 Erik Voorhees（ShapeShift 创始人）；投资方未核实；候选文件质量分“团队背景”✗",
+      "sources": [
+        {
+          "url": "https://news.bitcoin.com/erik-voorheess-venice-token-faces-pump-and-dump-allegations/",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "“无锁仓、增发给质押者”说法与总量-流通差矛盾；官方解锁表未核实",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": true,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-10-venice-token.json",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 26.08471301454011,
+    "circulating_supply": 50283181,
+    "total_supply": 82450278,
+    "supply_by_month": null,
+    "annual_revenue_usd": 6273624.43,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.71,
+      "median": 8.27,
+      "p75": 26.57
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 76 个协议的流通市值/年化收入分位数（服务器计算）",
+        "multiple": 8.27,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，候选文件 pathBNotListed.revenueAnnual / revenueBasis.used）；流通/总量由市值、FDV 除以价格推算"
+  },
+  "risks": [
+    "流通市值约为年化协议收入 209 倍（12 个月实际口径），现价远高于候选估值目标",
+    "近期收入异常偏高（30d×12 约为 12 个月实际 2.8 倍）",
+    "未流通份额去向不明、持续增发",
+    "持币人收入高于协议收入的口径矛盾"
+  ],
+  "unverified": [
+    "未流通份额释放安排",
+    "销毁累计数量链上核实",
+    "实际年增发速率（1M/2M/3M 说法不一）",
+    "团队其余成员与融资",
+    "安全事故（仅凭标题）"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：Venice 计划到 3 月把 VVV 增发减半至每年 1M（Bankless 标题）",
+      "url": "https://www.bankless.com/read/news/venice-to-halve-vvv-emissions-to-1m-a-year-by-march.md",
+      "date": "2026-12-18"
+    }
+  ],
+  "summary_reason": "收入连增、销毁持续、增发下调，但估值约 200 倍收入、供应数据矛盾，维持观察"
+}

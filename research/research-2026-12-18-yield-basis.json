@@ -1,0 +1,208 @@
+{
+  "coin_id": "yield-basis",
+  "researched_at": "2026-12-18T10:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "YB（Yield Basis，Curve 创始人 Michael Egorov 新项目）；按 FDV/价格推算总量约 771.2M；合约地址、最大供应未取得（null），沿用 2026-12-11 研究仍未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-11-yield-basis.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 2026-12-18：价格 $0.0592，流通市值 $19.10M，FDV $45.66M，流通率 41.8%（推算流通约 322.68M、总量约 771.16M）；较 12-11 推算的 314.4M 增加约 2.6%（一周）；据搜索结果摘要（DefiLlama 解锁页标题）每周解锁约 $74K、约占流通 0.47%，按此线性外推一年约 24%，但未看到正式解锁表，不作为核实数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://defillama.com/unlocks/yield-basis",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-11-yield-basis.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $0.11M → $0.13M → $0.56M，最近季度 +336.6%；年化口径 30d×12 $4.52M、90d×4 $2.26M、近 12 个月实际 $2.98M，采用 $2.26M——规模很小",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件持币人收入年化 $3.90M > 0（质量分“价值捕获”✓）；veYB 手续费分配比例、是否全部来自手续费未能从搜索结果摘要确认；协议收入≠持币人利润",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://docs.yieldbasis.com/user/tokenomics",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $6,217,442，交易所：Binance、OKX、Bybit、Kraken、Coinbase；CoinGecko 口径，现货占比未单独核实",
+      "spot_volume_30d_usd": 186523264,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（标题）：搜索“YieldBasis exploit/hack/incident 2026”只见 YieldBlox（Stellar，2026-02，非本项目）、Yield Protocol（非本项目）等事故，未见 Yield Basis 被盗标题；Blockworks Research “YieldBasis Stress Test” 内容未核实；仅凭标题不能确认",
+      "sources": [
+        {
+          "url": "https://halborn.com/blog/post/explained-the-yieldblox-hack-february-2026",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://blockworks-research.beehiiv.com/p/yieldbasis-stress-test",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "持币人收入年化 $3.90M 高于保守协议收入 $2.26M，口径待核对；三种年化口径差距约 2 倍；同赛道 Leveraged Farming 仅 1 个可比",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "流通率 41.8% < 50%，流通量周增约 1%—2%，持续稀释；无抵消稀释的强证据",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-11-yield-basis.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://defillama.com/unlocks/yield-basis",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓；沿用 2026-12-04 研究：官方文档列 MixBytes、Quantstamp、Electisec 审计",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-04-yield-basis.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用 2026-12-04 研究：Curve 创始人 Michael Egorov（实名）创立，2025-02 融资 $5M；候选文件质量分“团队背景”✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-04-yield-basis.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "仅有 DefiLlama 解锁页搜索结果标题（每周约 0.47% 流通），无正式解锁表、下次大额解锁日期/数量；不写比例",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://defillama.com/unlocks/yield-basis",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://tokenomist.ai/yield-basis/unlock-events",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.05920302313210898,
+    "circulating_supply": 322681613,
+    "total_supply": 771160113,
+    "supply_by_month": null,
+    "annual_revenue_usd": 2256408.0,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.71,
+      "median": 8.27,
+      "p75": 26.57
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 76 个协议的流通市值/年化收入分位数（服务器计算）",
+        "multiple": 8.27,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，候选文件 pathBNotListed.revenueAnnual / revenueBasis.used）；流通/总量由市值、FDV 除以价格推算"
+  },
+  "risks": [
+    "收入规模极小（保守年化约 $2.3M），现价高于候选估值目标约 59%",
+    "流通率约 42%，每周持续解锁/排放（标题口径约 0.47% 流通/周）",
+    "最近季度 +337% 基数低，持续性未验证",
+    "杠杆 LP 机制较新，极端行情未经长期检验"
+  ],
+  "unverified": [
+    "合约地址、最大供应",
+    "veYB 手续费分配比例",
+    "正式解锁表（12/36 个月比例、下次大额解锁）",
+    "安全事故（仅凭标题）",
+    "持币人收入高于协议收入的口径原因",
+    "30 天成交额现货占比"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增、持币人收入为正、审计与团队可核实，但收入规模小、现价高于估值目标、流通不足 50% 且持续稀释，观察"
+}

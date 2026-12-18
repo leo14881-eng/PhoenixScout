@@ -1,0 +1,208 @@
+{
+  "coin_id": "aero",
+  "researched_at": "2026-12-18T10:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "据搜索结果摘要（沿用 2026-12-10 研究）：Aero 由 Aerodrome 与 Velodrome 合并，2026-10-21 上线、部署多条 EVM 链；新 AERO 合约地址与最大供应未核实（null）",
+      "sources": [
+        {
+          "url": "https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-10-aero.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 2026-12-18：价格 $0.353，流通市值 $281.40M，FDV $758.59M，流通率 37.1%（推算流通约 797.27M、总量约 2149.27M）；候选文件 unlock 标“解锁数据缺失”，DefiLlama 有 Aero 解锁页（仅见搜索标题），12 个月供应变化未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://defillama.com/unlocks/aero",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $17.11M → $23.29M → $24.33M，最近季度 +4.5%；年化口径 30d×12 $95.47M、90d×4 $96.12M、近 12 个月实际 $85.22M，采用 $85.22M（含合并前 Aerodrome/Velodrome 历史）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件持币人收入年化 $98.11M（>0，手续费分给锁仓者）；合并后以预测式分配取代 ve(3,3) 投票（KuCoin 标题，沿用此前研究），新模型分成细节未逐项核实",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/aero-launches-after-merger-replaces-ve-3-3-model-with-predictive-allocation",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $25,988,142，交易所：Coinbase、Binance、Bybit、OKX、Kraken；CoinGecko 口径，现货占比未单独核实",
+      "spot_volume_30d_usd": 779644272,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故分开记录（据搜索结果摘要）：① 2025-11-22 Aerodrome/Velodrome 前端/DNS 被劫持（The Block、Halborn 标题），损失与赔付未核实；② 2023 年 Velodrome/Aerodrome 网站两次被攻击（The Block 旧标题）；本次未见 2026-12 新事故或合约被盗标题",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2025-11-22-top-dexs-aerodrome-velodrome-hit-with-front-end-compromise-urge-users-to-avoid-main-domains-380037",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.halborn.com/blog/post/explained-the-aerodrome-finance-hack-november-2025",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/265776/velodrome-aerodrome-websites-compromised-for-second-time-in-days",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "持币人收入年化 $98.11M 高于协议收入 $85.22M（可能含投票激励，未核实）；90 天价格缺失（新代币不足 90 天）；合并前后口径是否一致未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "流通率 37.1% < 50%；仍有排放，12 个月供应增长未核实，没有需求增长抵消稀释的强证据",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://defillama.com/unlocks/aero",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "沿用 2026-12-10 研究：开发方 Dromos Labs，CEO Alexander Cutler（搜索标题），DL News 标题提到创始人化名，无 VC；候选文件质量分“团队背景”✗",
+      "sources": [
+        {
+          "url": "https://dlnews.com/articles/defi/aerodrome-founder-talks-aero-uniswap-feud-pseudonymity/",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "流通率约 37%，其余约 63% 释放/排放安排只见 DefiLlama 解锁页、Blockworks 排放页搜索标题，未取得数字",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://defillama.com/unlocks/aero",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://blockworks.com/analytics/aerodrome/aerodrome-aero-token/weekly-aero-emissions-2",
+          "date": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.3529528268705652,
+    "circulating_supply": 797273821,
+    "total_supply": 2149273739,
+    "supply_by_month": null,
+    "annual_revenue_usd": 85220445.0,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.71,
+      "median": 8.27,
+      "p75": 26.57
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 76 个协议的流通市值/年化收入分位数（服务器计算）",
+        "multiple": 8.27,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-18.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，候选文件 pathBNotListed.revenueAnnual / revenueBasis.used）；流通/总量由市值、FDV 除以价格推算"
+  },
+  "risks": [
+    "流通率仅约 37%，其余供应释放不明",
+    "现价高于候选估值目标（同赛道 Dexs 中位数 3.3 倍）约 63%",
+    "合并后代币模型刚改，分成可持续性未验证",
+    "前端/DNS 劫持历史",
+    "团队化名"
+  ],
+  "unverified": [
+    "新 AERO 合约地址与最大供应",
+    "12/36 个月排放与解锁表",
+    "合并后分成细节",
+    "前端劫持损失与赔付",
+    "团队实名背景"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入规模大（年化约 $85M）、手续费分成，但流通率 37%、解锁不明、估值高于同赛道目标，维持 B"
+}
