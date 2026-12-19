@@ -1,0 +1,223 @@
+{
+  "coin_id": "syrup",
+  "researched_at": "2026-12-19T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-11-18 研究：SYRUP（Maple Finance）Ethereum 合约 0x643c4e15d7d62ad0abec4a9bd4b001aa3ef52d66；今日候选文件 coinId syrup、名称 Maple Finance（SYRUP）一致，候选文件没有合约字段",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-syrup.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 pathBNotListed：价格 $0.06662、流通市值 $78,726,942、FDV $85,512,139、流通率 92.07%（推得流通约 1,181,755,057、总量约 1,283,606,351）；未来 12 个月流通量 supply12m 1,267,657,348（解锁 8.6%）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama，Maple Finance 合并）：季度收入 q2 $3,191,999 → q1 $3,523,989 → q0 $4,189,948（最近季度 +18.9%，前一季度 +10.4%，收入连增成立）；年化 近30天×12 $17,172,072、近90天×4 $16,759,792、近12个月实际 $14,493,307，采用 $14,493,307。据搜索结果摘要（仅标题）：“Maple Finance TVL Surpasses $2.2B”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/maple-finance-tvl-surpasses-2-2b-amid-14-syrup-rally",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件：DefiLlama 持币人收入年化 $1,741,062（质量分价值捕获 ✓，DefiLlama 建模口径）。据搜索结果摘要（仅标题）：“Maple reveals $2M SYRUP token buyback”“Maple Finance Ends Staking, Launches Token Buybacks”；此前研究记录 2026 年官方披露仅执行约 2.5M SYRUP 回购。本次仍未取得 2026-11/12 已执行回购数量",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://thedefiant.io/news/tokens/maple-reveals-2m-syrup-token-buyback",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/maple-finance-ends-staking-launches-token-buybacks-to-drive-rwa-backed-credit-model",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-11-syrup.json",
+          "date": "2026-12-19"
+        }
+      ],
+      "mechanism": "buyback"
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $6,126,407（×30 ≈ $183,792,203，换算值）；主流交易所现货 Binance、Coinbase、Kraken、Upbit（候选文件质量分）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        }
+      ],
+      "spot_volume_30d_usd": 183792203
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：本次未见 2026 年 Maple 合约被盗报道；官方文档“syrupUSDC and syrupUSDT defaults and impairments”页面存在（未打开，是否有 2026 新违约未核实）。历史事故：2022-12 Orthogonal Trading 信用违约约 $36M（沿用此前研究，赔付比例未核实）",
+      "sources": [
+        {
+          "url": "https://docs.maple.finance/legal/syrupusdc-and-syrupusdt-defaults-and-impairments",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-11-syrup.json",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "沿用此前研究的矛盾仍未消除：DefiLlama 持币人收入按收入比例建模，与官方披露已执行回购量（约 2.5M SYRUP）不符；prelim 年化收入 $16.8M 与采用的 $14.5M 为口径差异",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-syrup.json",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "claim": "候选文件流通率 92.07% ≥ 50%；服务器 unlock12mPct 8.6%（来自此前研究：剩余未流通部分即使 12 个月内全部释放，上限 8.6%）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-syrup.json",
+          "date": "2026-12-19"
+        }
+      ],
+      "supply_growth_12m_pct": 8.6
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓；沿用此前研究：DefiLlama 记录 Cantina 审计 2 份",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-11-syrup.json",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "候选文件质量分团队背景 ✓；沿用此前研究：联合创始人 Joe Flanagan 实名，Framework、Polychain 等投资；此前搜索结果标题显示联合创始人兼 COO 因战略分歧离职",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-07-syrup.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://cointelegraph.com/news/maple-finance-strategy-rift-co-founder-coo-exit",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "claim": "沿用此前研究（服务器已采用）：种子/团队/公售 2024-09 全部释放，金库排放 2026-09 结束；剩余约 100.6M 释放时间未公布，按全部释放作上限 8.6%；无已知大额解锁日期",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-syrup.json",
+          "date": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-04-syrup.json",
+          "date": "2026-12-19"
+        }
+      ],
+      "unlock_12m_pct": 8.6,
+      "unlock_36m_pct": 8.6,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.06661866308140985,
+    "circulating_supply": 1181755057,
+    "total_supply": 1283606351,
+    "supply_by_month": {
+      "12": 1267657348,
+      "24": 1267657348,
+      "36": 1267657348
+    },
+    "annual_revenue_usd": 14493307.01,
+    "revenue_growth": {
+      "optimistic": 0.7230257595450087,
+      "conservative": 0.0,
+      "base": 0.36151287977250435
+    },
+    "peer_multiples": {
+      "p25": 3.4318714840375915,
+      "median": 7.317404148173356,
+      "p75": 15.264830782961047
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：同赛道 Lending 10 个的流通市值/年化收入分位数（未列出项目名）",
+        "multiple": 7.317404148173356,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-19.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际）；增速、倍数取候选文件 prelim；36 个月供应按 supply12m 不变；协议收入不是持币人利润；情景推算不是预测或承诺"
+  },
+  "risks": [
+    "估值空间不足：目标只高于现价 26%（候选文件 gate，已列入淘汰）",
+    "币价 90 天 -70%、30 天 -30%，下跌原因未核实",
+    "实际回购规模远小于 DefiLlama 持币人收入模型值",
+    "机构信用风险（2022 年 Orthogonal 违约约 $36M）",
+    "联合创始人兼 COO 离职"
+  ],
+  "unverified": [
+    "2026 年已执行回购累计数量",
+    "syrupUSDC/USDT 是否有 2026 年新违约或减值",
+    "剩余约 100.6M 的释放时间",
+    "合约地址（沿用 2026-11-18 研究）"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增成立（最近季度 +18.9%）、质量分 5/5，但估值目标只高 26%、回购执行量与模型矛盾未解，B 级观察"
+}
