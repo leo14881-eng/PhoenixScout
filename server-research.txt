@@ -200,3 +200,8 @@ research-2026-12-18-overtime.json
 research-2026-12-18-pyth-network.json
 research-2026-12-18-venice-token.json
 research-2026-12-18-yield-basis.json
+research-2026-12-19-ether-fi.json
+research-2026-12-19-football-fun.json
+research-2026-12-19-initia.json
+research-2026-12-19-sanctum-2.json
+research-2026-12-19-syrup.json
