@@ -1,0 +1,194 @@
+{
+  "coin_id": "save",
+  "researched_at": "2026-12-20T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId save、协议名 Save（DefiLlama Lending 组）；据搜索结果摘要（Phantom 代币页链接）Solana 合约疑为 SAVEaeeqeXNKYb4Lyx28DkUms5gyZ76vGa6fCfdzWfK，且 Save 前身为 Solend（SLND），但未打开页面核实，总量未知",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://phantom.com/tokens/solana/SAVEaeeqeXNKYb4Lyx28DkUms5gyZ76vGa6fCfdzWfK",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://dappradar.com/dapp/save-formerly-solend?cur=EUR",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件只有价格 $0.135057、市值 $6,752,850（推得流通约 50,000,000），无 FDV、总量、最大供应；据搜索结果摘要（CMC 社区帖标题）曾“销毁 50% 代币供应”，具体数量与时间未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://coinmarketcap.com/community/post/359144329",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $30,146 → q1 $35,785 → q0 $101,175（最近季度 +182.7%）；prelim 年化收入 $405,810，规模很小",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "mechanism": "other",
+      "claim": "据搜索结果摘要仅见“销毁 50% 代币供应”的一次性供应销毁标题，未见以协议收入执行的回购或手续费分红证据；持币人收入未知",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://coinmarketcap.com/community/post/359144329",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": null,
+      "claim": "候选文件无成交额字段；市值仅 $6,752,850，主流交易所现货未核实",
+      "spot_volume_30d_usd": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故 1：2022-11-02 前身 Solend 遭 USDH 预言机操纵攻击，坏账约 $1.26M（据搜索结果摘要，The Block/TokenInsight 标题），赔付情况未核实；事故 2：2022-11 单笔水下贷款形成约 $6M 坏账（据搜索结果摘要，The Block 标题），处理结果未核实；2025—2026 年未在搜索结果中见到新事件",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.theblock.co/post/182055/solend-exploited-attack",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://tokeninsight.com/en/news/solend-detects-an-oracle-attack-resulting-in-about-1.26m-in-bad-debt",
+          "date": "2026-12-20"
+        },
+        {
+          "url": "https://www.theblock.co/post/185259/solend-accrues-6-million-in-bad-debt-from-a-single-underwater-loan",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 90 天价格缺失、无 FDV/成交额字段；prelim 年化 $405,810 约为最近季度 ×4，与此前两个季度（约 $3 万/季）差距大，收入跳升原因未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "无总量/流通率/释放计划数据，无法判断",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "未找到可核实的审计报告（搜索结果未出现 Save/Solend 审计条目）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要，RootData 有 Save/Solend 项目页，但团队实名信息未从摘要中取得",
+      "sources": [
+        {
+          "url": "https://www.rootdata.com/projects/detail/Save?k=MTI4OQ%3D%3D",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "没有可核实的官方解锁时间表",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-20.json",
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.135057,
+    "circulating_supply": 50000000,
+    "total_supply": null,
+    "supply_by_month": {},
+    "annual_revenue_usd": 405810.40934065933,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 3.5416535027887748,
+      "median": 7.445490608403503,
+      "p75": 14.727474373189608
+    },
+    "peers": [],
+    "metric": "协议年化收入（候选文件 prelim，DefiLlama）；倍数为 prelim.peerMultiples（Lending 组 10 个“流通市值/年化收入”分位数）；流通量=市值/价格推算；总量缺失"
+  },
+  "risks": [
+    "市值约 $675 万、年收入约 $40 万，微型项目",
+    "收入跳升仅一个季度，可持续性未知",
+    "前身 Solend 2022 年两次坏账事件（$1.26M、约 $6M）",
+    "总量、解锁、成交额全部缺失",
+    "当前倍数 16.6 倍高于 Lending 组 p75（14.7）"
+  ],
+  "unverified": [
+    "合约地址与总量",
+    "50% 供应销毁的数量和时间",
+    "已执行回购",
+    "成交额与主流交易所现货",
+    "2022 坏账赔付/处理结果",
+    "审计",
+    "团队实名",
+    "解锁计划",
+    "90 天价格"
+  ],
+  "catalysts": [],
+  "summary_reason": "最近季度收入 +183% 但绝对规模仅约 $10 万/季，供应、流动性、审计均无法核实，估值已高于同赛道 p75，暂列 C/B 观察"
+}
