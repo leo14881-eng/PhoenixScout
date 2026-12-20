@@ -205,3 +205,5 @@ research-2026-12-19-football-fun.json
 research-2026-12-19-initia.json
 research-2026-12-19-sanctum-2.json
 research-2026-12-19-syrup.json
+research-2026-12-20-save.json
+research-2026-12-20-trust-wallet-token.json
