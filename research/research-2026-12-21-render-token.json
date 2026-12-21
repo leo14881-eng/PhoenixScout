@@ -1,0 +1,236 @@
+{
+  "coin_id": "render-token",
+  "researched_at": "2026-12-21T10:30:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId render-token、名称 Render（RENDER），DePIN GPU 渲染网络代币；据搜索结果摘要（仅标题）已从 Ethereum/Polygon 上的 RNDR 迁移为 Solana 上的 RENDER（官方 know.rendernetwork.com 迁移 FAQ、Kraken 迁移支持公告）。Solana 合约地址与最大供应候选文件没有，未核实（null）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://know.rendernetwork.com/the-solana-shift-what-you-need-to-know/render-network-upgrade-portal-faq",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://support.kraken.com/ko/articles/kraken-to-support-rndr-migration-to-render",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $1.0557、流通市值 $581,055,136、FDV $586,973,943、流通率 98.99%（推得流通约 550,377,840、总量约 555,984,159）。RENDER 采用 Burn-Mint Equilibrium（销毁/增发）模型，未来 12 个月净供应变化取决于排放计划与销毁量，候选文件标“解锁数据缺失”，搜索结果只有 RNP-001、BME 说明页、Blockworks 代币透明度页的标题，未打开，未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://know.rendernetwork.com/basics/burn-mint-equilibrium",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rendernetwork/RNPs/main/RNP-001.md",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://blockworks.com/token-transparency/filing/render",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $430,822 → q1 $484,078 → q0 $1,687,877（最近季度 +248.7%，前一季度 +12.4%，收入连增）；年化收入 近30天×12 $7,244,328、近90天×4 $6,715,016、近12个月实际 $3,042,745，采用 $3,042,745，spike=true（近期收入异常偏高，可能不可持续）。据搜索结果摘要（仅标题）：RenderCon 2026 报道称网络有约 60,000 个 GPU、AI 子网（未核实）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://blockeden.xyz/ko/blog/2026/04/30/rendercon-2026-render-network-dispersed-ai-subnet-blackwell-b200-depin-gpu/",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "burn",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $6,977,851（>0，已发生，链上 BME 销毁口径），质量分价值捕获 ✓。机制：用户付费渲染时销毁 RENDER，节点按排放新增 RENDER（Burn-Mint Equilibrium，据官方 BME 说明页标题）。注意：销毁同时伴随排放增发，净通缩/净稀释未核实，销毁不等于持币人利润",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://know.rendernetwork.com/basics/burn-mint-equilibrium",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://www.gate.com/learn/articles/render-tokenomics-supply-incentives-value-capture",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 833304637,
+      "claim": "候选文件：30 天日均成交额 $27,776,821（×30 ≈ $833,304,637，换算值）；主流交易所现货 Binance、Coinbase、Bybit、OKX、Kraken；订单簿深度未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故 1（据搜索结果摘要，仅标题）：Render Network 官方 Medium 标题“announces deprecation of legacy Polygon implementation after unauthorized access”，blockchain.news 标题“…Following Security Concerns”——旧 Polygon 实现发生未授权访问后被弃用；发生时间、损失金额、是否赔付均未从标题核实。本次搜索未见 Solana 版 RENDER 主合约被攻击的标题",
+      "sources": [
+        {
+          "url": "https://rendernetwork.medium.com/render-network-announces-deprecation-of-legacy-polygon-implementation-after-unauthorized-access-to-b23b78c1f3ae",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://blockchain.news/news/render-network-deprecates-legacy-polygon-implementation",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件内部口径差异大：pathBNotListed 采用年化收入 $3.04M（近12个月实际），prelim 用 $6.77M，持币人收入年化 $6.98M 高于采用的协议收入（可能是 BME 销毁按总付费计、协议收入按费率计，口径差异未核实）；市场数据只有候选文件一个来源",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "流通/总量 98.99% ≥ 50% 满足；但 BME 排放使总量并非固定，未来 12 个月排放量与销毁量没有取得数据（候选 unlock12mPct=null），无法判断 ≤ 25%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rendernetwork/RNPs/main/RNP-001.md",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分审计“未知”（DefiLlama 无审计记录）；搜索结果未见 Solana 版 RENDER 合约审计报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "候选文件质量分团队背景 ✗；搜索结果只有 Render Foundation FAQ、基金会月报标题，未显示团队实名或投资机构，本次未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://renderfoundation.com/faq",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://rendernetwork.medium.com/render-network-foundation-monthly-report-24e14ea50e13",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "claim": "候选文件标“解锁数据缺失”（流通率 98.99%，锁仓份额很少）；新增供应主要来自 BME 排放（RNP-001），排放计划只出现在搜索结果标题（RNP-001、“RENDER BME Emissions Are Live”、“RNDR Distributions and Unlocks”），未打开，数量与日期未取得",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rendernetwork/RNPs/main/RNP-001.md",
+          "date": "2026-12-21"
+        },
+        {
+          "url": "https://medium.com/render-token/rndr-distributions-and-unlocks-4581f285cd3e",
+          "date": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 1.0557386096975556,
+    "circulating_supply": 550377840,
+    "total_supply": 555984159,
+    "supply_by_month": {
+      "12": 555984159,
+      "24": 555984159,
+      "36": 555984159
+    },
+    "annual_revenue_usd": 3042745.0,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 2.811090721681874,
+      "median": 6.079075662830379,
+      "p75": 21.74328205000895
+    },
+    "peers": [
+      {
+        "name": "全部协议 74 个（服务器 prelim 分位数，未列出具体项目名）",
+        "multiple": 6.079075662830379,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-21.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，近12个月实际 $3.04M）；持币人收入（BME 销毁口径）另列 $6.98M；增速按候选文件 prelim；未来供应按候选 FDV 推得总量保守处理（排放计划未核实）"
+  },
+  "risks": [
+    "流通市值/年化收入约 191 倍（采用口径 $3.04M），候选估值目标 $0.033 远低于现价 $1.06",
+    "收入集中在最近一个季度（+249%），spike=true，可能不可持续",
+    "BME 排放持续增发，净通缩未核实",
+    "旧 Polygon 实现曾发生未授权访问（时间、损失未核实）",
+    "同赛道 DePIN 可比项目只有 1 个，估值倍数用全部协议分位数",
+    "币价 90 天 -43.6%"
+  ],
+  "unverified": [
+    "Solana 合约地址与最大供应",
+    "未来 12/36 个月 BME 排放量与净供应变化",
+    "Polygon 旧实现未授权访问的时间、损失与赔付",
+    "第三方审计",
+    "团队实名与投资机构",
+    "持币人收入高于协议收入的口径原因"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要（仅标题）：RenderCon 2026 发布 AI 子网、接入 Blackwell B200 GPU",
+      "url": "https://blockeden.xyz/ko/blog/2026/04/30/rendercon-2026-render-network-dispersed-ai-subnet-blackwell-b200-depin-gpu/",
+      "date": "2026-12-21"
+    }
+  ],
+  "summary_reason": "收入连增（最近季度 +248.7%）且有 BME 销毁，但保守估值远低于现价、排放计划未核实、旧 Polygon 安全事件细节不明，B 级观察"
+}
