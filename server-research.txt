@@ -207,3 +207,6 @@ research-2026-12-19-sanctum-2.json
 research-2026-12-19-syrup.json
 research-2026-12-20-save.json
 research-2026-12-20-trust-wallet-token.json
+research-2026-12-21-near.json
+research-2026-12-21-render-token.json
+research-2026-12-21-venus.json
