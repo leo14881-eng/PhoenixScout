@@ -1,0 +1,170 @@
+{
+  "coin_id": "meet48",
+  "researched_at": "2026-12-23T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-11-18 研究：MEET48（IDOL）BNB Chain 0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07；候选文件（服务器 CoinGecko）总量 4,767.83M、最大供应 4.8B",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-meet48.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 pathA/pathAWatch：价格 $0.025752，流通 2,276.63M，总量 4,767.83M，最大 4.8B，流通市值 $58.57M，FDV $122.66M，流通率 47.75%；未来 12 个月供应变化无数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": null,
+      "claim": "候选文件：无可核实收入（revenueAnnual 为空）。据搜索结果摘要（仅标题）：MEET48 计划在首尔举办 2026 AI 娱乐 UGC 平台与 Web3 战略发布会；实际用户数和收入未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/meet48-to-host-2026-ai-entertainment-ugc-platform-and-web3-0-strategy-launch-in-seoul",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "mechanism": "burn",
+      "claim": "沿用 2026-11-18 研究（据搜索结果摘要）：曾一次性销毁 Best7 投票收入 30% 约 8.7M IDOL（≈流通 0.38%），是否持续、链上执行未核实；持币人收入无数据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-meet48.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 295112543,
+      "claim": "候选文件：30 天日均成交额 $9,837,085（×30 ≈ $295.1M，换算），单日最大占比 37.8%（集中度高），exchanges 为空，无主流交易所现货",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "本次搜索未返回 MEET48 安全事故相关结果，无法判断",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件：市值/价格换算流通 2,274.3M 与 circulating 2,276.6M 一致（差 0.1%）；无收入、解锁数据，无法交叉核对",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件：流通/总量 47.75%（<50%），剩余约 2,491M 未流通（≈流通 109%），未来 12 个月解锁量未核实，无需求增长强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "未找到第三方审计来源",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "沿用 2026-11-18 研究：团队实名和投资机构未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-meet48.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要：coinlaunch.space 有 IDOL 解锁页（多页，未打开），具体 12/36 个月解锁量与下次日期未核实",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://coinlaunch.space/projects/meet48/vesting/",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.025751824278617254,
+    "circulating_supply": 2276629422,
+    "total_supply": 4767829422,
+    "supply_by_month": null,
+    "annual_revenue_usd": null,
+    "revenue_growth": null,
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "无可核实收入，无法估值"
+  },
+  "risks": [
+    "无可核实收入，无法估值",
+    "流通率 47.75%，剩余约 109% 流通量待解锁，计划未核实",
+    "30 天 +71.5%、90 天 +131% 短期暴涨，成交集中（单日占 37.8%）",
+    "无主流交易所现货；团队、审计、安全记录未核实"
+  ],
+  "unverified": [
+    "实际收入与用户数",
+    "解锁计划",
+    "销毁是否持续",
+    "第三方审计",
+    "团队与投资机构",
+    "安全事故记录"
+  ],
+  "catalysts": [],
+  "summary_reason": "路径 A 观察：短期暴涨但无可核实收入、流通率 <50%、解锁未知，不具备评 A 条件"
+}

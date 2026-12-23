@@ -1,0 +1,182 @@
+{
+  "coin_id": "beefy-finance",
+  "researched_at": "2026-12-23T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Beefy（BIFI），价格 $43.537，市值=FDV $3.44M，换算总量 ≈78,911；多链部署，合约地址与最大供应本次未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：流通市值 $3,435,536，FDV $3,435,536，流通率 100%（≈78,911 / 78,911）；未来 12 个月供应变化无数据，但已全流通",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q0 $231,061 / q1 $226,163 / q2 $224,206，最近季度 +2.2%（基本持平）；年化协议收入 $793,332（近 30 天×12；近 90 天×4 $909,152，近 12 月 $1,020,532，呈下降）。据搜索结果摘要：DefiLlama 显示 TVL 约 $99.5M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://defillama.com/protocol/beefy-finance",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "fee_share",
+      "claim": "候选文件：持币人收入年化 $306,539 > 0（DefiLlama）。据搜索结果摘要（仅标题）：官方文档“Introducing Beefy's Unique Revenue Share Model”——收益金库手续费部分分给 BIFI 质押者（实际分配比例未打开核实）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://docs.beefy.com/ecosystem/beefy-bulletins/introducing-beefys-unique-revenue-share-model",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "spot_volume_30d_usd": 108468,
+      "claim": "候选文件：30 天日均成交额 $3,616（远低于 50 万美元门槛），gate=流动性不足；exchanges 为空，无主流交易所现货",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "本次搜索（Beefy hack/news）未返回安全事故相关结果，无法判断",
+      "sources": [
+        {
+          "url": "https://defillama.com/protocol/beefy-finance",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件：市值/价格换算流通 78,911 与流通率 100% 一致；三种年化口径 $0.79M–$1.02M 差异来自收入下降趋势，无重大矛盾",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件：流通/总量 100%（≥50%）；但未来 12 个月有无增发未核实（最大供应未知）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分：第三方审计 ✓（DefiLlama 审计记录）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要：RootData 有 Beefy Finance 项目页，团队实名情况未核实（社区化匿名团队，未确认）",
+      "sources": [
+        {
+          "url": "https://www.rootdata.com/projects/detail/Beefy%20Finance?k=NDk1",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "候选文件流通率 100%，但没有官方代币经济文档来源确认已全部解锁、无增发；未核实",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.mexc.com/price/BEEFY/tokenomics",
+          "date": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 43.53681715313083,
+    "circulating_supply": 78911,
+    "total_supply": 78911,
+    "supply_by_month": {
+      "12": 78911,
+      "24": 78911,
+      "36": 78911
+    },
+    "annual_revenue_usd": 793332,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.022,
+      "optimistic": 0.033
+    },
+    "peer_multiples": {
+      "p25": 2.5613811296762172,
+      "median": 6.330534960662092,
+      "p75": 21.332585427358868
+    },
+    "peers": [
+      {
+        "name": "全部协议 75 个（候选文件 prelim 分位数；同赛道 Yield Aggregator 不足 5 个）",
+        "multiple": 6.330534960662092,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，min 口径 $793,332）；服务器估值目标 $62.78（+44.2%），当前倍数约 4.3 倍"
+  },
+  "risks": [
+    "流动性极低：30 天日均成交额约 $3,616，无主流交易所现货，实际难以成交",
+    "收入基本停滞，年化口径从 $1.02M（12 月）降到 $0.79M（30 天）",
+    "市值仅 $3.4M，极小盘",
+    "团队与安全记录未核实"
+  ],
+  "unverified": [
+    "合约地址、最大供应与是否有增发",
+    "收入分成比例与链上执行",
+    "团队背景",
+    "安全事故记录"
+  ],
+  "catalysts": [],
+  "summary_reason": "有收入且分给质押者、估值倍数低，但日均成交仅约 3,600 美元、收入停滞，只能观察"
+}

@@ -1,0 +1,210 @@
+{
+  "coin_id": "arbitrum",
+  "researched_at": "2026-12-23T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-12-09/12-16 研究：ARB Arbitrum One 0x912ce59144191c1204e64559fe8253a0e49e6548，Ethereum 0xb50721bcf8d664c30412cfbc6cf7a15145234ad1；总量 10B（候选文件 FDV/价格 ≈ 9.92B，差 0.8% 为取价时间差）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-16-arbitrum.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 watch：价格 $0.107989，流通市值 $772.13M，FDV $1,071.64M，流通率 72.05%（≈7,205.2M / 10B）；未来 12 个月供应变化见 unlock",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama）：Arbitrum 相关收入近 30 天 $573,935（前 30 天 $594,846，-3.5%）；Robinhood Chain 10% 分成估算 $71,133（前 30 天 $89,985，-21.0%）；合计 $645,068，比前 30 天 $684,831 下降 5.8%；revenueGrowing=false",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": false,
+      "mechanism": "other",
+      "claim": "候选文件：持币人收入近 30 天为 0（holdersPositive=false），ARB 仅治理、收入进 DAO 金库。据搜索结果摘要（仅标题）：Offchain Labs“strategic purchase plan”/“Offchain Labs Adds ARB”属开发公司买入，非协议收入回购；“Arbitrum Initiates Token Buyback Plan”与论坛债券回购提案执行情况未核实（提案不算）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/345602/offchain-labs-arbitrum-token",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://cointelegraph.com/news/offchain-labs-buys-arb-arbitrum-20b-value-secured?rand=26097",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://yellow.com/en-US/news/arbitrum-initiates-token-buyback-plan-as-price-plummets-85-from-peak",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": null,
+      "claim": "候选文件 watch 条目无成交额字段；沿用 2026-11-18 研究：CoinGecko 近 30 天成交约 $4.24B，Binance、OKX 等主流所现货（今日数值未更新）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-18-arbitrum.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": true,
+      "claim": "沿用 2026-12-09/12-16 研究（据搜索结果摘要，仅标题），分开记录：①2026-04 安全委员会冻结 KelpDAO 被盗 ETH（非 Arbitrum 漏洞，治理中心化争议）；②2026-07-22 生态应用 AFX Trade 被盗约 $24.15M（第三方，赔付无证据）；③其他第三方应用事件（日期未核实）。本次搜索未见核心协议新事故",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-16-arbitrum.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/398212/arbitrum-freezes-eth-kelp-dao-exploit",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://theblock.co/news/defi/2026-07-22-arbitrum-protocol-afx-trade-exploit-409482",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件：市值/价格换算流通 ≈7,150M，与流通率 72.05%（7,205M）差 0.8%；但流通量较 2026-12-16 候选（6,997.7M）增加约 207M，是 12-16 月度解锁 92.65M 的 2.2 倍，多出约 115M 来源未解释（可能为 DAO 金库支出或数据源口径调整）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-16.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": true,
+      "supply_growth_12m_pct": 3.9,
+      "claim": "沿用此前研究（据搜索结果摘要，每月 16 日约 92.65M 解锁至 2027 年初）：12-16 后剩余约 ≤3 次 ≈278M，占流通 ≈3.9%；流通/总量 72.1%（≥50%）；未计 DAO 金库支出与最高 2% 年增发，且近 7 天流通增幅超出解锁量（见 data_consistent）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-16-arbitrum.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://cryptodaily.co.uk/2026/12/92-65-million-arb-unlock-each-month-as-arbitrum-supply-grows-25-in-a-single-year",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "未打开审计报告，搜索结果不足以核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-16-arbitrum.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "沿用此前研究：开发方 Offchain Labs，Pantera、Polychain 等机构投资",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-16-arbitrum.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "claim": "沿用此前研究（据搜索结果摘要）：下一次 2027-01-16 约 92.65M（≈流通 1.29%）；剩余合计 ≈278M ≈ 流通 3.9%；结束月 2027-02 或 03 说法不一",
+      "unlock_12m_pct": 3.9,
+      "unlock_36m_pct": 3.9,
+      "next_unlock_date": "2027-01-16",
+      "next_unlock_amount": 92650000,
+      "fully_unlocked": false,
+      "conflict": true,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-16-arbitrum.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://cryptodaily.co.uk/2026/12/92-65-million-arb-unlock-each-month-as-arbitrum-supply-grows-25-in-a-single-year",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://defillama.com/unlocks/arbitrum",
+          "date": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.10798930224746917,
+    "circulating_supply": 7205169062,
+    "total_supply": 10000000000,
+    "supply_by_month": {
+      "12": 7483119062,
+      "24": 7483119062,
+      "36": 7483119062
+    },
+    "annual_revenue_usd": 7740816,
+    "revenue_growth": {
+      "conservative": -0.3,
+      "base": 0.0,
+      "optimistic": 0.3
+    },
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "DAO 收入（Arbitrum 相关 + Robinhood Chain 10% 分成估算，候选文件近 30 天 $645,068 × 12 = $7.74M）；持币人收入为 0，不能当持币人利润；流通市值/年收入 ≈ 100 倍；L2 同赛道倍数未取得，无法估值"
+  },
+  "risks": [
+    "持币人收入为 0，没有已执行的协议收入价值捕获",
+    "合作链分成近 30 天 -21%，合计收入 -5.8%，连续两期下降",
+    "币价 90 天 -50.0%",
+    "流通量 7 天增加约 207M，超出月度解锁量，来源未解释",
+    "每月约 1.3% 流通量解锁持续到 2027 年初"
+  ],
+  "unverified": [
+    "今日 30 天成交额（候选文件未提供）",
+    "核心协议审计报告",
+    "流通量多增约 115M 的原因",
+    "解锁结束月份（2027-02 或 03）",
+    "“Arbitrum Initiates Token Buyback Plan”的主体与是否执行"
+  ],
+  "catalysts": [],
+  "summary_reason": "重点观察：总收入连续下降 5.8%、持币人收入为 0，流通增速超出解锁量，维持观察"
+}

@@ -1,0 +1,220 @@
+{
+  "coin_id": "avalanche-2",
+  "researched_at": "2026-12-23T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Avalanche（AVAX），Avalanche 主网原生币（C-Chain 原生资产，无 ERC-20 合约）；FDV/价格换算总量 ≈466.80M。最大供应（通常称 720M）候选文件未提供，未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 bList：价格 $5.8159，流通市值 $2,571.07M，FDV $2,714.86M，流通率 94.70%（≈442.08M / 466.80M）；未来 12 个月供应变化（质押增发、解锁）无数据，见 supply_growth/unlock",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama 计算）：季度收入 q0 $1,230,258 / q1 $331,277 / q2 $328,339，最近季度 +271.4%（前一季度 +0.9%）；年化协议收入取 min = 近 12 月实际 $2.61M（近 30 天×12 $4.65M、近 90 天×4 $4.86M），最近季度跳升是否可持续未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "fee_burn",
+      "claim": "候选文件：持币人收入年化 $4.86M > 0（DefiLlama 口径，对应 C-Chain 交易手续费销毁）；使用网络须消耗 AVAX 作手续费。据搜索结果摘要（仅标题）：Avalanche 基金会 2026 年发布经济研究议程与代币经济框架、多项 ACP 调整费用参数（ACP-125 降低基础费、Octane 降费），降费会削弱销毁量；持币人收入高于协议收入，口径差异未解释。销毁不是利润，且被质押增发抵消程度未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.avax.network/about/blog/value-accrual-as-equilibrium",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://en.coin-turk.com/avalanche-moves-to-strengthen-avax-value-capture-as-network-activity-shifts/",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://cryptobriefing.com/avalanche-avax-tokenomics-summit-2026/",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://docs.avax.network/docs/acps/125-basefee-reduction",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 4571681156,
+      "claim": "候选文件：30 天日均成交额 $152,389,372（×30 ≈ $4.57B，换算值，未区分现货/合约由服务器口径决定）；主流现货交易所 Binance、Bybit、Coinbase、OKX、Kraken",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题），分开记录：①生态应用 Platypus Finance 被攻击 >$2M（第三方）；②Stars Arena 被盗约 $2.9M（第三方，称用户钱包资金安全）；③DeltaPrime 两次被攻击合计 >$10M（第三方）；④历史报告曾披露可能使网络瘫痪的漏洞（已修复与否未核实）；⑤官方文档有“DelegateCall Incident Overview”（日期、损失、赔付未核实）。以上日期多为 2023—2024 年，本次搜索未见 2026 年主网核心协议未解决事故；各起赔付证据均未核实",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/amp/post/256074/platypus-finance-exploit-avalanche",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/255337/stars-arena-drained-of-2-9-million-in-avax-tokens-funds-in-user-wallets-are-safe",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/325498/lending-protocol-delta-prime-suffers-second-exploit-in-two-months-bringing-losses-above-10-million",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/168766/vulnerability-report-highlighted-attack-that-could-have-taken-down-the-avalanche-network",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://docs.avax.network/blog/delegatecall-incident",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件：市值/价格换算流通 442,075,093 与流通率 94.70% × 总量一致；FDV/价格总量 466.80M。注意：持币人收入年化 $4.86M 高于协议年化收入 $2.61M（口径不同：前者近期年化、后者取近 12 月实际）；最近季度收入跳升 +271%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件：流通/总量 94.7%（≥50%），剩余 ≈24.7M ≈ 流通 5.6%；但 AVAX 质押奖励持续增发（总量会增长，上限通常称 720M），未来 12 个月增发与销毁净额无数据，无法核实 ≤25%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-23.json",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题）：Trail of Bits 有 Ava Labs AvalancheGo 审计报告收录；Quantstamp 发布“Enhancing the Security of Avalanche”；Least Authority 发布 Ava Labs Subnet EVM 审计。审计范围与日期未打开核实",
+      "sources": [
+        {
+          "url": "https://trailofbits.com/library/ava-labs-avalanchego/",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://quantstamp.com/blog/quantstamp-enhancing-the-security-of-avalanche",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://leastauthority.com/blog/least-authority-announces-the-publication-of-the-ava-labs-subnet-evm-audit/",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题）：开发方 Ava Labs，由康奈尔大学教授 Emin Gün Sirer 与两名研究生创立；2019 年 6M 美元投资、私募 1,200 万美元（The Block）",
+      "sources": [
+        {
+          "url": "https://support.avax.network/en/articles/4051487-who-is-ava-labs",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.theblock.co/post/69537/blockchain-project-ava-raises-12-million-in-a-private-token-sale",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://cornellsun.com/2021/02/09/startup-spotlight-cornell-professor-founds-crypto-startup-with-two-graduate-students/",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://news.yahoo.com/cornell-uni-emin-gun-sirer-133900404.html",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：存在季度性解锁报道（1.67M AVAX 解锁、“$365M token unlock”，日期未核实），DefiLlama/Tokenomics 有解锁页（未打开）；未来 12/36 个月解锁量与下一次日期未核实",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://defillama.com/unlocks/avalanche",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://www.kucoin.com/news/articles/avalanche-avax-unlocks-1-67-million-tokens-navigating-market-supply-and-ecosystem-growth",
+          "date": "2026-12-23"
+        },
+        {
+          "url": "https://uk.finance.yahoo.com/news/avalanches-avax-underperforms-ahead-365m-211953097.html",
+          "date": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 5.815918439615493,
+    "circulating_supply": 442075093,
+    "total_supply": 466798629,
+    "supply_by_month": null,
+    "annual_revenue_usd": 2608388,
+    "revenue_growth": null,
+    "peer_multiples": null,
+    "peers": [],
+    "metric": "公链（DefiLlama category Chain），不按协议收入估值；流通市值/年化协议收入 ≈ 986 倍，无法估值"
+  },
+  "risks": [
+    "公链按规则无法估值，流通市值约为年化协议收入的 986 倍",
+    "最近季度收入 +271% 为单季跳升，前一季度几乎持平，可持续性未知",
+    "降费类 ACP 可能减少销毁；质押增发与销毁净额不明",
+    "币价 30 天 -12.9%、90 天 -43.3%",
+    "解锁/增发数据缺失（服务器标“解锁数据缺失”）"
+  ],
+  "unverified": [
+    "最大供应与未来 12 个月质押增发量",
+    "未来 12/36 个月解锁计划、下一次解锁日期与数量",
+    "持币人收入高于协议收入的口径原因",
+    "DelegateCall 事件及第三方应用事件的日期、损失与赔付",
+    "审计范围与日期"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：Avalanche 基金会公布经济研究议程与代币经济框架（价值捕获调整方向）",
+      "url": "https://www.avax.network/about/blog/the-avalanche-foundation-unveils-its-economic-research-agenda",
+      "date": "2026-12-23"
+    }
+  ],
+  "summary_reason": "B 级观察：收入单季大增、主流所流动性充足、有手续费销毁，但公链无法估值、增发/解锁数据缺失"
+}
