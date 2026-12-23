@@ -210,3 +210,8 @@ research-2026-12-20-trust-wallet-token.json
 research-2026-12-21-near.json
 research-2026-12-21-render-token.json
 research-2026-12-21-venus.json
+research-2026-12-23-arbitrum.json
+research-2026-12-23-avalanche-2.json
+research-2026-12-23-beefy-finance.json
+research-2026-12-23-meet48.json
+research-2026-12-23-tornado-cash.json
