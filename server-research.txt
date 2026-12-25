@@ -216,3 +216,5 @@ research-2026-12-23-beefy-finance.json
 research-2026-12-23-meet48.json
 research-2026-12-23-tornado-cash.json
 research-2026-12-24-venice-token.json
+research-2026-12-25-pyth-network.json
+research-2026-12-25-safe.json
