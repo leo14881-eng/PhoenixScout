@@ -1,0 +1,228 @@
+{
+  "coin_id": "safe",
+  "researched_at": "2026-12-25T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件只给名称 Safe（SAFE），未给合约地址、链与总量；据搜索结果摘要 SAFE 为 Safe 多签/智能账户生态治理代币（safe.global/token），合约地址与总量本次未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://safe.global/token",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 nearMiss 未给价格、市值、FDV、流通量；未来 12 个月供应变化未核实（搜索结果有 DefiLlama/Tokenomist 解锁页标题，但未打开）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://defillama.com/unlocks/safe",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://tokenomist.ai/safe",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：最近季度收入 +21.0%，两个季度前 +5.6%，但前一季度 -12.7%（未连增）；据搜索结果摘要 Safe 项目 2025 年收入约 $10M（The Block 标题：2025 收入增五倍、尚未盈亏平衡），目标 2030 年 ARR $100M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-02-03-crypto-wallet-safe-reports-fivefold-revenue-jump-2025-not-break-even-profitability-388098",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://safefoundation.org/blog/safe-10m-revenue-100m-target-2030",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "据搜索结果摘要未见 SAFE 已执行回购/销毁/分红的证据（搜索到的回购标题属 Gnosis、Nexus Mutual，不是 SAFE）；协议收入归 Safe 实体/基金会，不能当作持币人收益；候选文件未给持币人收入",
+      "mechanism": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://forum.safe.global/t/2025-reflections-and-2026-outlook/6861",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额约 $1.0M（高于 50 万美元门槛）；30 天合计按 $1.0M×30 粗算约 $30M（原值四舍五入）；交易所名单与现货占比候选文件未给，未核实",
+      "spot_volume_30d_usd": 30000000,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故分开记录（据搜索结果摘要）：① 2025-02-21 Bybit 被盗约 $1.4—1.5B，攻击者（报道称 Lazarus）攻破 Safe{Wallet} 开发者机器、篡改前端，Safe 智能合约本身未被攻破；Safe 赔付情况未见证据（损失由 Bybit 承担，赔付未核实）；事后 Safe 重构系统（Cointelegraph 标题）。未见其他事故标题；是否仍有未解决诉讼/治理问题未核实",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/post/343530",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://blockworks.co/news/bybit-hack-raises-security-questions",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://cointelegraph.com/news/bybit-hack-safe-rearchitects-systems",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://safe.global/blog/safe-ecosystem-foundation-statement",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件只有季度收入增速文字描述，缺价格/市值数据，无法交叉核对",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "流通量/总量与未来 12 个月解锁未核实",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://defillama.com/unlocks/safe",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Safe Smart Account 有 Ackee（1.4.0、审计摘要）与 Certora（v1.5.0）审计报告，官方文档有审计列表",
+      "sources": [
+        {
+          "url": "https://ackee.xyz/blog/safe-smart-account-audit-summary/",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://www.certora.com/reports/safe-v1.5.0",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://docs.safe.global/smart-account-audits",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Safe 设立 Safe Labs，CEO 为 Rahul Rumalla（此前任 Safe 工程副总裁），Safe Ecosystem Foundation 负责生态",
+      "sources": [
+        {
+          "url": "https://safe.global/blog/safe-labs-launch-rahul-rumalla-ceo",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://safe.global/blog/safe-development-studio-hires-rahul-rumalla-vp-engineering",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "解锁计划未核实（只见官方 SAFE Tokenomics 与 DefiLlama/Tokenomist 解锁页标题，未打开）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://safe.global/blog/safe-tokenomics",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://defillama.com/unlocks/safe",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": null,
+    "circulating_supply": null,
+    "total_supply": null,
+    "supply_by_month": {
+      "12": null,
+      "24": null,
+      "36": null
+    },
+    "annual_revenue_usd": null,
+    "revenue_growth": {
+      "conservative": null,
+      "base": null,
+      "optimistic": null
+    },
+    "peer_multiples": {
+      "p25": null,
+      "median": null,
+      "p75": null
+    },
+    "peers": [],
+    "metric": "候选文件 nearMiss 无价格/收入数值，无法填写"
+  },
+  "risks": [
+    "未见已执行的回购/分红，收入不归持币人",
+    "2025-02 Bybit 被盗事件源于 Safe{Wallet} 前端被攻破，声誉与责任风险",
+    "前一季度收入 -12.7%，收入未连增",
+    "币价 90 天 -51.8%"
+  ],
+  "unverified": [
+    "合约地址、总量、流通量、价格、市值、FDV",
+    "未来 12/36 个月解锁与下一次大额解锁",
+    "价值捕获机制",
+    "Bybit 事件赔付与后续责任",
+    "交易所名单与现货占比",
+    "self_reported_mcap 按 false 填写但未核实"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：Safe 目标 2030 年 ARR $100M、争取盈亏平衡",
+      "url": "https://safefoundation.org/blog/safe-10m-revenue-100m-target-2030",
+      "date": "2026-12-25"
+    }
+  ],
+  "summary_reason": "有真实收入与审计、团队可查，但无已执行价值捕获、供应与解锁未核实、收入未连增，最高 B"
+}

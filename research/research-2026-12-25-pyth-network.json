@@ -1,0 +1,194 @@
+{
+  "coin_id": "pyth-network",
+  "researched_at": "2026-12-25T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "PYTH：Solana 铸币地址 HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3，最大供应 10B（沿用 2026-12-03 研究）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-pyth-network.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 2026-12-25：价格 $0.04120，流通市值 $323.25M，FDV $410.48M，流通率 78.7%（推算流通约 7845.4M、总量约 9962.5M）；下一次解锁 2027-05-19、2,125,041,283 枚（候选文件 unlock 字段）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $0.65M → $1.11M → $1.91M，最近季度 +72.3%；年化 30d×12 $8.82M、90d×4 $7.65M、近 12 个月实际 $3.93M，采用 $3.93M；标“近期收入异常偏高”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件持币人收入年化 $8.94M（>0）；据搜索结果摘要 2025-12 起 DAO 金库 33% 做月度 PYTH 回购（The Block 标题）、收入支持回购（Cryptorank 标题）；首轮执行量沿用此前研究，各月执行量未逐笔核实",
+      "mechanism": "buyback",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2025-12-12-pyth-token-buyback-program-33-dao-treasury-monthly-pyth-purchases-382357",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://cryptorank.io/news/feed/6b1dd-pyth-rallies-7-after-pyth-network-announces-revenue-backed-buybacks",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $13,918,161，交易所 Binance、Bybit、OKX、Kraken、Coinbase；CoinGecko 口径，现货占比未单独核实",
+      "spot_volume_30d_usd": 417544840,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故分开记录（沿用 2026-12-18 研究，据搜索结果摘要，本次未见新事故标题）：① 2026-05-21/22 Pythnet/Hermes 喂价停摆约 4—5 小时，未见损失/赔付报道；② 论坛帖称一次错误喂价导致约 $1.78M 清算损失，时间与赔付未核实；未见资金被盗",
+      "sources": [
+        {
+          "url": "https://www.cryptotimes.io/2026/05/22/pyth-network-hit-by-multi-hour-oracle-outage-disrupting-defi-operations-across-chains/",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://forum.pyth.network/t/the-1-78-million-oracle-failure-how-one-bad-price-feed-turned-healthy-loans-into-collateral-carnage/2585",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "流通率与 10B − 待解锁量基本一致；季度收入序列连续；30d×12 约为 12 个月实际 2.2 倍（已标异常偏高）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "2027-05-19 解锁约占当前流通 26.98% > 25%；回购规模远小于解锁量，无抵消稀释强证据",
+      "supply_growth_12m_pct": 26.98,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分“第三方审计”✓",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "核心贡献方 Douro Labs（Jump Crypto 原团队，Mike Cahill），沿用 2026-12-03 研究；候选文件质量分“团队背景”✓",
+      "sources": [
+        {
+          "url": "https://businesswire.com/news/home/20230829666281/en/Douro-Labs-Launches-and-Joins-Pyth-Network-as-Core-Contributor",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": true,
+      "claim": "最后一次大额解锁 2027-05-19，约占当前流通 27%（候选文件 unlock 字段，沿用 2026-12-03 研究）",
+      "unlock_12m_pct": 26.98,
+      "unlock_36m_pct": 26.98,
+      "next_unlock_date": "2027-05-19",
+      "next_unlock_amount": 2125041283,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json",
+          "date": "2026-12-25"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-03-pyth-network.json",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.04120262967605545,
+    "circulating_supply": 7845424297,
+    "total_supply": 9962497084,
+    "supply_by_month": {
+      "12": 9970465580,
+      "24": 9970465580,
+      "36": 9970465580
+    },
+    "annual_revenue_usd": 3933893.15,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 2.61,
+      "median": 7.05,
+      "p75": 20.51
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 73 个协议流通市值/年化收入分位数（同赛道 Oracle 不足 5 个，服务器计算）",
+        "multiple": 7.05,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-25.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，pathBNotListed.revenueBasis.used）；流通/总量由市值、FDV 除以价格推算"
+  },
+  "risks": [
+    "2027-05-19 一次性解锁约占流通 27%",
+    "流通市值约为年化收入 82 倍，现价远高于估值目标（候选文件 upside -93%）",
+    "回购规模远小于解锁量",
+    "近期收入异常偏高可能不可持续",
+    "喂价停摆与错误喂价事故"
+  ],
+  "unverified": [
+    "各月回购执行数量",
+    "错误喂价事故时间与赔付",
+    "2027-05-19 解锁日期第二来源"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增、回购执行、持币人收入为正，但 12 个月解锁 27% 超上限且现价远高于估值目标，维持 B"
+}
