@@ -1,0 +1,198 @@
+{
+  "coin_id": "sosovalue",
+  "researched_at": "2026-12-26T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": true,
+      "claim": "沿用 2026-11-27 研究：SOSO Ethereum 0x76a0e27618462bdac7a29104bdcfff4e6bfcea2d、Base 0x624e2e7fdc8903165f64891672267ab0fcb98831，总量 1B；今日候选文件 coinId 一致",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-27-sosovalue.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 pathBNotListed：价格 $0.23653、流通市值 $87,301,105、FDV $237,768,690、流通率 36.7%（推得流通约 369,097,641）；未来 12 个月解锁总量未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://defillama.com/unlocks/sosovalue",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama 计算）：季度收入 $1,396,109 → $1,560,734 → $1,872,725（最近季度 +20.0%，收入连增）；年化 近30天×12 $8.48M、近90天×4 $7.41M、近12个月实际 $6.26M，采用 $6.26M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件：DefiLlama 持币人收入 $0；据搜索结果摘要：Tokenomist 有 sosovalue/buyback 页面，内容未知，未见已执行回购/销毁的新闻标题",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://tokenomist.ai/sosovalue/buyback",
+          "date": "2026-12-26"
+        }
+      ],
+      "mechanism": null
+    },
+    "liquidity": {
+      "ok": null,
+      "claim": "候选文件：30 天日均成交额 $4,763,782（×30 ≈ $142,913,446，换算值，含 DEX 与小所）；主流所现货仅 Bybit、Kraken，主流所成交占比未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ],
+      "spot_volume_30d_usd": 142913446
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "沿用 2026-11-27 研究（据搜索结果摘要）：未见针对 SoSoValue/SoDEX 的安全事故；GoPlus 提示以太坊合约为可升级代理合约（治理/中心化风险）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-27-sosovalue.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 prelim 年化收入 $7.51M 与 pathBNotListed 保守口径 $6.26M 属口径差异；同赛道倍数（Derivatives 6 个 vs prelim 全部协议 74 个）不一致",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "claim": "流通率 36.7% < 50%；据搜索结果摘要按月/季度持续解锁（Coinranking 标题“SoSoValue releases 23.46 million SOSO contributors investors”），无抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://coinranking.com/news/sosovalue-releases-23-46-million-soso-contributors-investors",
+          "date": "2026-12-26"
+        }
+      ],
+      "supply_growth_12m_pct": null
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓；沿用 2026-11-20 研究：BlockSec《Security Audit Report for SoSoValue Index》",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://blocksec.com/zh/audit-report/Security-Audit-Report-for-SoSoValue-Index",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "候选文件质量分团队背景 ✓；沿用此前研究：2025-01 完成 $15M A 轮、估值 $200M（The Block 标题）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://www.theblock.co/post/333620/sosovalue-funding-valuation",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "据搜索结果摘要：DefiLlama、tokenomics.com、CoinLaunch 有 SOSO 解锁页，摘要无具体数字；下一次解锁日期与数量未取得",
+      "sources": [
+        {
+          "url": "https://defillama.com/unlocks/sosovalue",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://app.tokenomics.com/tokenomics/sosovalue/unlocks",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://coinlaunch.space/projects/sosovalue/vesting/",
+          "date": "2026-12-26"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.2365257734550089,
+    "circulating_supply": 369097641,
+    "total_supply": 1005254888,
+    "supply_by_month": null,
+    "annual_revenue_usd": 6262117.2,
+    "revenue_growth": {
+      "optimistic": 0.7993237855948017,
+      "conservative": 0.0,
+      "base": 0.39966189279740083
+    },
+    "peer_multiples": {
+      "p25": 2.600072994987104,
+      "median": 7.22137209928245,
+      "p75": 20.4962690920732
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 74 个协议的流通市值/年化收入分位数",
+        "multiple": 7.22137209928245,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，候选文件 pathBNotListed.revenueAnnual）"
+  },
+  "risks": [
+    "持币人收入为 0，未见已执行回购",
+    "流通率约 37%，持续解锁",
+    "现价已高于服务端估值目标（gate）",
+    "币价 30 天 -25%",
+    "代理合约可升级"
+  ],
+  "unverified": [
+    "12/36 个月解锁比例与下一次解锁",
+    "是否有已执行回购",
+    "主流所现货成交占比"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增（+20%），团队与审计可核实，但无持币人收入、流通率低、现价高于估值目标"
+}

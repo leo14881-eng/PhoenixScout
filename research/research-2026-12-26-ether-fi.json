@@ -1,0 +1,203 @@
+{
+  "coin_id": "ether-fi",
+  "researched_at": "2026-12-26T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId ether-fi、名称 Ether.fi（ETHFI）；合约地址候选文件没有，未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件 pathBNotListed：价格 $0.35774、流通市值 $357,483,999、FDV $357,483,999、流通率 100%（推得流通约 999,282,106）；未来 12 个月供应变化为 null",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama 计算）：季度收入 $5,994,234 → $6,597,833 → $7,898,599（最近季度 +19.7%，收入连增）；年化 近30天×12 $32.4M、近90天×4 $31.3M、近12个月实际 $26.2M，采用 $26.2M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "claim": "候选文件：DefiLlama 持币人收入 $0。据搜索结果摘要（仅标题）：The Block“Ether.fi DAO proposes $50 million ETHFI buyback”、官方 gitbook“ETHFI Buyback Program”、Tokenomist ether-fi/buyback、DefiLlama“ETHFI follow the money”看板；已执行回购的金额与链上证据未能从标题核实（提案不算）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://www.theblock.co/post/377106/ether-fi-dao-proposes-50-million-ethfi-buyback-as-defis-repurchase-wave-tops-1-4-billion",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://etherfi.gitbook.io/gov/ethfi-buyback-program",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://www.tokenomist.ai/ether-fi/buyback",
+          "date": "2026-12-26"
+        }
+      ],
+      "mechanism": "buyback"
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $21,494,657（×30 ≈ $644,839,698，换算值）；主流交易所 Binance、OKX、Bybit、Kraken 有现货",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ],
+      "spot_volume_30d_usd": 644839698
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "沿用 2026-12-19 研究，事故分开记录（据搜索结果摘要）：①2024-09 域名接管未遂，无资金损失；②AtomicQueue 访问控制漏洞损失 15.45 ETH，日期与赔付未取得；③2026-04 Kelp DAO 被盗，Ether.fi 敞口未核实。本次未见新事故标题",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-19-ether-fi.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://cointelegraph.com/news/etherfi-domain-takeover-attempt-secured-no-funds-lost",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://phemex.com/fr/news/article/etherfi-loses-1545-eth-in-atomicqueue-accesscontrol-exploit-96282",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 prelim 年化 $31.7M 与 pathBNotListed 保守口径 $26.2M 属口径差异；流通率 100% 是否含锁定份额未核实（沿用此前研究 CoinGecko 流通 998.5M/最大 1B）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-19-ether-fi.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "候选文件流通率 100%（≥50%），但 unlock12mPct 为 null、标“解锁数据缺失”，流通量是否含锁定份额未核实，不判定通过",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ],
+      "supply_growth_12m_pct": null
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓（DefiLlama 审计记录）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "候选文件质量分团队背景 ✓；沿用此前研究：CEO Mike Silagadze 实名，2024-02 A 轮 $23M 由 Bullish Capital、CoinFund 领投",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-19-ether-fi.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://www.bullish.com/news-insights/ether-fi-secures-23m-in-funding-led-by-bullish-capital-and-coinfund",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "沿用 2026-12-19 研究：Tokenomist、CoinLaunch 有 ETHFI 解锁页，摘要无具体数字；候选文件解锁字段为 null。不写“已全部解锁”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-19-ether-fi.json",
+          "date": "2026-12-26"
+        },
+        {
+          "url": "https://tokenomist.ai/ether-fi/unlock-events",
+          "date": "2026-12-26"
+        }
+      ],
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.3577408191337467,
+    "circulating_supply": 999282106,
+    "total_supply": 999282106,
+    "supply_by_month": null,
+    "annual_revenue_usd": 26178979.0,
+    "revenue_growth": {
+      "optimistic": 0.7363319086895483,
+      "conservative": 0.0,
+      "base": 0.36816595434477417
+    },
+    "peer_multiples": {
+      "p25": 2.600072994987104,
+      "median": 7.22137209928245,
+      "p75": 20.4962690920732
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 74 个协议的流通市值/年化收入分位数",
+        "multiple": 7.22137209928245,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-26.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，候选文件 pathBNotListed.revenueAnnual）"
+  },
+  "risks": [
+    "现价已高于估值目标（gate），按中位数倍数目标低于现价约 47%",
+    "持币人收入为 0，回购只确认到提案/计划页面",
+    "币价 90 天 -51%、30 天 -20%",
+    "解锁数据缺失",
+    "LRT 赛道系统性风险"
+  ],
+  "unverified": [
+    "合约地址",
+    "回购是否已执行及金额",
+    "解锁计划、流通量是否含锁定份额",
+    "AtomicQueue 漏洞日期与赔付"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增（+19.7%）、流动性好、团队与审计可核实，但无持币人收入、现价高于估值目标"
+}
