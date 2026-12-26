@@ -218,3 +218,8 @@ research-2026-12-23-tornado-cash.json
 research-2026-12-24-venice-token.json
 research-2026-12-25-pyth-network.json
 research-2026-12-25-safe.json
+research-2026-12-26-collector-crypt.json
+research-2026-12-26-ether-fi.json
+research-2026-12-26-initia.json
+research-2026-12-26-sanctum-2.json
+research-2026-12-26-sosovalue.json
