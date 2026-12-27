@@ -1,0 +1,190 @@
+{
+  "coin_id": "save",
+  "researched_at": "2026-12-27T03:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId save、协议 Save（前身 Solend，DefiLlama Lending 组）；Solana 合约疑为 SAVEaeeqeXNKYb4Lyx28DkUms5gyZ76vGa6fCfdzWfK（沿用 2026-12-20 研究，未核实）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-20-save.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://decrypt.co/241709/solend-save-rebrand-susd-savesol-dumpy-fun?amp=1",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.101457、市值 $5,072,827、FDV $5,072,827（流通率 1.0，推得流通约 50,000,000）；最大供应与解锁计划未核实（unlock 标“解锁数据缺失”）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $28,587 → q1 $33,601 → q0 $106,797（最近季度 +217.8%）；年化采用近90天×4 $427,186（近12个月实际 $637,441），规模很小；据搜索结果标题 DefiLlama TVL 约 $53M—$86M（口径不一）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/save?borrowed_tvl=true",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": false,
+      "mechanism": "other",
+      "claim": "候选文件持币人收入 $0、质量分“价值捕获”=否；未见已执行回购或手续费分红证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "claim": "候选文件：30 天日均成交额 $5,324（×30 ≈ $159,707），gate=流动性不足（< 50 万美元/日），无主流交易所现货",
+      "spot_volume_30d_usd": 159707,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "沿用 2026-12-20 研究（据搜索结果摘要）：事故 1：2022-11-02 Solend USDH 预言机操纵，坏账约 $1.26M，赔付未核实；事故 2：2022-11 单笔水下贷款约 $6M 坏账，处理未核实；本次搜索未见新事件",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-20-save.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件近30天×12（$977,140）为近90天×4 的 2.3 倍，收入跳升原因未核实；DefiLlama TVL 不同页面标题数值差异大",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/save?borrowed_tvl=true",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/458",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "候选文件流通率 1.0（市值=FDV），但最大供应与增发计划未核实，无法确认未来 12 个月增长",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "audit": {
+      "ok": null,
+      "claim": "候选文件质量分“第三方审计”=是（DefiLlama 审计记录），具体报告未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要 RootData 有 Save/Solend 项目页，团队实名未从摘要取得；候选文件“团队背景”=否",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/Save?k=MTI4OQ%3D%3D",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "没有可核实的官方解锁时间表；候选文件标“解锁数据缺失”",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.10145700174854007,
+    "circulating_supply": 50000000,
+    "total_supply": 50000000,
+    "supply_by_month": {},
+    "annual_revenue_usd": 427185.64,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 3.4114252062271797,
+      "median": 6.4045819972617934,
+      "p75": 13.490868012958273
+    },
+    "peers": [],
+    "metric": "协议年化收入（DefiLlama，近90天×4）；倍数为 prelim.peerMultiples（Lending 9 个）；供应=市值/价格（约数）"
+  },
+  "risks": [
+    "日均成交额仅约 $5,300，基本无法进出",
+    "持币人收入为 0",
+    "收入规模极小且近期跳升原因不明",
+    "2022 年两起坏账事件，处理结果未核实",
+    "现价高于候选文件估值目标 $0.0547"
+  ],
+  "unverified": [
+    "合约地址与最大供应",
+    "解锁/增发计划",
+    "审计报告",
+    "团队实名",
+    "2022 年坏账赔付"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增但日均成交额约 $5,300、持币人收入为 0，流动性不达标，建议 C 级淘汰"
+}

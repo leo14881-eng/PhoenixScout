@@ -1,0 +1,231 @@
+{
+  "coin_id": "stake-link",
+  "researched_at": "2026-12-27T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId stake-link、协议 stake.link（路径 B 新增）；据搜索结果链接（Zerion、Etherscan、Phantom、Chainlink CCIP 目录），SDL 以太坊合约为 0xa95c5ebb86e0de73b4fb8c47a45b792cfea28c23，未打开页面核实；总量未知",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://etherscan.io/token/0xa95c5ebb86e0de73b4fb8c47a45b792cfea28c23",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://app.zerion.io/tokens/SDL-0xa95c5ebb86e0de73b4fb8c47a45b792cfea28c23",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://docs.chain.link/ccip/directory/mainnet/token/SDL",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件 prelim 仅有价格 $0.183307、市值 $7,008,109（推得流通约 38,231,000）；无 FDV、总量、最大供应、释放表",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/token/SDL",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $141,719 → q1 $153,782 → q0 $191,548（最近季度 +24.6%，连续两季增长）；prelim 年化收入 $768,297，规模很小；据搜索结果标题 DefiLlama stake.link 流动性质押 TVL 约 $54.6M—$67.5M（口径不一）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/stake.link-liquid",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/stake.link?fees=true&tvl=false",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": null,
+      "mechanism": "fee_share",
+      "claim": "据搜索结果摘要仅见 litepaper/FAQ 与 reSDL 相关标题，SDL 质押者是否分得 stLINK 手续费、分成比例未从摘要中取得；候选文件未给持币人收入字段；未见已执行回购",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://docs.stake.link/litepaper",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://docs.stake.link/faq",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": null,
+      "claim": "候选文件无该币成交额与交易所字段；市值仅约 $7.0M；据搜索结果标题 Coinbase 有价格页，但是否有现货交易对未核实",
+      "spot_volume_30d_usd": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.coinbase.com/price/stake-link",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "搜索结果未见 stake.link 被攻击的报道（出现的 Stake DAO 漏洞与本项目无关）；Immunefi 有漏洞赏金计划（据搜索结果摘要）。未发现不等于确认无事故",
+      "sources": [
+        {
+          "url": "https://immunefi.com/bug-bounty/stakelink/scope",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.theblock.co/amp/post/402719/security-researchers-flag-ongoing-stakedao-exploit-vsdcrv",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件 90 天价格缺失、无 FDV/流通量/成交额；DefiLlama TVL 不同页面标题数值不一致（$54.6M/$66.2M/$67.5M，可能为口径差异）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/stake.link-liquid",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://defillama.com/protocol/stake.link-liquid?staking=true",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "无总量、流通率与释放计划数据，无法判断",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要：Cyfrin CodeHawks 2023-12 与 2024-09 两次 stake.link 竞赛审计（有提交页）；Immunefi 漏洞赏金。审计结论与修复情况未打开核实",
+      "sources": [
+        {
+          "url": "https://codehawks.cyfrin.io/c/2023-12-stake-link/submissions",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://codehawks.cyfrin.io/c/2024-09-stakelink/s/623",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://immunefi.com/bug-bounty/stakelink/resources",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要：stake.link 由 Chainlink 节点运营商 LinkPool 相关（LinkPool Medium 有 LPL 迁移文章），2022-12 新闻稿称与节点运营商联盟推出；团队实名信息未从摘要中取得",
+      "sources": [
+        {
+          "url": "https://medium.com/linkpool/lpl-migration-5db991698134",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.aap.com.au/aapreleases/cision20221205ae56221",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/stakelink?k=NjE2MA%3D%3D",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "没有可核实的官方解锁时间表",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-27.json",
+          "date": "2026-12-27"
+        },
+        {
+          "url": "https://docs.stake.link/litepaper",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.183307,
+    "circulating_supply": 38231000,
+    "total_supply": null,
+    "supply_by_month": {},
+    "annual_revenue_usd": 768296.92,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.4134208656770634,
+      "optimistic": 0.8268417313541268
+    },
+    "peer_multiples": {
+      "p25": 2.4996016327974484,
+      "median": 6.683952652181272,
+      "p75": 22.184788404529193
+    },
+    "peers": [],
+    "metric": "协议年化收入（候选文件 prelim.annualRevenue，DefiLlama）；倍数为 prelim.peerMultiples（全部协议 72 个分位数）；流通量=市值/价格（约数）"
+  },
+  "risks": [
+    "市值仅约 $7M，候选文件无成交额，流动性可能不足",
+    "业务依赖 Chainlink 质押额度与 LINK 价格",
+    "SDL 价值捕获机制和持币人收入未核实，协议收入不等于持币人利润",
+    "总量与解锁计划未知"
+  ],
+  "unverified": [
+    "合约地址（仅见搜索结果链接）",
+    "总量/FDV/流通率",
+    "SDL 质押分成机制与已执行回购",
+    "30 天现货成交额与交易所",
+    "团队实名",
+    "解锁计划",
+    "审计结论与修复"
+  ],
+  "catalysts": [],
+  "summary_reason": "季度收入连续两季增长（+24.6%）、有竞赛审计，但市值约 $7M、成交额与供应数据缺失、价值捕获未核实，B 级观察"
+}
