@@ -226,3 +226,8 @@ research-2026-12-26-sosovalue.json
 research-2026-12-27-save.json
 research-2026-12-27-stake-link.json
 research-2026-12-27-trust-wallet-token.json
+research-2026-12-28-near.json
+research-2026-12-28-overtime.json
+research-2026-12-28-render-token.json
+research-2026-12-28-spark-2.json
+research-2026-12-28-venus.json
