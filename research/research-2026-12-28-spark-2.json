@@ -1,0 +1,234 @@
+{
+  "coin_id": "spark-2",
+  "researched_at": "2026-12-28T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件 coinId spark-2、名称 Spark（SPK），Sky（原 MakerDAO）生态借贷协议 SparkLend 代币；合约地址与最大供应候选文件没有，未核实（null）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-20-spark-2.json",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.0148、流通市值 $53,314,207、FDV $146,920,112、流通率 36.29%（推得流通约 3,611,759,195、总量约 9,953,070,586）；解锁计划页（DefiLlama unlocks、Tokenomist、DropsTab vesting）只在搜索结果出现，未打开，未来 12 个月供应变化未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://defillama.com/unlocks/spark",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://dropstab.com/coins/spark-2/vesting",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama）：季度收入 q2 $205,558 → q1 $2,829,322 → q0 $3,527,692（最近季度 +24.7%，前一季度 +1276.4%，收入连增）；年化收入 近30天×12 $8,179,236、近90天×4 $13,955,620、近12个月实际 $10,230,522，采用 $8,179,236，spike=false；近90天×4 高于近30天×12，最近一个月收入回落",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "buyback",
+      "claim": "候选文件：DefiLlama 持币人收入年化 $1,021,830（>0）。据搜索结果摘要（仅标题）：KuCoin“Spark Completes First Month of Token Buyback, Repurchasing 26.66M SPK for 571,957 USDS”、Cryptobriefing“Spark buys back over 100M SPK using $2M in revenue”——用协议收入回购已执行。另有“Spark proposes burning 2038M SPK tokens worth $23M”与“new SPK tokenomics with buyback-and-burn plan”，属提案，是否通过/执行未核实，不计入",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/spark-completes-first-month-of-token-buyback-repurchases-26-66m-spk-for-571-957-usds",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://cryptobriefing.com/spark-spk-token-buyback-revenue/",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://cryptobriefing.com/spark-spk-tokenomics-buyback-burn-proposal/",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://phemex.com/news/article/spark-proposes-burning-2038m-spk-tokens-worth-23m-cuts-supply-by-2-105767",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "spot_volume_30d_usd": 190921118,
+      "claim": "候选文件：30 天日均成交额 $6,364,037（×30 ≈ $190,921,118，换算值）；主流交易所现货 Binance、OKX、Bybit、Coinbase、Upbit、Kraken",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "本次及 2026-11-20 研究的搜索结果均未见 SparkLend 自身合约被盗的标题；2026 年 KelpDAO 事件受损的是 Aave，SparkLend 未受损（沿用 2026-11-20 研究，据搜索结果摘要）。仅凭标题无法确认无事故",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-11-20-spark-2.json",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "候选文件口径差异：采用 $8,179,236（近30天×12），近90天×4 $13,955,620、近12个月实际 $10,230,522、prelim $14,149,534；q2→q1 由 $205,558 跳到 $2,829,322（约 14 倍），季度波动大；供应只有候选文件单一来源",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "supply_growth_12m_pct": null,
+      "claim": "流通/总量 36.3% < 50%（候选文件）；据搜索结果摘要（Cryptodaily 2026-06 标题“Spark’s SPK Unlock: Can Yield Infrastructure Survive Heavy New Supply?”）仍有大额解锁；销毁 2,038M 仅为提案；无抵消稀释的强证据",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://cryptodaily.co.uk/2026/06/spark-spk-unlock-yield-infrastructure",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "候选文件质量分第三方审计 ✓（DefiLlama 审计记录）；研究层未独立打开审计报告",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "team": {
+      "ok": true,
+      "claim": "Sky（原 MakerDAO）生态子项目，联合创始人 Sam MacPherson 实名（沿用 2026-11-20 研究，据搜索结果摘要：Blockworks 演讲嘉宾页、IQ.wiki 词条）；候选文件质量分团队背景 ✗（代码口径未收录）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://blockworks.com/speaker/sam-macpherson",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://iq.wiki/en/wiki/sam-macpherson",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": false,
+      "conflict": false,
+      "claim": "候选文件标“解锁数据缺失”，流通率 36.3%；解锁页（DefiLlama、Tokenomist、tokenomics.com、DropsTab）只在搜索结果出现，未打开，数量与日期未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://defillama.com/unlocks/spark",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://www.tokenomist.ai/spark-2",
+          "date": "2026-12-28"
+        },
+        {
+          "url": "https://app.tokenomics.com/tokenomics/spark/unlocks",
+          "date": "2026-12-28"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.014761285046381623,
+    "circulating_supply": 3611759195,
+    "total_supply": 9953070586,
+    "annual_revenue_usd": 8179236.0,
+    "revenue_growth": {
+      "optimistic": 1.0,
+      "conservative": 0.0,
+      "base": 0.5
+    },
+    "peer_multiples": {
+      "p25": 3.439443483559861,
+      "median": 6.5182380114719765,
+      "p75": 13.083051141563642
+    },
+    "peers": [
+      {
+        "name": "Lending 9 个（服务器 prelim 分位数，未列出具体项目名）",
+        "multiple": 6.5182380114719765,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-28.json"
+      }
+    ],
+    "supply_by_month": {
+      "12": 9953070586,
+      "24": 9953070586,
+      "36": 9953070586
+    },
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，采用近30天×12）；解锁计划未取得，供应按总量（假设全部解锁，保守）"
+  },
+  "risks": [
+    "流通仅约 36%，持续解锁稀释（supply_growth ✗）",
+    "按总量估值目标 $0.0053 低于现价 $0.0148",
+    "收入依赖 Sky/USDS 资金调配，季度波动大",
+    "销毁 2,038M SPK 仅为提案，未执行"
+  ],
+  "unverified": [
+    "合约地址与最大供应",
+    "解锁日期、数量及未来 12/36 个月供应",
+    "回购代币去向（销毁/金库/stSPK 奖励）",
+    "2,038M SPK 销毁提案是否通过执行",
+    "审计报告原文",
+    "有无安全事故（仅凭标题）"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要：Spark 提议销毁 2,038M SPK（约 $23M）并改为回购+销毁的新代币经济（提案，未执行）",
+      "url": "https://phemex.com/news/article/spark-proposes-burning-2038m-spk-tokens-worth-23m-cuts-supply-by-2-105767",
+      "date": "2026-12-28"
+    }
+  ],
+  "summary_reason": "借贷收入连增、已执行回购、倍数低于同赛道中位数，但流通仅 36%、按总量估值现价已高于目标，B 级观察"
+}
