@@ -46,7 +46,6 @@ public class ResearchService {
 
     public static final String RULES_VERSION = "V2.6.5";
 
-
     /**
      * 评级规则变了（如 V2.6.5 收紧“合理的 5 倍情景”）时，用每个币最近一份研究原文按新规则重新评级一次，
      * 只在结果和原评级不同时新增一条记录（不推送）。用 kv 记下已按哪个规则版本重评过。
