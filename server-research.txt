@@ -231,3 +231,4 @@ research-2026-12-28-overtime.json
 research-2026-12-28-render-token.json
 research-2026-12-28-spark-2.json
 research-2026-12-28-venus.json
+research-2026-12-29-geodnet.json
