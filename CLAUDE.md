@@ -8,4 +8,5 @@
 - 快照 `data/snapshot/snapshot_vN.json` 只读；校验失败时停止相关计算并报告，绝不重建覆盖；修正只能出新版本。
 - A 级只能由代码 checklist 判定：9 项硬性条件每项必须有数据字段或「来源 url + 日期」，否则上限 B。
 - 研究层定时任务不依赖用户电脑（用户 2026-10-30 要求）：只通过本仓库 `research-data` 分支读候选、写研究结果（服务器 `scripts/linux/relay.sh` 中转）。
+- 查看服务器状态：读本仓库 `server-status` 分支的 `status.md`（服务器 `scripts/linux/status-push.sh` 推送，版本或运行状态变化时马上推，平时约 15 分钟一次；用户 2026-12-30 同意公开）。只放固定字段的数字、时间和状态词，绝不放日志原文、错误原文、配置或密钥。
 - 绝不读取或复制 `config/application-local.yml`（存放 Telegram token 等私密配置）。

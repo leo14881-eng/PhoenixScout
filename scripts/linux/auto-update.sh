@@ -132,4 +132,8 @@ update() {
 watchdog
 # 研究层中转（research-data 分支，不经过用户电脑）；放在更新前面，更新可能要等很久
 if [ -f "$HERE/relay.sh" ]; then timeout 150 bash "$HERE/relay.sh" || log "中转超时或失败"; fi
+# 状态摘要（server-status 分支）：更新前后各看一次，更新完马上能看到新版本
+push_status_summary() { if [ -f "$APP_DIR/scripts/linux/status-push.sh" ]; then timeout 60 bash "$APP_DIR/scripts/linux/status-push.sh" || log "状态摘要超时或失败"; fi; }
+push_status_summary
 update
+push_status_summary
