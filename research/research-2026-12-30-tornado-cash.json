@@ -1,0 +1,200 @@
+{
+  "coin_id": "tornado-cash",
+  "researched_at": "2026-12-30T10:40:00Z",
+  "grade_hint": "C",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Tornado Cash（TORN），价格 $3.6803；FDV/价格换算总量 ≈10,023,305（约 10M）。合约地址本次未核实（沿用 2026-12-23 研究亦未核实）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-23-tornado-cash.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：流通市值 $17.53M，FDV $36.89M，流通率 47.5%（≈4,764,169 / 10,023,305）；未来 12 个月供应变化未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama）：季度收入 q0 $1,113,468 / q1 $994,382 / q2 $559,828，最近季度 +12.0%；年化 min = 近 12 月实际 $3.43M，近 30 天×12 $7.41M（超过 2 倍，服务器标“近期收入异常偏高”）。据搜索结果摘要（仅标题）：DefiLlama 显示 TVL 约 $731M–$780M",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://defillama.com/protocol/tornado-cash?showMcapChart=true",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "fee_share",
+      "claim": "候选文件：持币人收入年化 $7.74M > 0（DefiLlama 口径，中继人支付 TORN 给治理质押者）。据搜索结果摘要（仅标题）：官方/社区文档有“Tornado governance staking”说明；分配机制细节未打开核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://relayersdao.gitbook.io/relayers-tool/general/what-is-the-tornado-governance-staking",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://tornado-cash-2.gitbook.io/docs/general/staking",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "spot_volume_30d_usd": 5496134,
+      "claim": "候选文件：30 天日均成交额 $183,204（< 50 万美元）；主流所无现货交易对（exchanges 为空）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": false,
+      "claim": "据搜索结果摘要（仅标题），分开记录：①2023-05 治理被劫持（Blockworks“Hijacker’s Remorse”，攻击者后提交归还提案，赔付/恢复情况未逐项核实）；②HTX 报道“又一次治理攻击：虚假提案瞄准 2,300 万美元社区金库”（日期、结果未核实）；③Cointelegraph“Tornado Cash bleeds $44M after Ethereum’s cryptography warning”（资金流出，日期与性质未核实）；④法律：美国 OFAC 制裁 2025-03 被撤销，开发者刑事案件后续未核实。治理安全问题未见已彻底解决的证据",
+      "sources": [
+        {
+          "url": "https://blockworks.co/news/tornado-cash-governance-hijack",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.htx.com/pt-pt/news/tornado-cash-suffers-another-governance-attack-a-fake-propos-w8ZWBHYX/",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.fxstreet.com/cryptocurrencies/news/torn-skyrockets-as-us-treasury-removes-tornado-cash-from-ofac-sanctions-list-202503211650",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": false,
+      "claim": "候选文件：持币人收入年化 $7.74M 是协议收入 $3.43M 的 2.3 倍，口径无法解释；近 30 天×12 超过近 12 月实际 2 倍（spike=true）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": false,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件：流通/总量 47.5% < 50%，无需求增长能抵消稀释的强证据；余量去向与释放计划未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "沿用 2026-12-23 研究：有第三方审计记录（服务器质量分第三方审计 ✓）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-23-tornado-cash.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "原开发者受刑事诉讼，现由 DAO 社区维护；团队可核实背景未取得",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/research/research-2026-12-23-tornado-cash.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "未找到可核实的解锁计划（流通率 47.5%，余量去向未知）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 3.6802622457593093,
+    "circulating_supply": 4764169,
+    "total_supply": 10023305,
+    "supply_by_month": null,
+    "annual_revenue_usd": 3425808.0,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.12,
+      "optimistic": 0.18
+    },
+    "peer_multiples": {
+      "p25": 2.849752223074556,
+      "median": 7.2633687374010325,
+      "p75": 27.426611127529746
+    },
+    "peers": [
+      {
+        "name": "全部协议 71 个（候选文件 prelim 分位数；同赛道 Privacy 只有 3 个）",
+        "multiple": 7.2633687374010325,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，近 12 月实际 $3.43M）；服务器估值目标 $2.49（按总量），现价高 48%"
+  },
+  "risks": [
+    "治理攻击历史与未解决的治理安全问题",
+    "流通率 <50%，余量去向不明",
+    "流动性不足、主流所无现货",
+    "收入口径矛盾（持币人收入 > 协议收入）与近期收入异常偏高",
+    "隐私协议法律/监管风险"
+  ],
+  "unverified": [
+    "合约地址",
+    "虚假提案治理攻击的日期与结果",
+    "$44M 资金流出的日期与性质",
+    "余量 TORN 的释放计划",
+    "开发者刑事案件最新进展"
+  ],
+  "catalysts": [],
+  "summary_reason": "C 级维持：治理安全问题、流通率 <50%、收入口径矛盾、流动性不足"
+}

@@ -1,0 +1,211 @@
+{
+  "coin_id": "railgun",
+  "researched_at": "2026-12-30T10:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Railgun（RAIL），价格 $1.0381；市值 = FDV，换算流通 = 总量 ≈59.89M。合约地址与最大供应本次未核实（首次研究，候选文件未提供）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": true,
+      "claim": "候选文件：流通市值 $62.17M，FDV $62.17M，流通率 100%；未来 12 个月供应变化（是否有增发型奖励）未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（服务器 DefiLlama）：季度收入 q0 $1,150,159 / q1 $1,013,350 / q2 $1,005,943，最近季度 +13.5%；年化协议收入 min = 近 12 月实际 $4.20M（近 30 天×12 $5.06M、近 90 天×4 $4.58M）。据搜索结果摘要（仅标题）：官方文档有 shield/unshield 费用说明",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://docs.railgun.org/wiki/learn/railgun-fees",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "mechanism": "fee_share",
+      "claim": "候选文件：持币人收入年化 $1.61M > 0（DefiLlama 口径）。据搜索结果摘要（仅标题）：官方文档“RAILGUN Fees”“RAIL Security Rewards”、The Defiant“Railgun DAO pioneers new type of governance incentives”涉及费用分配给 RAIL 质押者；分配比例与是否以 RAIL 增发补充未打开核实。手续费分配不等于利润",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://docs.railgun.org/wiki/learn/railgun-fees",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://docs.railgun.org/wiki/rail-token/rail-security-rewards",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/railgun-dao-pioneers-new-type-of-governance-incentives",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": false,
+      "spot_volume_30d_usd": 4267066,
+      "claim": "候选文件：30 天日均成交额 $142,236（< 50 万美元门槛）；Binance/Coinbase/OKX/Bybit/Kraken/Upbit 均无现货交易对（exchanges 为空）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：Railgun 曾拦截 zkLend 攻击者（2025-02，Vitalik 称赞）与 Inferno Drainer 洗钱尝试、否认与 Lazarus 有关；另有 Substack 文章“Railgun Deep Dive Addendum: #REKT”，内容（是否为协议事故）未核实。本次未见协议本身被盗的报道，但不足以确认无未解决问题；隐私协议的监管风险（参照 Tornado Cash 制裁）存在",
+      "sources": [
+        {
+          "url": "https://www.theblock.co/amp/post/340807/vitalik-buterin-praises-compliance-focused-privacy-project-railgun-for-preventing-zklend-attacker-from-laundering-stolen-funds",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://cointelegraph.com/news/inferno-drainer-fails-attempt-launder-eth-railgun",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://cryptonews.com/news/railgun-claims-n-koreas-lazarus-group-never-used-its-platform.htm",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://spoonfulofsilicon.substack.com/p/railgun-deep-dive-addendum-rekt",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": true,
+      "claim": "候选文件：市值 = FDV、流通率 100% 自洽；三种年化收入口径 $4.20M–$5.06M 差距 < 2 倍，未标收入异常；持币人收入 $1.61M < 协议收入，合理",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "supply_growth_12m_pct": null,
+      "claim": "候选文件：流通/总量 100%（≥50%）；但未来 12 个月是否有增发（如安全奖励）未核实，无法确认 ≤25%",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要（仅标题）：Hacken 2021-11 审计 Railgun 合约（官方 assets 站与 Hacken 均收录）；之后版本的审计未核实",
+      "sources": [
+        {
+          "url": "https://assets.railgun.org/docs/audits/2021-11-02%20Hacken.pdf",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://hacken.io/audits/right-to-privacy/sca-right-to-privacy-railgun-nov2021/",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要（仅标题）：RootData 有 Railgun 项目页，团队是否实名、机构背景未能从标题核实（贡献者多为匿名，未核实）",
+      "sources": [
+        {
+          "url": "https://www.rootdata.com/projects/detail/Railgun?k=MTA0NQ%3D%3D",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "候选文件流通率 100%；据搜索结果摘要（仅标题）MEXC 有 RAIL 代币经济页（未打开）。是否全部解锁、是否有持续增发未核实",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json",
+          "date": "2026-12-30"
+        },
+        {
+          "url": "https://www.mexc.com/price/RAIL/tokenomics",
+          "date": "2026-12-30"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 1.038050002980897,
+    "circulating_supply": 59892445,
+    "total_supply": 59892445,
+    "supply_by_month": null,
+    "annual_revenue_usd": 4199806.0,
+    "revenue_growth": {
+      "optimistic": 0.3072812086445298,
+      "conservative": 0.0,
+      "base": 0.1536406043222649
+    },
+    "peer_multiples": {
+      "p25": 2.849752223074556,
+      "median": 7.2633687374010325,
+      "p75": 27.426611127529746
+    },
+    "peers": [
+      {
+        "name": "全部协议 71 个（候选文件 prelim 分位数；同赛道 Privacy 只有 3 个）",
+        "multiple": 7.2633687374010325,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2026-12-30.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama，近 12 月实际 $4.20M）；当前倍数约 14.8 倍；服务器估值目标 $0.508，现价高于目标（upside -51.0%）；prelim 乐观情景 36 个月 4.55 倍，未达 5 倍"
+  },
+  "risks": [
+    "流动性不足：日均成交额约 $142K，主流所无现货",
+    "现价已高于估值目标，基准情景 36 个月不到 1 倍",
+    "币价 30 天 -28.5%、90 天 -56.1%",
+    "隐私协议监管风险",
+    "团队与增发情况未核实"
+  ],
+  "unverified": [
+    "合约地址与最大供应",
+    "费用分配给质押者的比例与机制细节",
+    "是否有增发型奖励（未来 12 个月供应变化）",
+    "团队实名/机构背景",
+    "“#REKT”文章所述事件",
+    "2021 年之后的审计"
+  ],
+  "catalysts": [
+    {
+      "claim": "据搜索结果摘要（仅标题）：DEXTools 报道“Railgun 隐私交易重回焦点、RAIL 上涨”（日期未核实）",
+      "url": "https://www.dextools.io/news/rail-token-price-jumps-railgun-privacy-trade-returns-focus-pt",
+      "date": "2026-12-30"
+    }
+  ],
+  "summary_reason": "B 级（观察）：收入连增且有持币人收入，但流动性远低于门槛、现价高于估值目标、团队与增发未核实"
+}
