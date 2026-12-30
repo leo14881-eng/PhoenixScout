@@ -232,3 +232,7 @@ research-2026-12-28-render-token.json
 research-2026-12-28-spark-2.json
 research-2026-12-28-venus.json
 research-2026-12-29-geodnet.json
+research-2026-12-30-arbitrum.json
+research-2026-12-30-avalanche-2.json
+research-2026-12-30-railgun.json
+research-2026-12-30-tornado-cash.json
