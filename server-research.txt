@@ -236,3 +236,4 @@ research-2026-12-30-arbitrum.json
 research-2026-12-30-avalanche-2.json
 research-2026-12-30-railgun.json
 research-2026-12-30-tornado-cash.json
+research-2026-12-31-venice-token.json
