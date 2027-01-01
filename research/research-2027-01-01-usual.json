@@ -1,0 +1,230 @@
+{
+  "coin_id": "usual",
+  "researched_at": "2027-01-01T03:40:00Z",
+  "grade_hint": "B",
+  "items": {
+    "identity": {
+      "ok": null,
+      "claim": "候选文件：Usual（USUAL），CoinGecko id usual；按市值/FDV÷价格推算流通约 1,987,809,401、总量约 2,030,380,415；合约地址、链、最大供应候选文件未给，本次未核实（据搜索结果摘要 dexscreener 有以太坊交易对页面，未打开）",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://dexscreener.com/ethereum/0xC4441c2BE5d8fA8126822B9929CA0b81Ea0DE38E",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "supply_verifiable": {
+      "ok": null,
+      "claim": "候选文件：价格 $0.009798，流通市值 $19.48M，FDV $19.89M，流通率 97.9%；但 USUAL 有持续排放（据搜索结果摘要有 Tokenomist/DefiLlama 解锁页标题，未打开），未来 12 个月供应变化未核实，候选文件 unlock 标“解锁数据缺失”",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://tokenomist.ai/usual/unlock-events",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://defillama.com/unlocks/usual",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "economic_activity": {
+      "ok": true,
+      "claim": "候选文件（DefiLlama 口径）：季度协议收入 $0.83M → $1.03M → $1.41M，最近季度 +37.7%；年化 30d×12 $7.62M、90d×4 $5.62M、近 12 个月实际 $7.99M，采用 $5.62M；来源为 USD0 RWA 稳定币储备收益",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "value_capture": {
+      "ok": true,
+      "claim": "候选文件持币人收入年化 $6.40M（>0）；据搜索结果摘要 Usual 有“revenue switch”向 USUALx 持有人分配收入（官方博客与文档“Usual Revenue Distribution”标题）；按周/月实际分配金额与是否来自排放未逐笔核实",
+      "mechanism": "fee_share",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://usual.money/blog/revenue-switch-a-new-dawn-for-usualx-holders",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://docs.usual.money/usual-products/usual-governance-token/usual-locking-module",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "liquidity": {
+      "ok": true,
+      "claim": "候选文件：30 天日均成交额 $2,006,913（≥ 50 万门槛；2,500 美元仓位约占 0.12%），交易所 Binance、Kraken；CoinGecko 口径，现货占比未单独核实",
+      "spot_volume_30d_usd": 60207383,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "no_security_issue": {
+      "ok": null,
+      "claim": "事故分开记录（据搜索结果摘要，均未打开页面）：① 2025-01 USD0++ 赎回规则调整引发脱锚（Blockworks、Cointelegraph 标题），非被盗，持有人损失与补偿未核实；② 2025-05 Sky vault（sUSDS/USD0 金库）套利漏洞，Usual 暂停合约（Cryptopolitan、BlockSec 相关标题、官方 recap 博客），损失金额与赔付证据未核实。是否仍有未解决问题未核实",
+      "sources": [
+        {
+          "url": "https://blockworks.co/news/usual-depeg-spurs-defi-instability",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://cointelegraph.com/news/usd0-stablecoin-depeg-revenue-switch",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://www.cryptopolitan.com/usual-protocol-pauses-contract-usd0-exploit/",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://usual.money/blog/sky-vault-arbitrage-recap",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "data_consistent": {
+      "ok": null,
+      "claim": "收入三口径（$7.62M/$5.62M/$7.99M）大致一致；但持币人收入年化 $6.40M 高于采用的协议收入 $5.62M，口径差异原因未核实；流通率 97.9% 与持续排放是否矛盾未核实",
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "supply_growth": {
+      "ok": null,
+      "claim": "流通/总量 97.9%（候选文件），但总量随排放增长，未来 12 个月供应增长未核实",
+      "supply_growth_12m_pct": null,
+      "sources": [
+        {
+          "url": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://tokenomist.ai/usual",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "audit": {
+      "ok": true,
+      "claim": "据搜索结果摘要：官方技术文档有审计列表（tech.usual.money/security-and-audits/audits），含 Spearbit 代码审计报告 PDF；另与 Sherlock 合作 $16M 漏洞赏金（The Block 标题）",
+      "sources": [
+        {
+          "url": "https://tech.usual.money/security-and-audits/audits",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://content.gitbook.com/content/1PZgcBJJQo2ycNcagHTM/blobs/5naCCZynzWvT1UXud2JL/Report%20Spearbit%20Code%20Final.pdf",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://theblock.co/post/349204/usual-sherlock-crypto-bug-bounty-16-million-usd-critical-vulnerability",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "team": {
+      "ok": null,
+      "claim": "据搜索结果摘要：官方文档有“Usual Backers”页面、RootData 有 Usual Labs 项目页，但未打开，创始团队实名与投资机构本次未核实",
+      "sources": [
+        {
+          "url": "https://docs.usual.money/resources-and-ecosystem/usual-backers",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://www.rootdata.com/projects/detail/Usual%20Labs?k=MTE5NTI%3D",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "unlock": {
+      "ok": null,
+      "claim": "解锁/排放计划未核实（只见 Tokenomist、DefiLlama、CoinGlass 解锁页标题，未打开）",
+      "unlock_12m_pct": null,
+      "unlock_36m_pct": null,
+      "next_unlock_date": null,
+      "next_unlock_amount": null,
+      "fully_unlocked": null,
+      "conflict": false,
+      "sources": [
+        {
+          "url": "https://tokenomist.ai/usual/unlock-events",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://defillama.com/unlocks/usual",
+          "date": "2027-01-01"
+        },
+        {
+          "url": "https://www.coinglass.com/currencies/USUAL/vesting",
+          "date": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "self_reported_mcap": false,
+  "scenario_inputs": {
+    "price_usd": 0.00979798113176255,
+    "circulating_supply": 1987809401,
+    "total_supply": 2030380415,
+    "supply_by_month": {
+      "12": null,
+      "24": null,
+      "36": null
+    },
+    "annual_revenue_usd": 5621232.0,
+    "revenue_growth": {
+      "conservative": 0.0,
+      "base": 0.5,
+      "optimistic": 1.0
+    },
+    "peer_multiples": {
+      "p25": 3.27,
+      "median": 6.93,
+      "p75": 28.0
+    },
+    "peers": [
+      {
+        "name": "候选文件 prelim：全部协议 69 个流通市值/年化收入分位数（同赛道 RWA 只有 4 个，服务器计算）",
+        "multiple": 6.93,
+        "source": "https://github.com/leo14881-eng/PhoenixScout/blob/research-data/candidates/candidates-2027-01-01.json"
+      }
+    ],
+    "metric": "协议年化收入（DefiLlama revenue 保守口径，bList.revenueBasis.used）；流通/总量由市值、FDV 除以价格推算；未来供应因排放未核实填 null"
+  },
+  "risks": [
+    "USUAL 持续排放，未来供应增长未核实（解锁数据缺失，不能评 A）",
+    "2025-01 USD0++ 脱锚与 2025-05 金库套利漏洞，赔付未核实",
+    "收入来自 RWA 国债收益，利率下行或 USD0 规模收缩会直接降低收入",
+    "市值仅约 $19.5M，小市值波动大",
+    "持币人收入高于协议收入，口径待核"
+  ],
+  "unverified": [
+    "合约地址、链、最大供应",
+    "未来 12/36 个月排放/解锁与下一次大额解锁",
+    "revenue switch 实际分配金额",
+    "两起事故损失与赔付",
+    "团队实名与投资机构",
+    "持币人收入与协议收入口径差异",
+    "self_reported_mcap 按 false 填写但未核实"
+  ],
+  "catalysts": [],
+  "summary_reason": "收入连增 +37.7%、币价 90 天 -23%、持币人收入为正、有审计，但排放/解锁与团队未核实，最高 B"
+}
