@@ -240,3 +240,7 @@ research-2026-12-31-venice-token.json
 research-2027-01-01-pyth-network.json
 research-2027-01-01-safe.json
 research-2027-01-01-usual.json
+research-2027-01-02-ether-fi.json
+research-2027-01-02-initia.json
+research-2027-01-02-sanctum-2.json
+research-2027-01-02-sosovalue.json
